@@ -76,10 +76,125 @@
     return firstLine(full, max);
   }
 
-  function beatsHtml(beats) {
+  function hasMore(b) {
+    return !!String((b && (b.learnMore || b.more)) || "").trim();
+  }
+
+  function moreBody(b) {
+    return String((b && (b.learnMore || b.more)) || "");
+  }
+
+  function domId(s) {
+    return String(s || "tl").replace(/[^A-Za-z0-9_-]/g, "") || "tl";
+  }
+
+  function prefersReducedMotion() {
+    try {
+      return !!(global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    } catch {
+      return false;
+    }
+  }
+
+  function moreHtml(b, uid) {
+    if (!hasMore(b)) return "";
+    const panelId = `tl-more-${uid}`;
+    const btnId = `tl-more-btn-${uid}`;
+    const name = esc(b.name || "this milestone");
+    return `<div class="tl-more" data-open="0">
+      <button type="button" class="tl-more-btn" id="${btnId}" data-tl-more data-who="${name}" aria-expanded="false" aria-controls="${panelId}" aria-label="Learn more about ${name}">
+        <span class="tl-more-glyph" aria-hidden="true">+</span>
+        <span class="tl-more-label">Learn more</span>
+      </button>
+      <div class="tl-more-panel" id="${panelId}" role="region" aria-labelledby="${btnId}" hidden inert>
+        <div class="tl-more-inner"><div class="tl-more-body">${moreBody(b)}</div></div>
+      </div>
+    </div>`;
+  }
+
+  function railToolsHtml(beats) {
+    if (!(beats || []).some(hasMore)) return "";
+    return `<div class="tl-rail-bar">
+      <button type="button" class="tl-expand-all" data-tl-expand-all aria-pressed="false" aria-label="Expand all Learn more sections">
+        <span class="tl-more-glyph" aria-hidden="true">+</span>
+        <span class="tl-expand-label">Expand all</span>
+      </button>
+    </div>`;
+  }
+
+  function paintMore(block, open) {
+    const btn = block.querySelector("[data-tl-more]");
+    if (!btn) return;
+    const name = btn.getAttribute("data-who") || "this milestone";
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.setAttribute("aria-label", `${open ? "Show less about" : "Learn more about"} ${name}`);
+    const glyph = btn.querySelector(".tl-more-glyph");
+    const label = btn.querySelector(".tl-more-label");
+    if (glyph) glyph.textContent = open ? "\u2212" : "+";
+    if (label) label.textContent = open ? "Show less" : "Learn more";
+  }
+
+  function setMoreOpen(block, open) {
+    const panel = block.querySelector(".tl-more-panel");
+    if (!panel) return;
+    const want = open ? "1" : "0";
+    if (block.dataset.open === want) return;
+    block.dataset.open = want;
+    paintMore(block, open);
+    const seq = String(Date.now()) + Math.random();
+    block.dataset.seq = seq;
+    if (open) {
+      panel.hidden = false;
+      panel.removeAttribute("inert");
+      try { panel.inert = false; } catch { /* inert unsupported */ }
+      if (prefersReducedMotion()) {
+        block.classList.add("is-open");
+        return;
+      }
+      global.requestAnimationFrame(() => {
+        global.requestAnimationFrame(() => {
+          if (block.dataset.seq === seq && block.dataset.open === "1") block.classList.add("is-open");
+        });
+      });
+      return;
+    }
+    block.classList.remove("is-open");
+    const finish = () => {
+      if (block.dataset.seq !== seq || block.dataset.open === "1") return;
+      panel.hidden = true;
+      try { panel.inert = true; } catch { panel.setAttribute("inert", ""); }
+    };
+    if (prefersReducedMotion()) {
+      finish();
+      return;
+    }
+    const onEnd = (ev) => {
+      if (ev.target !== panel) return;
+      panel.removeEventListener("transitionend", onEnd);
+      finish();
+    };
+    panel.addEventListener("transitionend", onEnd);
+    global.setTimeout(finish, 420);
+  }
+
+  function syncExpandAll(section) {
+    const btn = section.querySelector("[data-tl-expand-all]");
+    if (!btn) return;
+    const blocks = [...section.querySelectorAll(".tl-rail-pane .tl-more")];
+    const allOpen = blocks.length > 0 && blocks.every((b) => b.dataset.open === "1");
+    btn.setAttribute("aria-pressed", allOpen ? "true" : "false");
+    btn.setAttribute("aria-label", allOpen ? "Collapse all Learn more sections" : "Expand all Learn more sections");
+    const glyph = btn.querySelector(".tl-more-glyph");
+    const label = btn.querySelector(".tl-expand-label");
+    if (glyph) glyph.textContent = allOpen ? "\u2212" : "+";
+    if (label) label.textContent = allOpen ? "Collapse all" : "Expand all";
+  }
+
+  function beatsHtml(beats, idPrefix) {
+    const prefix = domId(idPrefix);
     return `<ol class="timeline">
       ${(beats || [])
-        .map((b) => {
+        .map((b, i) => {
           const schoolKey = b.school || "";
           const school = schoolChip(b);
           const who = `<strong>${esc(b.name)}</strong>${school}`;
@@ -95,6 +210,7 @@
                 ${field("What they said", esc(b.doctrine))}
                 ${field("What they pushed back against", esc(b.shift))}
               </dl>
+              ${moreHtml(b, `${prefix}-${i}`)}
             </article>
           </li>`;
         })
@@ -260,6 +376,23 @@
         }
         return;
       }
+      const moreBtn = e.target.closest("[data-tl-more]");
+      if (moreBtn) {
+        const block = moreBtn.closest(".tl-more");
+        const section = moreBtn.closest(".evo");
+        if (block) setMoreOpen(block, block.dataset.open !== "1");
+        if (section) syncExpandAll(section);
+        return;
+      }
+      const allBtn = e.target.closest("[data-tl-expand-all]");
+      if (allBtn) {
+        const section = allBtn.closest(".evo");
+        if (!section) return;
+        const open = allBtn.getAttribute("aria-pressed") !== "true";
+        section.querySelectorAll(".tl-rail-pane .tl-more").forEach((block) => setMoreOpen(block, open));
+        syncExpandAll(section);
+        return;
+      }
       const btn = e.target.closest("[data-tl-filter]");
       if (!btn) return;
       const section = btn.closest(".evo");
@@ -285,8 +418,10 @@
           ${viewToggleHtml(view)}
         </div>`
       : `<h2 class="section-title">${esc(timeline.title || "Evolution timeline")}</h2>`;
+    const beats = allBeats(timeline);
     const rail = `<div class="tl-rail-pane"${view === "matrix" ? " hidden" : ""}>
-      ${beatsHtml(allBeats(timeline))}
+      ${railToolsHtml(beats)}
+      ${beatsHtml(beats, timeline.id)}
       ${kernelsHtml(timeline.kernels)}
     </div>`;
     const matrix = featured
@@ -326,7 +461,9 @@
     return forTopic(topicId)
       .map((timeline) => {
         const beats = allBeats(timeline)
-          .map((b) => [b.year, b.name, b.country, b.schoolLabel, b.work, b.landmark, b.doctrine, b.said, b.shift, b.challenged].join(" "))
+          .map((b) =>
+            [b.year, b.name, b.country, b.schoolLabel, b.work, b.landmark, b.doctrine, b.said, b.shift, b.challenged, String(b.learnMore || b.more || "").replace(/<[^>]+>/g, " ")].join(" ")
+          )
           .join(" ");
         return [timeline.title, timeline.hook, beats].join(" ");
       })
