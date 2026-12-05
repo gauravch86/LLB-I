@@ -790,6 +790,174 @@
     }
   };
 
+const jurisLearnMore = {
+  "Aristotle": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Aristotle opens this rail, and he is not drafting a code. He asks what makes a rule <em>just</em>, not only what makes it issued. He sorts rules into two piles.</p>
+<ol>
+<li><strong>Natural</strong> — rules a decent city would know anywhere: do not kill the innocent, keep a promise, give people what they have earned.</li>
+<li><strong>Conventional</strong> — local choices, such as the tax rate or which side of the road. Real rules, but not a moral measure of the others.</li>
+</ol>
+<p>A constitution is just when it aims at the common good, not at the ruler's friends. Jurisprudence, for him, begins as the philosophy of law and justice.</p>
+<p><strong>Example.</strong> A college fine for a late library book is conventional: another number would have done. A warden who takes a phone because he feels like it fails the natural test. Everyday picture, not a section of any Indian Act.</p>
+<p><strong>What they pushed back against.</strong> The line that law is whatever the ruler barks. He opens the file with an ought, a moral checksum. Fail that checksum and you may still have an order. You do not yet have a just law.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Aristotle — jurisprudence begins as the philosophy of justice; natural rules measure merely conventional ones.</p>
+</div>`,
+
+  "Ulpian": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Ulpian gives a definition you can recite. Jurisprudence (<em>jurisprudentia</em>) is the science of the just and the unjust. Justice is not a mood. It is a steady will to give each person what is theirs — <em>suum cuique tribuere</em>, "to each their own." Three precepts hang on that: live honourably, harm no one, render each their due. There is no sovereign and no "because the prince said so." <em>Ius</em> means right relation, studied as a science, not a command list. We meet the text in Justinian's Digest, so the date means "taught from that compilation," not a post from the year 200.</p>
+<p><strong>Example.</strong> Two neighbours share a lane; one blocks it with a cart. The question is not who shouts louder. Each is due something: the cart to its owner, a way through to the neighbour. Analogy only, not an easement section.</p>
+<p><strong>What they pushed back against.</strong> Law as the prince's command-list. He plants the root the rail keeps: jurisprudence talks justice and <em>ius</em>. Aquinas will baptise it. Austin will try to drop it from the validity test.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Ulpian — justice is the constant will to give each their due; jurisprudence is a science of right, not a command list.</p>
+</div>`,
+
+  "Thomas Aquinas": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Aquinas stacks laws, and the order matters. Eternal law is God's reason for the whole world. Natural law is the slice a human mind can grasp — life, family, knowledge, living together. Human law is what a city writes down. It counts as law when it shares in the higher layers. The exam Latin, <em>lex injusta non est lex</em>, means "an unjust law is not a law." Read it as a measure, not a riot permit. A wicked enactment is a <em>corruption</em> of law: force may still back it, but it has missed the job of leading people to the common good.</p>
+<p><strong>Example.</strong> "Shops shut by 10 pm" can be just human law — noise and rest. "Only one community may trade" does not give each their due. Indian analogy, not identity: courts here apply the Constitution, not Aquinas, when equality is wrecked.</p>
+<p><strong>What they pushed back against.</strong> The idea that the ruler's ink justifies itself. Aristotle's ought gets a theology and a ladder. Austin will later call that ladder smuggled morals.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Aquinas — human law shares in eternal law through natural law; <em>lex injusta non est lex</em> marks corruption, not a licence to riot.</p>
+</div>`,
+
+  "Jeremy Bentham": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Bentham keeps an ought, and fires the natural-rights choir. The test is <em>utility</em>: the greatest happiness of the greatest number — more pleasure, less pain, counted as carefully as you can. Two jobs: the expositor says what the law <em>is</em>; the censor says what it <em>ought</em> to be, then you codify the better version in plain words. Lists of "imprescriptible" natural rights he calls <em>nonsense upon stilts</em> — pretty words with no legs, because a right that cannot survive a pain-and-pleasure count is a slogan.</p>
+<p><strong>Example.</strong> A lane ban on loudspeakers after 10 pm is not "is silence a natural right?" It is "who is hurt, and does the quieter rule add comfort?" A speaker outside a hospital ward loses. Do not write that Bentham enacted the noise rules.</p>
+<p><strong>What they pushed back against.</strong> Classical natural law's fog of eternal rights you must not argue with. He does not delete the ought. He turns it into a reform calculator. Austin will keep the expositor and dry the censor into "law properly so called."</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Bentham — utility is the test; natural rights are "nonsense upon stilts"; codify, and separate censor from expositor.</p>
+</div>`,
+
+  "Friedrich Carl von Savigny": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Savigny says you cannot photocopy a code onto a people. Law grows as language grows. It starts in the <em>Volksgeist</em> — the shared legal spirit and habits of a people — lives first as custom, and is only later tidied by jurists. A code is healthy when that law is already mature. A code rushed by a committee that has not listened is a costume, not a body. The 1814 pamphlet says no to dropping a French-style code on the German states overnight. <em>Volksgeist</em> is not a racial slogan, and it is not "whatever a crowd shouts this week."</p>
+<p><strong>Example.</strong> A housing society already knows who sweeps the stairs and when the gate shuts. A new rulebook that ignores those habits is a joke in the lift. Analogy, not identity: India's codes were committee-made and they work. Savigny warns against rules with no roots. He does not void the Contract Act.</p>
+<p><strong>What they pushed back against.</strong> Eternal natural-law plans that pretend one code fits every nation, and legislation-worship that thinks Monday's statute mints a people's law by Tuesday. He opens the Historical school: organic growth first.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Savigny — law grows like language from the <em>Volksgeist</em>; do not committee-ship a people's spirit onto a timetable.</p>
+</div>`,
+
+  "John Austin": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Austin fences the word "law." Jurisprudence is the philosophy of <em>positive</em> law — law as laid down, not as it ought to be. Law properly so called is a command: a political superior's wish, addressed to inferiors, backed by a sanction (an evil if you disobey), from a sovereign the bulk of people habitually obey and who habitually obeys no one. Miss that test — morals, fashion, a club rule — and you have positive morality, not law properly so called. He splits <em>is</em> from <em>ought</em>. A wicked statute can still be valid.</p>
+<p><strong>Example.</strong> "Wear a helmet or pay the fine" fits: State command plus sanction. A gurudwara's rule on covering the head is serious, and still not the State's command. Analogy: Parliament is not his unlimited sovereign. Article 13 and basic structure legally limit the law-maker. He does not "explain" the Constitution; he struggles there.</p>
+<p><strong>What they pushed back against.</strong> Using a moral checksum, or Savigny's <em>Volksgeist</em>, as the test of what counts as law. The censor goes to ethics. This opens A→K→H: his command, later Kelsen's <em>Grundnorm</em>, later Hart. He is the first name, not the whole line.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Austin — law properly so called is the sovereign's command plus sanction; jurisprudence keeps <em>is</em> apart from <em>ought</em>.</p>
+</div>`,
+
+  "Karl Marx": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Marx will not treat the statute book as a neutral umpire. Law sits in the <em>superstructure</em>. Under it is the <em>base</em>: how people produce things, and who owns the kit. That base shapes property, contract, and crime so they look like fairness for everyone while mostly guarding the owning class. "Universal right" is often a class interest in a wig. The State is not Austin's impartial sovereign. It is organised class power with a legal face — police, courts, Acts. The 1859 Preface is enough for this beat. You do not need all of <em>Capital</em>.</p>
+<p><strong>Example.</strong> A city clears vendors so a mall gets a clean footpath. The notice says public order. Marx asks who gains the footpath and who loses a day's wage. Analogy, not identity: not every bye-law is a plot, and the Constitution is not "mere camouflage." Ask whose interest the neutral rule carries.</p>
+<p><strong>What they pushed back against.</strong> Law as a clean command, and (looking forward) Pound's repair manual. If the machine itself is class, both look naive. Pound patches the terms of service. Marx asks who owns the racks.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Marx — law is superstructure; the base shapes legal form so class interest can look like universal right.</p>
+</div>`,
+
+  "Sir Henry Maine": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Maine gives Savigny's "law grows" a direction. Progressive societies, he says, move <em>from status to contract</em>. Status: rights and duties arrive with birth — this family, this caste, this clan — and you do not negotiate them. Contract: you take rights and duties on by agreement, as an individual. Older law is full of kinship; newer law, he thinks, is full of bargains. The method is comparative: village communities and ancient systems, side by side. He is naming a movement, not saying every bargain is fair.</p>
+<p><strong>Example.</strong> A joint family whose <em>karta</em> alone faces the outside world is closer to status. A tenant on a signed lease, free to leave at the end, is closer to contract. Say the critique too: labour law, rent control, and consumer statutes bring status <em>back</em> as protection, because bare contract was eating the weaker side.</p>
+<p><strong>What they pushed back against.</strong> A <em>Volksgeist</em> that only looks backward, and the idea that logic alone explains law. Savigny said grow like language. Maine says the growth has a vector: status, then contract.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Maine — progressive societies move from status to contract; welfare statutes bring status back as protection.</p>
+</div>`,
+
+  "Rudolf von Ihering": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Earlier thinkers treated law like a crystal — clean, logical, perfect, made in a library. Ihering said no. Law is two things at once.</p>
+<ol>
+<li><strong>Purpose (<em>Zweck</em>).</strong> Law always has a goal. It is not just logic. It is a tool for a social purpose. A law against theft exists to protect property and keep the peace.</li>
+<li><strong>Struggle (<em>Kampf</em>).</strong> Rights are not given free. You fight for them. Law is born from a struggle between interests.</li>
+</ol>
+<p><em>Interessenjurisprudenz</em> is the jurisprudence of interests. Society is full of fights — landlord and tenant, worker and owner, husband and wife. Law's job is to balance them.</p>
+<p><strong>Example.</strong> A rent Act is not a pretty definition of "lease." The landlord wants rent and possession; the tenant wants a roof and a fair rise. The Act is the balance that fight produced.</p>
+<p><strong>What they pushed back against.</strong> Savigny's quiet organic growth, a people's spirit ripening with nobody pushing, and the jurisprudence of concepts (<em>Begriffsjurisprudenz</em>), definitions spun in a library. Concepts are tools for ends. That bridge leads to Pound's social engineering. On this site, I→D→P starts here.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Ihering — law is purpose (<em>Zweck</em>) plus struggle (<em>Kampf</em>); balance competing interests, do not just polish concepts.</p>
+</div>`,
+
+  "Thomas Erskine Holland": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Holland said jurisprudence is not about learning one country's laws — the Penal Code, or English land law. That is only the contents. Jurisprudence is the formal science: the structure, the grammar of law, the same everywhere.</p>
+<ol>
+<li><strong>Right</strong> — what you can claim.</li>
+<li><strong>Duty</strong> — what you must do.</li>
+<li><strong>Person</strong> — who holds the rights and the duties.</li>
+</ol>
+<p>Grammar (subject, verb, object) is the same for every sentence. Holland says right–duty–person is the grammar of every law, in every country. He calls jurisprudence the <em>eye of law</em>: it sees the form, not the details. Theft sections differ in words and penalty; the form is still person, duty, and an owner's right. The tariff is only contents.</p>
+<p><strong>Example.</strong> "A must pay B ₹500" and "the State must not stop C from speaking" look unalike. The eye sorts both into person, right, and duty.</p>
+<p><strong>What they pushed back against.</strong> Austin's province was still a bit of political theory — sovereign, habit of obedience, a story about England. Holland says stop narrating England; diagram the forms. Do not mash him into Austin. Form is not a second barking sovereign.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Holland — jurisprudence is the formal science of positive law; right, duty, and person are the grammar the eye of law sees.</p>
+</div>`,
+
+  "John Salmond": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Salmond gives a simple definition. Jurisprudence is the science of the first principles of civil law. "Civil law" here does <em>not</em> mean civil cases as against criminal cases. It means the law of the State, the law courts actually enforce. "First principles" means the basic ideas under all of it: right, duty, person, property, possession. He adds a fence. Only principles the State recognises when it administers justice count. If the State does not recognise it, it is not law for Salmond. He is a clean positivist. Law is what the State recognises.</p>
+<p><strong>Example.</strong> An elder's view of how brothers should share a house is morally serious. It enters Salmond's subject when a court, applying the State's law, recognises a right or a possession. Until then it is advice.</p>
+<p><strong>What they pushed back against.</strong> Austin's "philosophy of positive law" was vague, half politics and half the sovereign's story. Salmond says make it sharp and classroom-ready. Skip the sovereign's biography. Give definitions a student can use in court. That is why his book taught India and England for a hundred years.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Austin: command of the sovereign. Holland: form of right, duty, person. Salmond: first principles of civil law, as the State recognises them. He made the analytical school easy to teach.</p>
+</div>`,
+
+  "Rudolf Stammler": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Stammler brings natural law back in a new shape. Old natural law (Aquinas) offered eternal, fixed rules. Stammler says that is wrong, and he splits the idea in two.</p>
+<ol>
+<li><strong>Form</strong> — stable. The method of just law never changes. Law should aim at justice, at a just community.</li>
+<li><strong>Content</strong> — variable. The actual rules change as society changes. What was just in 1800 may be unjust in 1900.</li>
+</ol>
+<p>So: natural law with a variable content. The form is always "be just." In a feudal society, just may mean protect landlords. In an industrial society, just may mean protect workers. Same form, new payload. Not a thirteenth-century rulebook called eternal.</p>
+<p><strong>Example.</strong> "Do not let the stronger eat the weaker" stays as form. A factory town fills it with an hours-limit; a city of delivery riders fills it with a rule against cutting the rider off for no reason. Analogy, not identity: minimum wage is that <em>kind</em> of payload, not "Stammler's Act."</p>
+<p><strong>What they pushed back against.</strong> He reboots the ought Austin had killed, without pretending thirteenth-century property rules are natural forever. CCS calls this the revival of natural law. Kohler shares that Natural home.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Stammler — natural law with a variable content: the form of justice stays, the rules change with society.</p>
+</div>`,
+
+  "John Chipman Gray": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Gray moves the camera from the statute book to the bench. Law is the rules courts lay down for rights and duties. A statute, a custom, even a professor's opinion is a <em>source</em> of law. It is not the law until a court applies it. Before that, raw material; after that, a rule you can rely on because a court has run it. A realist note is audible. This rail still gives him one Analytical chip: he speaks of rights and duties, not of morals. He just refuses to let the sovereign's ink be the last word.</p>
+<p><strong>Example.</strong> An Act says "no dismissal without notice." Until a court says what "notice" means for a probationer, the worker is guessing. Gray: the Act is a source; the court's rule is the law. Analogy, not identity — do not write "Indian statutes are not law." Say his limit: he waits for a bench.</p>
+<p><strong>What they pushed back against.</strong> Austin's habit of locating law in the command, and Holland's grammar that never watches a decision. Paper rules are hypotheses until courts run them. Later Realists go further: predict what the court will do.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Gray — law is what the courts lay down; statutes and customs are sources until a court speaks.</p>
+</div>`,
+
+  "Josef Kohler": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Kohler brings natural law back, like Stammler, by another road. Law is not fixed. Law is cultural evolution. Every civilisation lives by <em>jural postulates</em> — basic assumptions, such as "protect property," "honour contracts," "harm no one." They are not eternal. They grow as culture grows, and law grows with them. He is neo-Hegelian: history is the progress of culture (Hegel's Spirit), and law is part of that progress.</p>
+<p>This is not Savigny's romantic freeze. Savigny loved the <em>Volksgeist</em> and wanted old custom kept. Kohler says do not freeze the past. Culture moves forward, so law must too.</p>
+<p><strong>Example.</strong> A world of family fields treats property as "do not split the land." A city adds postulates that world never needed — shares, leases, the person stuck with a printed form. Analogy only: new duties beside old ownership are that <em>kind</em> of shift, not "Hegel unfolding in India."</p>
+<p><strong>What they pushed back against.</strong> Frozen natural law, and a folk-past that only looks back. One Natural home with Stammler for the CCS revival: Stammler is variable content; Kohler is culture, forward. Pound later borrows "jural postulates." Kohler stays Natural here, not Sociological.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Kohler — law is cultural evolution; jural postulates grow with a civilisation, forward, not as a frozen folk-past.</p>
+</div>`,
+
+  "Léon Duguit": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Duguit clears the metaphysics out of public law. No mystical sovereign above society, and no "subjective right" you own like a pen. What is real is interdependence: baker, doctor, and driver need each other. Law is the obligatory rules of that <em>social solidarity</em>. He calls it objective law — demanded by mutual need, not by a ruler's will and not by natural rights. Property is a social function: you hold it because you do a job for others. The State is under the same law. Government is an organ with a function, not Austin's unlimited root user.</p>
+<p><strong>Example.</strong> A landlord who locks an empty building while people cannot find a room is failing a function, not using a pure right. A municipality that refuses a neighbourhood water is not "sovereign, so finished." Indian analogy, not identity: Directive Principles rhyme with "property as function." Do not write "Article 39 is Duguit."</p>
+<p><strong>What they pushed back against.</strong> Austin's legally unlimited sovereign, and rights pictured as trumps from before society. Middle of I→D→P: Ihering's struggle becomes Duguit's objective duty, binding the State. Pound will inventory the same worry. Duguit will not let you bargain the duty away.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Duguit — law is the rule of social solidarity; no metaphysical sovereign, and property is a social function.</p>
+</div>`,
+
+  "Roscoe Pound": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Pound makes law a job, not a portrait. The job is <em>social engineering</em>: the maximum of wants satisfied, with the minimum of friction and waste. Wants clash — safety, income, a name, a home. Law is the workshop that ranks them for a while. His inventory: individual interests (body, reputation, property, contract), public interests (the State's own claims), social interests (security, family, morals, resources, economic progress). <em>Jural postulates</em>, borrowed from Kohler, are the civilisation's assumptions the engineer should respect — for example, that people may control what they have acquired. Sociology enters the definition. Law is what law does.</p>
+<p><strong>Example.</strong> A factory wants to run; a lane wants sleep and clean air. Do not stop at "who commanded?" Ask which mix — hours, filters, a gap from the houses — wastes least. Analogy, not identity: limits in the manner of <em>M.C. Mehta</em> picture that weighing. They are not a transcript of Pound.</p>
+<p><strong>What they pushed back against.</strong> Law as a logical crystal, and law as bare command. He closes I→D→P. The definition becomes a verb. Beside Marx: Pound patches the machine; Marx asks who owns it. Fair dig — who appointed the engineer?</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Pound — law is social engineering: most wants, least friction, by weighing individual, public, and social interests.</p>
+</div>`,
+
+  "C.K. Allen": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Asked "where does law come from?", Austin's one pipe — sovereign commands, subject obeys — is too thin. Allen's map in <em>Law in the Making</em>: law is made in several ways, as one living system. Custom — practices already treated as binding. Precedent — what a higher court decided, and later courts follow. Legislation — Acts and rules. Equity — fairness that grew beside the common law, mostly absorbed, still a source to name. He is not a new school of justice. He is the sources toolkit. One chip only on this rail: Definitions / sources, not a second Historical or Analytical badge.</p>
+<p><strong>Example.</strong> One shop dispute, four doors. The Sale of Goods Act is legislation; a High Court quality case is precedent; a trade habit about payment day may be custom; a harsh forfeiture softened in court still smells of equity. An Indian sources answer also names the Constitution. Allen is the spine, not the whole list.</p>
+<p><strong>What they pushed back against.</strong> Answering a sources question with "command of the sovereign." Command theory cannot say why a custom or a case binds. He can sit beside custom (historical) and form (analytical) without moving house.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Allen — law in the making is custom, precedent, legislation, and equity together, not one command-pipe.</p>
+</div>`,
+
+  "American Realists (Holmes / Llewellyn / Frank)": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Realists say: stop admiring the rule in the book; watch the official. Three names, not copies. Holmes (<em>The Path of the Law</em>): law is a prediction of what courts will do. The "bad man" cares about the consequence, not the sermon. Llewellyn: paper rules under-determine the result — <em>rule-scepticism</em>. One sentence can be read two ways; the work is which reading the court sings. Frank: even a clear rule meets wobbly facts — <em>fact-scepticism</em>. Witnesses forget; the file is a story. Together: law-in-action, not law-in-books. The rail uses a span of years because Holmes's seed is 1897 and the school is taught after Pound.</p>
+<p><strong>Example.</strong> Same bail section, two Mondays, two benches. The text did not change; the surety demanded did. The law that person meets is Monday's decision. Analogy, not identity: this is not "Indian judges ignore the BNS." Facts, workload, and who is believed also move outcomes.</p>
+<p><strong>What they pushed back against.</strong> Gray still trusted the rule the court lays down. Pound still had a tidy interest chart. Realists distrust both. Analytical spine (no natural-law checksum), sociological habit (watch officials), minus Pound's neat scheduler.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> American Realists — law in action predicts official behaviour; paper rules (Llewellyn) and found facts (Frank) both wobble.</p>
+</div>`,
+
+  "Hans Kelsen": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Kelsen wants legal science free of morals and of sociology. "Pure" is that method, not a claim that the law is good. A system is a pyramid of norms, a <em>Stufenbau</em>. Each norm is valid because a higher one authorises it: bye-law by Act, Act by Constitution. At the top you stop, or you go in a circle, so you <em>presuppose</em> a basic norm, the <em>Grundnorm</em> — roughly, "the historically first constitution ought to be obeyed." That is an assumption, not a moral proof and not a gunman. Validity means "in the chain," not "fair."</p>
+<p><strong>Example.</strong> A challan is valid, in this sense, when its rule was made under the motor-vehicles law and that law sits under the Constitution you already treat as the starting ought. Illustration, not identity: 26 January 1950 is a new presupposition ("the Constitution ought to be obeyed"), not the sentence "<em>Grundnorm</em> = the Constitution," and not "the Vedas are the <em>Grundnorm</em>."</p>
+<p><strong>What they pushed back against.</strong> Austin's human sovereign. The person is replaced by a validity pyramid; the State <em>is</em> the legal order, not a second thing beside it. Middle of A→K→H. Hart will look instead at what officials actually accept.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Kelsen — validity is authorisation up to a presupposed <em>Grundnorm</em>; validity is not justice.</p>
+</div>`,
+
+  "H.L.A. Hart": `<div class="tl-learn">
+<p><strong>Break it down.</strong> Hart says Austin described a gunman, not a legal system. A robber's "money or your life" leaves you <em>obliged</em> (you pay from fear). It does not put you <em>under an obligation</em>. Law is a union of rules. Primary rules impose duties: do not steal. Secondary rules repair a society that has only those. The <em>rule of recognition</em> is the officials' test for "which rules are ours." The rule of change confers power to make or repeal. The rule of adjudication confers power to decide. A will or a contract is a recipe, not a threat. The ground is what officials accept.</p>
+<p><strong>Example.</strong> The Succession Act tells you how to make a will. Skip the signatures and you have not "disobeyed"; you have failed to use a power. Analogy, not identity: a recognition rule that points at the Constitution sits more softly beside a limited Constitution than Austin's unlimited sovereign. Hart did not draft Article 13.</p>
+<p><strong>What they pushed back against.</strong> He closes A→K→H. The gunman cannot explain powers, or officials who <em>accept</em> a rule rather than only fear it. Kelsen draws a chain; Hart describes the practice from the inside.</p>
+<p class="tl-exam-line"><strong>One-line for exam.</strong> Hart — primary duty-rules plus secondary rules of recognition, change, and adjudication; being obliged is not having an obligation.</p>
+</div>`
+};
+
+  timelines["juris-defs"].beats.forEach((beat) => {
+    if (jurisLearnMore[beat.name]) beat.learnMore = jurisLearnMore[beat.name];
+  });
+
   g.LLB.timelines = timelines;
   g.LLB.topicTimelines = {
     "j-def-evolution": [{ id: "juris-defs", mode: "full" }],
