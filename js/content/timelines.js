@@ -1090,7 +1090,10 @@ const jurisLearnMore = {
 </div>`
 };
   timelines["juris-defs"].beats.forEach((beat) => {
-    if (jurisLearnMore[beat.name]) beat.learnMore = jurisLearnMore[beat.name];
+    const note = jurisLearnMore[beat.name];
+    if (!note) return;
+    const picture = g.LLB.memoryFigure ? g.LLB.memoryFigure(beat.name) : "";
+    beat.learnMore = picture + note;
   });
 
   g.LLB.timelines = timelines;
