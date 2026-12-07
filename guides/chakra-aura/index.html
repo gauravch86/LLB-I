@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <meta name="description" content="A plain-language guide to chakras, the aura, and Sahaja Yoga. Scripture, a living tradition, and modern charts are kept apart, and the aim is explained without the promise of powers." />
+  <title>The subtle system, plainly</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23f4efe6' width='32' height='32' rx='6'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%239a4510' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%231f6a45'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,450;0,6..72,560;0,6..72,650;1,6..72,450&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3eee6;
+      --bg-2: #e7dfd2;
+      --card: #fffaf3;
+      --ink: #1c1915;
+      --muted: #5e574e;
+      --line: #ddd2c2;
+      --saffron: #9a4510;
+      --saffron-soft: #f3e2d2;
+      --indigo: #243056;
+      --center: #1f6a45;
+      --center-soft: #e5f2ea;
+      --left: #2a4f86;
+      --left-soft: #e6eef8;
+      --right: #a14b12;
+      --right-soft: #f8eadf;
+      --gold: #8a6a32;
+      --shadow: 0 16px 40px rgba(36, 28, 18, 0.06);
+      --serif: "Newsreader", "Iowan Old Style", Palatino, Georgia, serif;
+      --sans: Outfit, "Segoe UI", sans-serif;
+      --header: 4.25rem;
+      color-scheme: light;
+    }
+    :root[data-theme="dark"] {
+      --bg: #12151c;
+      --bg-2: #1a1f2a;
+      --card: #1c2230;
+      --ink: #f3ecdf;
+      --muted: #c4baad;
+      --line: #343b4d;
+      --saffron: #f0a36a;
+      --saffron-soft: #3a2a22;
+      --indigo: #d5def5;
+      --center: #8dceb0;
+      --center-soft: #1a2e26;
+      --left: #a9c4ee;
+      --left-soft: #1a2436;
+      --right: #f0b089;
+      --right-soft: #33241c;
+      --gold: #e2c98a;
+      --shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+      color-scheme: dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #12151c;
+        --bg-2: #1a1f2a;
+        --card: #1c2230;
+        --ink: #f3ecdf;
+        --muted: #c4baad;
+        --line: #343b4d;
+        --saffron: #f0a36a;
+        --saffron-soft: #3a2a22;
+        --indigo: #d5def5;
+        --center: #8dceb0;
+        --center-soft: #1a2e26;
+        --left: #a9c4ee;
+        --left-soft: #1a2436;
+        --right: #f0b089;
+        --right-soft: #33241c;
+        --gold: #e2c98a;
+        --shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1200px 500px at 10% -10%, var(--saffron-soft), transparent 50%),
+        radial-gradient(900px 400px at 110% 0%, var(--left-soft), transparent 46%),
+        var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.125rem;
+      line-height: 1.65;
+    }
+    a { color: var(--indigo); text-underline-offset: 0.18em; }
+    a:hover { color: var(--saffron); }
+    :focus-visible { outline: 3px solid var(--saffron); outline-offset: 3px; }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      background: var(--card);
+      color: var(--ink);
+      padding: 0.5rem 0.8rem;
+      z-index: 20;
+    }
+    .skip:focus { top: 0.5rem; }
+    .top {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+    .top-inner, .shell, .hero-inner { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
+    .top-inner { min-height: var(--header); display: flex; align-items: center; gap: 1rem; }
+    .mark {
+      font-family: var(--sans);
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .mark small { display: block; font-weight: 400; color: var(--muted); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+    .top nav { margin-left: auto; display: flex; gap: 0.35rem; }
+    .top a.mini, button.ghost {
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 0.45rem 0.8rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    button.ghost { min-height: 44px; }
+    .hero { padding: 2.5rem 0 1rem; }
+    .eyebrow, .kicker {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--saffron);
+      font-weight: 600;
+      margin: 0 0 0.6rem;
+    }
+    h1, h2, h3, h4 { font-weight: 560; letter-spacing: -0.02em; line-height: 1.15; }
+    h1 { font-size: clamp(2.3rem, 5vw, 4.2rem); margin: 0 0 0.8rem; max-width: 16ch; }
+    .deck { font-size: 1.35rem; max-width: 42rem; color: var(--ink); margin: 0 0 1.2rem; }
+    .five {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.7rem;
+      margin: 1.4rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .five li {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 0.85rem 0.9rem 1rem;
+      box-shadow: var(--shadow);
+      font-size: 0.98rem;
+    }
+    .five strong { display: block; font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.35rem; }
+    .shell { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 2.2rem; padding-bottom: 4rem; }
+    main { min-width: 0; }
+    .toc {
+      position: sticky;
+      top: calc(var(--header) + 1rem);
+      align-self: start;
+      max-height: calc(100vh - var(--header) - 2rem);
+      overflow: auto;
+      padding-right: 0.4rem;
+    }
+    .toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
+    .toc a {
+      display: block;
+      text-decoration: none;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 0.86rem;
+      line-height: 1.3;
+      padding: 0.28rem 0 0.28rem 0.7rem;
+      border-left: 2px solid var(--line);
+    }
+    .toc a:hover, .toc a[aria-current="true"] { color: var(--ink); border-left-color: var(--saffron); }
+    main section { scroll-margin-top: calc(var(--header) + 0.8rem); margin: 0 0 3rem; }
+    main h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 0 0 0.8rem; }
+    main h3 { font-size: 1.35rem; margin: 1.4rem 0 0.4rem; }
+    main p { max-width: 68ch; }
+    .panel, .card, .quote, .callout, .chakra, .day {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+    .quote { margin: 1rem 0; padding: 1.1rem 1.2rem 0.4rem; border-left: 5px solid var(--saffron); }
+    .quote p { font-size: 1.22rem; font-style: italic; }
+    .quote footer { font-family: var(--sans); font-style: normal; font-size: 0.85rem; color: var(--muted); margin-bottom: 0.9rem; }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.8rem 0 1rem; }
+    .badge {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      border-radius: 999px;
+      padding: 0.22rem 0.6rem;
+      border: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .b-text { background: var(--saffron-soft); }
+    .b-sahaja { background: var(--center-soft); }
+    .b-modern { background: var(--left-soft); }
+    .b-felt { background: var(--right-soft); }
+    .b-body { background: var(--bg-2); }
+    .grid-2, .grid-3, .channels { display: grid; gap: 0.8rem; }
+    .grid-2 { grid-template-columns: 1fr 1fr; }
+    .grid-3, .channels { grid-template-columns: repeat(3, 1fr); }
+    .card, .callout { padding: 1rem 1.05rem 0.4rem; }
+    .card h3, .callout h3 { margin-top: 0.2rem; }
+    .callout.warn { border-color: color-mix(in srgb, var(--saffron) 55%, var(--line)); }
+    .callout p:last-child, .card p:last-child, .chakra p:last-child { margin-bottom: 1rem; }
+    figure.diagram {
+      margin: 1rem 0 1.2rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 0.6rem 0.8rem 0.2rem;
+    }
+    figure.diagram svg { width: 100%; height: auto; display: block; }
+    figcaption { font-family: var(--sans); color: var(--muted); font-size: 0.92rem; padding: 0.2rem 0.4rem 0.8rem; }
+    .chakra { padding: 1rem 1.1rem 0.3rem; margin: 0.8rem 0; border-left: 7px solid var(--c, var(--gold)); }
+    .chakra header { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; flex-wrap: wrap; }
+    .pron { font-family: var(--sans); color: var(--muted); font-size: 0.92rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0 0.2rem; }
+    .hands { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.95rem; }
+    .hands th, .hands td { text-align: left; padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .hands th { font-weight: 600; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0 0.8rem; }
+    .filters button[aria-pressed="true"] { background: var(--indigo); color: var(--bg); border-color: var(--indigo); }
+    :root[data-theme="dark"] .filters button[aria-pressed="true"] { color: #12151c; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .filters button[aria-pressed="true"] { color: #12151c; }
+    }
+    .table-wrap { overflow-x: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+    table.data { width: 100%; min-width: 920px; border-collapse: collapse; font-family: var(--sans); font-size: 0.86rem; line-height: 1.4; }
+    table.data th, table.data td { padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+    table.data th { background: var(--bg-2); position: sticky; top: 0; }
+    table.data td:first-child, table.data th:first-child { position: sticky; left: 0; background: var(--card); min-width: 4.5rem; }
+    table.data th:first-child { background: var(--bg-2); }
+    table.data tr[hidden] { display: none; }
+    .day { padding: 1rem 1.15rem; }
+    .steps { margin: 0.4rem 0 1rem; padding-left: 1.2rem; max-width: 68ch; }
+    .steps li { margin: 0.45rem 0; }
+    .glossary { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem 1.2rem; }
+    .glossary dt { font-family: var(--sans); font-weight: 600; }
+    .glossary dd { margin: 0.15rem 0 0.2rem; color: var(--muted); }
+    footer.colophon { border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; color: var(--muted); font-size: 0.95rem; }
+    footer.colophon .top-inner { display: block; }
+    @media (max-width: 980px) {
+      .five { grid-template-columns: 1fr; }
+      .shell { grid-template-columns: minmax(0, 1fr); }
+      .toc { position: static; max-height: none; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 0.8rem 0.9rem; }
+      .grid-3, .channels, .grid-2, .glossary { grid-template-columns: 1fr; }
+      .top nav { display: none; }
+      #themeBtn { margin-left: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    @media print {
+      .top, .toc, .filters { display: none; }
+      body { background: white; color: black; }
+      .shell { display: block; width: auto; }
+      a { color: black; }
+      .card, .chakra, .quote, .callout { box-shadow: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="mark" href="#top">The subtle system<small>A first reading</small></a>
+      <nav aria-label="Page shortcuts">
+        <a class="mini" href="#sitting">First sitting</a>
+        <a class="mini" href="#tables">Full comparison</a>
+      </nav>
+      <button class="ghost" id="themeBtn" type="button" aria-pressed="false">Theme</button>
+    </div>
+  </header>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Chakras, the aura, and Sahaja Yoga</p>
+      <h1>Helping ourselves, told plainly</h1>
+      <p class="deck">A newcomer’s guide to the subtle system. It keeps classical scripture, Sahaja Yoga, and modern energy charts in their own voices, and it answers the hope that came with the notes: complete inner help, offered freely, without turning spirituality into a hunt for powers.</p>
+      <ol class="five">
+        <li><strong>01</strong> Three maps share words. They are three maps.</li>
+        <li><strong>02</strong> The aim in Sahaja Yoga is to become the Spirit, and to feel that as silence and a cool awareness.</li>
+        <li><strong>03</strong> The higher centers are forgiveness and integration. The old texts warn against chasing powers.</li>
+        <li><strong>04</strong> A person helps himself or herself by balancing memory and action until attention can rest in the present.</li>
+        <li><strong>05</strong> The awakening is taught as gentle and free. What takes years is character.</li>
+      </ol>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="toc" aria-label="On this page">
+      <ol>
+        <li><a href="#question">The note</a></li>
+        <li><a href="#kinds">Four kinds of sentence</a></li>
+        <li><a href="#picture">The picture</a></li>
+        <li><a href="#channels">Three channels</a></li>
+        <li><a href="#seven">Seven centers</a></li>
+        <li><a href="#hands">The hands</a></li>
+        <li><a href="#realization">Self-realization</a></li>
+        <li><a href="#above">Above the crown</a></li>
+        <li><a href="#powers">Powers</a></li>
+        <li><a href="#free">Free, and a life’s work</a></li>
+        <li><a href="#sitting">A first sitting</a></li>
+        <li><a href="#tables">The long comparison</a></li>
+        <li><a href="#mature">How it matures</a></li>
+        <li><a href="#sources">Sources and words</a></li>
+      </ol>
+    </nav>
+
+    <main id="main">
+      <section id="question">
+        <p class="kicker">01</p>
+        <h2>The note that came with the document</h2>
+        <blockquote class="quote">
+          <p>Still growing in spirituality is far from science. Awakening higher chakras and getting the energy of teleportation and telekinesis is not easy. Even to help ourselves completely should be free but not easy.</p>
+          <footer>Sent with the comparative notes on chakras, the aura, and Sahaja Yoga.</footer>
+        </blockquote>
+        <p>Those three sentences are serious, and they deserve a serious answer before any chart.</p>
+        <p>Spiritual growth and laboratory science ask different questions. Science asks what can be measured again under stated conditions. This tradition asks whether attention can become silent, whether love and balance grow in ordinary conduct, and whether a cool, steady awareness is felt on the hands and above the head. A yes to one question is not a yes to the other. Meditation research on stress, attention, and mood lives in the first language. Chakras, auras, and Kundalini live in the second. They can be spoken about in the same life. They are not the same kind of claim.</p>
+        <p>Teleportation and telekinesis are not the next lesson of the higher centers. In Sahaja Yoga the centers above the heart are collectivity, forgiveness, and integration. In classical yoga the famous “powers” are named, and then the practitioner is told that they obstruct liberation. A modern poster that assigns teleportation to “chakra 11” is a recent picture. It is not the <em>Sat-Chakra-Nirupana</em>, and it is not the aim Shri Mataji Nirmala Devi taught.</p>
+        <p>Helping ourselves completely is the promise this tradition actually makes. Sahaja means “born with you” and “spontaneous.” The knowledge is given without a fee. After the awakening, a person is taught to feel his or her own system and to correct attention without buying a priestly intermediary. That part matches the note exactly. The part that is not easy is also real, and it is moral rather than muscular: ego, old guilt, false certainty, doubt, and the long work of remaining human and kind on an ordinary Tuesday.</p>
+      </section>
+
+      <section id="kinds">
+        <p class="kicker">02</p>
+        <h2>Four kinds of sentence</h2>
+        <p>The original notes already refused to melt every chart into one ancient system. This page keeps that discipline, because a new reader is otherwise handed a rainbow, a deity, and a power in the same breath and told they are all “the chakra.”</p>
+        <div class="badges" aria-label="Labels used on this page">
+          <span class="badge b-text">Classical text</span>
+          <span class="badge b-sahaja">Sahaja Yoga teaching</span>
+          <span class="badge b-modern">Modern model</span>
+          <span class="badge b-felt">Contemplative experience</span>
+          <span class="badge b-body">Body and medicine</span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Classical text</h3>
+            <p>Sanskrit sources from different centuries describe channels called nadis, a coiled power called Kundalini, and lotus-centers. The familiar count — six centers on the spine and a thousand-petaled lotus at the crown — is set out with particular clarity in Purnananda’s sixteenth-century poem <em>Sat-Chakra-Nirupana</em>, read in English through Arthur Avalon’s <em>The Serpent Power</em> (1919). Other texts count differently. Petal numbers, seed syllables, elements, and deities belong to this ritual and philosophical world.</p>
+          </article>
+          <article class="card">
+            <h3>Sahaja Yoga teaching</h3>
+            <p>Shri Mataji Nirmala Devi (1923–2011) began giving self-realization publicly in 1970. Sahaja Yoga uses the classical names and adds its own map: three channels as past, future, and present; a Void around the navel; deities seated on the left, center, and right of several chakras; and cool vibrations on the palms as the sign that Kundalini has reached the fontanelle. That is a lineage’s teaching and the reported experience of its practitioners.</p>
+          </article>
+          <article class="card">
+            <h3>Modern model</h3>
+            <p>Seven colored aura layers, an Earth Star under the feet, a Soul Star above the head, and numbered centers 8 to 12 grew up in Theosophy and later energy-healing culture. They are contemporary symbolic models. A “Golden Crystal Age” poster that ties chakra 11 to teleportation is one of those models. It can be looked at. It should not be introduced as scripture.</p>
+          </article>
+          <article class="card">
+            <h3>Experience, and the body</h3>
+            <p>Silence, devotion, a felt coolness, and a widening of attention are contemplative experiences. People differ. A sensation is a real event in a life. It is not, by itself, a measurement of a field around the body. Chakras are not established anatomical organs. The plexuses of medical anatomy sit in the neighborhoods these maps point to. Pointing at a neighborhood is not the same as finding a lotus in the tissue. Nothing on this page replaces a clinician.</p>
+          </article>
+        </div>
+        <h3>A fifth confusion: sheaths are not auras</h3>
+        <p>The Taittiriya Upanishad describes five sheaths, the koshas: the body made of food, the sheath of breath, the sheath of mind, the sheath of understanding, and the sheath of bliss. The inquiry moves inward until it reaches the self those sheaths were covering. Modern writers sometimes line the five sheaths up with rainbow aura layers. The Upanishad is not describing seven colored bands around the skin. Koshas are an inward Vedantic ladder. Aura layers are a later outward picture.</p>
+      </section>
+
+      <section id="picture">
+        <p class="kicker">03</p>
+        <h2>One picture, before the three maps</h2>
+        <p>Start here, and let the tables wait. In this family of teachings a human being is more than flesh and more than a stream of thoughts. Through the trunk of the body runs a central channel. Two other channels flank it. Along the center are wheels of attention — chakras, from the Sanskrit for wheel — each said to hold a human quality in seed. At the base, in the triangular bone called the sacrum, lies Kundalini, taught as a maternal power coiled three and a half times, waiting to rise, clear the centers, and open the top of the head.</p>
+        <figure class="diagram">
+          <svg viewBox="0 0 700 540" role="img" aria-labelledby="fig1Title fig1Desc">
+            <title id="fig1Title">A schematic of three channels and seven centers</title>
+            <desc id="fig1Desc">A central vertical channel with seven centers from the base to the crown, a left channel and a right channel meeting near the brow, and a separate dotted sequence above the crown.</desc>
+            <rect x="0" y="0" width="700" height="540" fill="transparent" />
+            <text x="48" y="32" fill="currentColor" font-family="Outfit, sans-serif" font-size="14" opacity="0.75">Left · past</text>
+            <text x="168" y="32" fill="currentColor" font-family="Outfit, sans-serif" font-size="14" opacity="0.75">Present</text>
+            <text x="292" y="32" fill="currentColor" font-family="Outfit, sans-serif" font-size="14" opacity="0.75">Right · future</text>
+            <path d="M78 500 C 78 340, 150 250, 196 168" fill="none" stroke="#2a4f86" stroke-width="3" />
+            <path d="M342 500 C 342 340, 270 250, 224 168" fill="none" stroke="#a14b12" stroke-width="3" />
+            <line x1="210" y1="500" x2="210" y2="150" stroke="#1f6a45" stroke-width="4" />
+            <g font-family="Outfit, sans-serif" font-size="15" fill="currentColor">
+              <circle cx="210" cy="478" r="10" fill="#c4524a" /><text x="390" y="483">1  Mooladhara · innocence</text>
+              <circle cx="210" cy="428" r="10" fill="#d4a017" /><text x="390" y="433">2  Swadhisthana · pure knowledge</text>
+              <circle cx="210" cy="378" r="10" fill="#2f7d4a" /><text x="390" y="383">3  Nabhi · satisfaction</text>
+              <circle cx="210" cy="378" r="24" fill="none" stroke="#2f7d4a" stroke-width="1.5" stroke-dasharray="3 3" />
+              <text x="28" y="382">Void</text>
+              <circle cx="210" cy="318" r="10" fill="#c46b8a" /><text x="390" y="323">4  Heart · the Spirit</text>
+              <circle cx="210" cy="262" r="10" fill="#6a9ec4" /><text x="390" y="267">5  Vishuddhi · collectivity</text>
+              <circle cx="210" cy="206" r="10" fill="#8e8aa3" /><text x="390" y="211">6  Agnya · forgiveness</text>
+              <circle cx="210" cy="150" r="12" fill="#e6d27a" stroke="#1f6a45" /><text x="390" y="155">7  Sahasrara · integration</text>
+            </g>
+            <text x="210" y="78" text-anchor="middle" fill="currentColor" font-family="Outfit, sans-serif" font-size="13" opacity="0.75">Sahaja diagrams continue above</text>
+            <g fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6">
+              <circle cx="150" cy="100" r="6" />
+              <circle cx="172" cy="100" r="6" />
+              <path d="M188 100 h16" />
+              <circle cx="216" cy="100" r="3.5" />
+              <ellipse cx="252" cy="100" rx="16" ry="7" />
+            </g>
+          </svg>
+          <figcaption>An original schematic, not a reproduction of any Sahaja or twelve-chakra poster. The dotted marks above the crown are diagram-language from Sahaja charts. They are explained later, beside the modern centers 8–12, and they are not the same drawing.</figcaption>
+        </figure>
+        <p>Classical yoga says there are many thousands of nadis, and three that matter most: Ida on the left, Pingala on the right, Sushumna in the center. Sahaja Yoga teaches the same three under a simple psychology. The left carries the past, desire, memory, and emotion, and ends as the superego. The right carries the future, planning, and action, and ends as the ego. The center is the present, and it is the path on which Kundalini is said to rise. Most of a life is spent on the two sides. The central channel, in this teaching, becomes a lived experience when self-realization awakens it.</p>
+        <p>“Yoga” in this context means union: individual awareness joining a larger awareness. It does not mean a sequence of postures. Postures can be healthy exercise. They are not this map.</p>
+      </section>
+
+      <section id="channels">
+        <p class="kicker">04</p>
+        <h2>Left, right, and center</h2>
+        <p>This is the part a chart of twelve colored rays usually skips, and it is the part a new person can actually use. Sahaja Yoga reads exhaustion and ambition as traffic on two channels. The work is not to destroy either side. Emotion and action are both human. The work is to stop living in only one of them.</p>
+        <div class="channels">
+          <article class="card" style="background: var(--left-soft)">
+            <h3>Left channel</h3>
+            <p>Ida, the moon channel. Past, desire, memory, the subconscious, the store of conditionings. It ends, in the teaching, as the superego toward the right temple. Joy is called its pure quality. When it dominates, the person loops through guilt, heaviness, lethargy, and old scenes.</p>
+          </article>
+          <article class="card" style="background: var(--center-soft)">
+            <h3>Central channel</h3>
+            <p>Sushumna, the present. Ascent, balance, the channel on which Kundalini is said to rise and enlighten the centers. The state they name here is thoughtless awareness: alert, in the moment, without a commentary running. Coolness on the hands is read as this channel being open.</p>
+          </article>
+          <article class="card" style="background: var(--right-soft)">
+            <h3>Right channel</h3>
+            <p>Pingala, the sun channel. Future, planning, physical and mental action. It ends as the ego toward the left temple. Its pure quality is responsible action and attention. When it dominates, the person is hot, sharp, competitive, unable to stop organizing the next hour.</p>
+          </article>
+        </div>
+        <div class="table-wrap" style="margin-top: 0.9rem">
+          <table class="data" style="min-width: 640px">
+            <caption class="pron" style="caption-side: bottom; padding: 0.6rem">How Sahaja Yoga reads an ordinary mood. This is pastoral language inside a tradition, not a diagnosis.</caption>
+            <thead>
+              <tr><th>When attention is stuck in</th><th>The teaching calls it</th><th>The quality it wants restored</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Memory, guilt, heaviness, “what they did to me”</td><td>Left channel, superego</td><td>Joy, pure desire, a heart that can drop the past</td></tr>
+              <tr><td>Plans, pressure, anger, being right</td><td>Right channel, ego</td><td>Action that can bow, and then stop</td></tr>
+              <tr><td>This hour, quietly, without a speech about it</td><td>Central channel</td><td>Ascent. Nothing extra has to be added.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>There is a crossing at the brow that confuses everyone once, and then becomes clear. The right channel climbs the right side of the body and finishes as ego on the <em>left</em> side of the head. The left channel climbs the left side of the body and finishes as superego on the <em>right</em> side of the head. Sahaja Yoga places Buddha with the ego and Mahavira with the superego, and places Jesus and Mary at the center as forgiveness. Those names are this tradition’s way of personifying the gate. They are not the official doctrines of Buddhism, Jainism, or Christianity.</p>
+        <p>The classical poems describe three knots, the granthis, that block the rise in the central channel. They are commonly placed at the root (Brahma granthi, survival and the pull of the senses), at the heart (Vishnu granthi, emotion, will, and personal dharma; some accounts include the navel in this middle knot), and at the brow (Rudra granthi, individual mind and spiritual pride). Sahaja Yoga tells the same human problem in its own words: the Kundalini rises when the two balloons of ego and superego soften, especially through forgiveness. Same neighborhood of meaning. Different technical vocabulary.</p>
+      </section>
+
+      <section id="seven">
+        <p class="kicker">05</p>
+        <h2>The seven centers, in the order a life actually needs them</h2>
+        <p>Each center below is introduced as Sahaja Yoga teaches it, with the classical note beside it. Spellings differ: Mooladhara and Muladhara, Agnya and Ajna, Vishuddhi and Vishuddha. Same neighborhoods. Where the element or the color disagrees, the disagreement is the lesson.</p>
+        <div class="callout warn">
+          <h3>The colors do not agree, and that is all right</h3>
+          <p>Western charts paint a rainbow: red at the root, then orange, yellow, green, blue, indigo, violet at the crown. Sahaja Yoga paints the qualities of presiding deities: coral, yellow, green, pink, light blue, white, and at the crown every color together. Classical Tantra paints the geometry of the elements — a yellow square, a white crescent, a red triangle — which matches neither rainbow. A book that announces one correct color has chosen one map.</p>
+          <p>The elements disagree too. Classical Tantra gives earth, water, fire, air, and ether to the first five centers. Sahaja charts give earth to Mooladhara, fire to Swadhisthana, water to the nabhi and the Void, air to the heart, ether to the throat, and light to Agnya. Learn which book you are holding.</p>
+        </div>
+
+        <article class="chakra" id="mooladhara" style="--c:#c4524a">
+          <header>
+            <h3>1 · Mooladhara</h3>
+            <span class="pron">moo-lah-DHAH-ra · classical Muladhara · “root support”</span>
+          </header>
+          <div class="meta"><span class="badge b-sahaja">Innocence, wisdom, dignity</span><span class="badge b-text">Earth · 4 petals · LAM</span></div>
+          <p>People point to the base of the spine. Sahaja Yoga places the chakra of innocence at the pelvic plexus, and places Kundalini herself in the sacrum, the triangular bone, coiled three and a half times. The tradition sometimes distinguishes those two seats. Shri Ganesha is the deity of the chakra: the pure, undivided attention of a child who is not naïve.</p>
+          <p>The <em>Sat-Chakra-Nirupana</em> describes a yellow square of earth, four crimson petals, the seed syllable LAM, and the deities Brahma and Dakini. Ganesha as threshold guardian is a widespread Hindu and Sahaja emphasis; the sixteenth-century poem’s presiding pair is Brahma and Dakini. Both facts can stand.</p>
+          <p>When this center is steady, the teaching says a person has simple joy and a sense of direction. It reads sexual obsession, disgust at ordinary life, and a fascination with occult display as disturbances here. The gentle work is to sit and place the left hand toward the earth, and to ask for innocence. Nothing is forced up the spine.</p>
+        </article>
+
+        <article class="chakra" id="swadhisthana" style="--c:#d4a017">
+          <header>
+            <h3>2 · Swadhisthana</h3>
+            <span class="pron">svah-dhish-TAH-na · classical Svadhisthana</span>
+          </header>
+          <div class="meta"><span class="badge b-sahaja">Pure knowledge and creativity</span><span class="badge b-text">Classical: water · 6 petals · VAM</span></div>
+          <p>Sahaja Yoga places this center at the aortic plexus, in the lower abdomen, and says it turns around the region of the navel. Shri Brahmadeva stands for creativity; Shri Saraswati for pure knowledge. Together they are the capacity to see clearly and to make something living, rather than to spin opinions.</p>
+          <p>Classical Tantra paints a white crescent of water, six vermilion petals, the seed syllable VAM, Vishnu and the power Rakini. Sahaja charts call the same named center fire. Hold both descriptions as tradition-specific. The everyday reading in Sahaja teaching: overthinking, false certainty, contempt for beauty, and the damage they associate with alcohol and hallucinogens. The remedy they offer is not more thinking. It is a cleaner attention.</p>
+        </article>
+
+        <article class="chakra" id="nabhi" style="--c:#2f7d4a">
+          <header>
+            <h3>3 · Nabhi, and the Void around it</h3>
+            <span class="pron">NAH-bhee · related to classical Manipura, “city of the gem”</span>
+          </header>
+          <div class="meta"><span class="badge b-sahaja">Satisfaction, dharma, peace</span><span class="badge b-text">Classical Manipura: fire · 10 petals · RAM</span></div>
+          <p>The nabhi is the navel center, pointed at the solar plexus. Its quality is “enough”: generosity, right conduct, and peace in the household. Sahaja Yoga seats Gruha Lakshmi on the left (the home), Lakshmi and Vishnu in the center (welfare and dharma), and Raja Lakshmi on the right (the hunger for status and accumulation). Classical Manipura is a red downward triangle of fire, ten dark petals, Rudra and Lakini. Sahaja charts associate this region with water. Related centers, not identical street addresses.</p>
+          <p>Around the nabhi Sahaja Yoga draws the Void, Bhavasagara, the ocean of illusion. It is not one of the classical six spinal lotuses. The deity is the Guru principle — Adi Guru Dattatreya and the ten primordial masters. The quality is to become one’s own master. This is the center the tradition links both to fanaticism and false teachers, and to the moment a person stops hiring someone else to hold his or her conscience. “Helping ourselves” lives here, after realization, because the system can be felt on one’s own fingertips. Becoming one’s own master still includes learning the practice from the living, free tradition, rather than inventing a private method from a poster.</p>
+        </article>
+
+        <article class="chakra" id="heart" style="--c:#c46b8a">
+          <header>
+            <h3>4 · Heart, Anahata</h3>
+            <span class="pron">un-AH-ha-ta · “the unstruck sound”</span>
+          </header>
+          <div class="meta"><span class="badge b-sahaja">Spirit, love, security</span><span class="badge b-text">Air · 12 petals · YAM</span></div>
+          <p>In the center of the chest, at the cardiac plexus, the tradition places the Spirit: a witness already pure, compared often to a diamond that the weather of the personality does not scratch. The left heart is Shiva and Parvati — existence, motherly love, joy. The center is Jagadamba, also spoken of as Durga — protection and confidence. The right heart is Rama and Sita — responsibility in relationship.</p>
+          <p>Classical Tantra draws a smoke-colored six-pointed figure of air, twelve deep-red petals, the seed syllable YAM, Ishana and Kakini. Sahaja teaching often reads a catch on the left heart through the relationship with the mother, and on the right through the father. That is the tradition’s psychology. It is not a verdict on any parent. The gesture is simple: the right hand rests on the heart, and the person remembers, “I am the pure Spirit.” In this teaching the Spirit is not manufactured by the sentence. The sentence turns the face toward what is already there.</p>
+        </article>
+
+        <article class="chakra" id="vishuddhi" style="--c:#6a9ec4">
+          <header>
+            <h3>5 · Vishuddhi</h3>
+            <span class="pron">vi-SHOOD-dhee · classical Vishuddha · “purity”</span>
+          </header>
+          <div class="meta"><span class="badge b-sahaja">Collectivity and the witness</span><span class="badge b-text">Ether · 16 petals · HAM</span></div>
+          <p>At the base of the throat, the cervical plexus. The quality is sweet speech, self-respect without pride, and the felt sense that other people are part of the same life. Left: Vishnumaya, self-esteem, and the dropping of guilt. Center: Radha and Krishna, collectivity and a detached witness. Right: Yashoda, diplomacy and respect. Classical Tantra: a white circle of space, sixteen smoky-purple petals, the seed syllable HAM, Sadashiva and Shakini.</p>
+          <p>Guilt, sarcasm, isolation, and a sharp tongue are the disturbances they name. The witness, in plain words, is the one who can see a reaction arise and not have to become it. Some Sahaja sittings use divine names from more than one religion at this center, because collectivity is the doctrine, not an accident. Between the throat and the brow, Sahaja Yoga also teaches a Hamsa center of discretion: the ability to see what is good, and to stop hunting faults. Hamsa is not an eighth classical chakra, and it is not “chakra 8” on a modern poster.</p>
+        </article>
+
+        <article class="chakra" id="agnya" style="--c:#8e8aa3">
+          <header>
+            <h3>6 · Agnya</h3>
+            <span class="pron">UG-nya · classical Ajna · “command”</span>
+          </header>
+          <div class="meta"><span class="badge b-sahaja">Forgiveness, thoughtless awareness</span><span class="badge b-text">2 petals · the pranava, OM</span></div>
+          <p>People touch the brow. The teaching points to the optic chiasm, inside, where the two side channels meet. It is called the narrow gate. Classical accounts place it beyond the five elements, in the mind, with two pale petals, the power Hakini, and Paramashiva. Sahaja charts speak of light here. The functional sign, in both the careful reading of the old texts and in Sahaja teaching, is a reduction of compulsive thought. It is not a paranormal talent.</p>
+          <p>Sahaja Yoga is specific about who stands where. Mahavira on the superego, toward the right temple: freedom from conditionings. Buddha on the ego, toward the left temple: freedom from the need to dominate. Jesus and Mary in the center: forgiveness. The work is concrete. The right hand rests across the forehead, and forgiveness is offered to particular people, including oneself. A vague mood of being “a forgiving person” is not what they mean. When the two balloons soften, they say, Kundalini can pass and open the fontanelle.</p>
+        </article>
+
+        <article class="chakra" id="sahasrara" style="--c:#c6a15b">
+          <header>
+            <h3>7 · Sahasrara</h3>
+            <span class="pron">sa-has-RAH-ra · the thousand-petaled lotus</span>
+          </header>
+          <div class="meta"><span class="badge b-sahaja">Integration, silence, self-realization</span><span class="badge b-text">Brahmarandhra, the door at the crown</span></div>
+          <p>Sahaja Yoga points to the limbic area and to the fontanelle, Brahmarandhra, the “door of Brahman” at the top of the head. Here every other center is said to be integrated. The tradition speaks of Shri Kalki and of the Adi Shakti, the primordial mother, and of collective consciousness. Doubt — in oneself, and in the divine — is the catch they name at this lotus.</p>
+          <p>Classical Tantra, in the closing movement of the <em>Sat-Chakra-Nirupana</em>, unfolds inside and above this lotus a lunar region, the sixteenth digit of the moon called ama-kala from which nectar is said to drip, nirvana-kala, the crescent, the subtle sound nada, and bindu, the point. The state beyond ordinary mind is called unmani. Those are subtle principles of meditation. They are the ancestors of the “above the crown” conversation. They are not a stack of psychic skills.</p>
+        </article>
+      </section>
+
+      <section id="hands">
+        <p class="kicker">06</p>
+        <h2>Why the hands matter</h2>
+        <p>Sahaja Yoga teaches that after self-realization the centers can be felt on the hands. Cool, steady awareness on the palms and above the fontanelle is read as balance. Heat, prickling, heaviness, or a dead numbness on one finger is read as a “catch”: that center is tired or blocked, and Kundalini’s rising is hindered there. The same teachers also say: do not stare at the catch. Keep attention on the Kundalini and on the quality. Chasing sensation is how a simple practice becomes anxiety.</p>
+        <div class="table-wrap">
+          <table class="hands">
+            <caption class="pron" style="caption-side: bottom; padding: 0.7rem">The hand chart as published in Sahaja Yoga beginner material. Both palms, facing up. Which hand is speaking tells the side.</caption>
+            <thead>
+              <tr><th>Place on either hand</th><th>Center</th><th>If the left hand speaks</th><th>If the right hand speaks</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Heel of the palm</td><td>Mooladhara</td><td>Left side, emotion and the past</td><td>Right side, action and the ego</td></tr>
+              <tr><td>Thumb</td><td>Swadhisthana</td><td>Left side</td><td>Right side</td></tr>
+              <tr><td>Index finger</td><td>Vishuddhi</td><td>Left side</td><td>Right side</td></tr>
+              <tr><td>Middle finger</td><td>Nabhi; outer part often read as the Void</td><td>Left side</td><td>Right side</td></tr>
+              <tr><td>Ring finger</td><td>Agnya</td><td>Superego side</td><td>Ego side</td></tr>
+              <tr><td>Little finger</td><td>Heart</td><td>Left heart</td><td>Right heart</td></tr>
+              <tr><td>Center of the palm</td><td>Sahasrara</td><td colspan="2">Coolness here, and above the head, is the sign they treasure</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A second correspondence is also taught, and it should not be mashed into the first. As regions of the body, the hands and arms are linked with Vishuddhi, and the feet and legs with Swadhisthana. The finger map is for reading centers during meditation. The region map is about where a center expresses in the body. Two instruments. One tradition.</p>
+        <p>The practical rule in their classes: the right hand is used on the left side and on the central channel; the left hand is used on the right side. A catch felt equally on both hands is read as central. All of this is how the tradition trains attention. A hot finger is not a medical finding. Pain, numbness that worries you, chest symptoms, or a change in mood that will not pass belong with a doctor or a mental-health clinician. Keep any treatment you have already been given.</p>
+        <p>One ethical line, because vibratory sensitivity can be misused. Sahaja Yoga says an established person may feel coolness from what is compatible with the Spirit and heat from what is not, including from places and from questions. The same teaching says an unsettled person misreads the hands. A sensation is a clue inside the practice. It is not a license to condemn another human being.</p>
+      </section>
+
+      <section id="realization">
+        <p class="kicker">07</p>
+        <h2>What self-realization means here</h2>
+        <p>Asked about the highest goal, Shri Mataji told questioners to begin with becoming the Spirit — the reflection of the divine in the heart — and to feel that on the central nervous system. She treated still higher talk, offered too early, as a way of confusing people. The first gift is self-realization. God-realization, in the way this page uses the words later, is that gift grown into a life.</p>
+        <p>The event, as Sahaja Yoga describes it, is simple to narrate and easy to misunderstand. Kundalini rises from the sacrum through the central channel, nourishes the centers, passes Agnya, and pierces the fontanelle. Thought becomes quiet. Many people report a cool breeze on the palms or in the hands held above the head. Some feel little at the first sitting and more over weeks. The tradition’s own gloss says both happen. Absence of a dramatic feeling is not failure. Heat, pressure, visions, and voices are not the certificate. The integration test written into the original notes is the right one: conduct, clarity, compassion, steadiness, and freedom from spiritual pride.</p>
+        <p>Afterward, the tradition says, the person can give the same awakening to others, the image they use being one candle lighting another, and can begin to feel the subtle system. That is the “power” this path actually talks about. It is a spiritual claim about sensitivity and about passing on an inner awakening. It is a different claim from moving a physical object across a room.</p>
+        <p>A meeting, if it is this tradition, is free. You sit. Someone who meditates, or a recording from the tradition’s own free teaching, takes you through the awakening. Nobody should ask you to pay for self-realization, to keep the knowledge secret, or to cut yourself off from your family. Payment, secrecy, and isolation are, in Shri Mataji’s own public teaching, signs that what is being sold is not this. Country organizations list collectives; three public doorways are <a href="https://shrimataji.org/sahaja-yoga/">Shri Mataji’s Sahaja Yoga introduction</a>, the <a href="https://sahajayoga.org.in/human-subtle-system-sahaja-yoga">Indian Sahaja Yoga page on the subtle system</a>, and <a href="https://www.freemeditation.com.au/resources/subtle-system/">Free Meditation’s subtle-system primer</a>.</p>
+      </section>
+
+      <section id="above">
+        <p class="kicker">08</p>
+        <h2>Above the crown: two drawings, one poster</h2>
+        <p>Once the fontanelle opens, attention in these teachings is said to enter a silence that the spine cannot contain. Three different cultures then start drawing. They are worth knowing. They are not one ladder with twelve rungs.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Classical Tantra</h3>
+            <p>Inside and above Sahasrara the poem speaks of the moon’s region, nectar, nirvana-kala, the crescent, nada (the unstruck inner sound), and bindu (the point where Shiva and Shakti are united). The summit-word is unmani, beyond ordinary mind. These are principles inside a single lotus and its crown, not five extra organs floating over the hair.</p>
+          </article>
+          <article class="card">
+            <h3>Sahaja diagrams</h3>
+            <p>Some Sahaja charts continue upward in their own names: the seats of Adi Shakti and Sadashiva; Atma and Paramatma, drawn as rows of lights, “the drop becomes the ocean”; the crescent Ardha Bindu and Amruta Dayini, the giver of nectar; Bindu, “no length or breadth”; and Valaya, the circle that limits the Mother’s power, called Poorna Stithi, the complete state. That is lineage picture-language for completion.</p>
+          </article>
+          <article class="card">
+            <h3>The modern 8–12</h3>
+            <p>Twentieth-century and later charts add an Earth Star under the feet and, above the head, a Soul Star, a “soul blueprint,” a stellar gate, a galactic center, and a universal or monadic center. One such poster puts teleportation, bi-location, and telekinesis on chakra 11, and clairvoyance and out-of-body travel on the crown as “programs” for chakra 8. That poster is a modern belief chart.</p>
+          </article>
+        </div>
+        <p>Placing these three side by side can be contemplative. The original document did that, and it warned that the labels are not historical equivalents. This page repeats the warning in plainer words, because the poster’s vocabulary is louder than the warning.</p>
+        <p>Read the Sahaja sentences on their own chart. Bindu is awareness become so subtle that it has no length and no breadth. Valaya is a circle of completion. “The drop becomes the ocean” is a metaphor of union used across Indian spirituality, and used by Shri Mataji for the joining of individual and collective consciousness. None of those sentences is a claim that a human body can relocate itself, or that attention can push a physical object. Where a modern poster says “travel beyond time and space,” the older language is talking about the mind’s release from ordinary measuring, inside meditation.</p>
+      </section>
+
+      <section id="powers">
+        <p class="kicker">09</p>
+        <h2>What the classical tradition actually said about powers</h2>
+        <p>The desire in the note — that higher centers might yield the energy of teleportation and telekinesis — has a real ancestor. It is not a scientific ancestor. Later Hindu texts name eight attainments, the ashta siddhi: minuteness, vastness, heaviness, lightness, reaching what is remote, freedom of will toward the elements, sovereignty, and control. Patanjali’s Yoga Sutras, in the chapter called Vibhuti Pada, describe a series of knowledges and powers that meditative absorption is said to confer. The two lists are cousins. They are not a physics textbook, and this page will not turn them into a method.</p>
+        <blockquote class="quote">
+          <p>te samādhāv upasargā vyutthāne siddhayaḥ</p>
+          <footer>Yoga Sutra 3.37. “These are obstacles to samādhi, and accomplishments for the outgoing mind.”</footer>
+        </blockquote>
+        <p>Vyasa’s ancient comment says the powers disturb absorption because they bring wonder and excitement, while for a mind that is turned outward they count as achievements. The practical reading, taught for centuries, is that a siddhi may appear and must not be kept as a goal. It flatters the very ego yoga is meant to quiet. Modern readers sometimes stretch “lightness” and “reaching the remote” toward levitation, teleportation, or moving objects without contact. The Sanskrit words sit inside a pre-modern metaphysics of consciousness. They do not describe a measured force. Laboratory science has not established teleportation or telekinesis as human abilities.</p>
+        <p>Sahaja Yoga’s founder set the syllabus in the other direction. The first goal is to become the Spirit. Miracles and personal powers were not the course. The powers the tradition does speak of are inward: vibratory awareness, the ability to correct one’s own attention, and the ability to offer self-realization to another person without payment. Even those remain spiritual claims. They are judged, inside the tradition, by whether the person becomes more loving, more truthful, and less proud.</p>
+        <p>So the hard sentence in the note can be kept, and aimed at the right target. Awakening the higher centers is not easy. The higher centers, authentically named, are forgiveness at Agnya and integration at Sahasrara, and then a silence the charts only gesture toward. What is not easy is becoming that. Acquiring a power of moving matter was never the assignment, and treating it as the assignment is the obstacle the Yoga Sutra names.</p>
+      </section>
+
+      <section id="free">
+        <p class="kicker">10</p>
+        <h2>Free, and still a life’s work</h2>
+        <p>Shri Mataji’s public teaching is unambiguous about money. Spirituality cannot be sold. A person who can be purchased may be hired; that person cannot be the master. Self-realization, in the institutions that have stayed with her instruction, is offered without a fee, and those who pass it on are told not to charge. “Helping ourselves completely should be free” is not a modern complaint laid on top of the tradition. It is the tradition.</p>
+        <p>“Sahaja” is the other half, and it prevents a misunderstanding. She taught that Kundalini is the seeker’s own mother, that the rising is a spontaneous living process, and that frightening stories of madness and convulsion come from people who were forcing a power they did not know how to awaken. The difficulty is not a fee, and it is not a violent technique. Anyone who offers to open your chakras by extreme breathing, secret payments, or a struggle against the body is teaching something else.</p>
+        <p>Where, then, is the “not easy”? The tradition names it without romance.</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>What resists</h3>
+            <p>The ego wants a special experience and a rank. The superego keeps guilt, fear, and old identities. The Void is where a false teacher or a fanatic certainty can catch a sincere person. Sahasrara is where doubt talks all night. And there is Tuesday: work, family, fatigue, the email written too sharply. A meditation that cannot survive Tuesday has not become a life.</p>
+          </article>
+          <article class="card">
+            <h3>What is asked</h3>
+            <p>Short, regular attention. Forgiveness with names attached. Moderation in food, sleep, speech, and sex, rather than heroic fasting. Company of people who meditate without competition. Honesty when the hands feel hot. The willingness to be ordinary. Shri Mataji’s image of the drop and the ocean is the opposite of a spiritual career.</p>
+          </article>
+        </div>
+        <div class="day">
+          <h3>An ordinary day, as this path describes it</h3>
+          <p>Someone sits for twelve minutes in the morning and forgives one real resentment. At work the right side starts: comparison, speed, a cutting sentence. The right palm feels hot. In the teaching, that is a right-channel catch. The person does not analyze it for an hour. The left hand rests open for a moment, the sentence is rewritten, attention goes briefly above the head. In the evening there is heaviness and replay. That is read as the left side. A warm foot soak and an earlier night are the ordinary remedy. Over months, the test is whether the people who live with this person find more patience in the house. No object moves across the table. The help is real anyway.</p>
+        </div>
+      </section>
+
+      <section id="sitting">
+        <p class="kicker">11</p>
+        <h2>A first sitting</h2>
+        <p>This is an orientation in the public Sahaja Yoga style. A webpage is not the initiation. If you can, sit once with a free collective, or follow the tradition’s own recorded guidance, and learn the closing gesture by eye. Ten to fifteen minutes is enough. The same length in the evening is enough. Longer is not holier.</p>
+        <ol class="steps">
+          <li>Sit on a chair or the floor. The spine is comfortably upright, not braced. Both hands rest open, palms up, on the thighs. Let the eyes close.</li>
+          <li>Breathe as you breathe when you are safe. Do not hold the breath, and do not speed it.</li>
+          <li>Bring attention to the center of the chest. In this tradition people inwardly address the divine power as Mother and say, “I am the pure Spirit.” If that form of address is not yours yet, keep the same attention in silence. The meaning is remembrance, not a performance.</li>
+          <li>Rest the right hand lightly across the forehead. Forgive particular people, and forgive yourself. Then return the hand to the lap.</li>
+          <li>Raise attention to the top of the head and a little above it. Sit. Thoughts will arrive. Let them leave without a fight. The state being pointed at is thoughtless awareness: you are present, and the commentary has paused. Do not press on the skull. In an adult the fontanelle is closed bone; Brahmarandhra is a subtle idea of a door, not a place to push.</li>
+          <li>Close in the way beginner sittings commonly show. The left hand stays on the lap, palm up. The right hand rises along your left side, passes over the head, and comes down your right side, slowly, seven times. Then the left hand circles above the head seven times and comes down in front of the body. That circle is the bandhan, a protective gesture in this tradition. If a detail feels uncertain, copy a live demonstration rather than inventing a variation.</li>
+          <li>If you want a grounding afterward, sit for about ten minutes with the feet in comfortably warm water. Skip this if the skin is broken, if you have a condition that makes soaking the feet unwise, or if a clinician has said not to.</li>
+        </ol>
+        <div class="callout warn">
+          <h3>Safeguards</h3>
+          <p>Do not add prolonged breath retention, forceful body locks, hyperventilation, sleep deprivation, extreme fasting, intoxicants, or any attempt to drive energy up the spine. Classical Hatha does contain locks, seed-syllable repetition, and gazing practices. They belong with a qualified teacher of that art. They are not the Sahaja beginner path, and they are not required for anything on this page.</p>
+          <p>Stop if a sitting brings chest pain, fainting, panic, lasting insomnia, disorientation, or a loss of ordinary functioning. Seek medical or mental-health care. Tell a clinician you already have if you live with a psychiatric condition; intense meditation can agitate some people. Meditation can sit beside treatment. It must not replace it.</p>
+          <p>Judge the month by conduct. Visions, heat, pressure, rank, and any claim of a new physical power are the wrong scoreboard.</p>
+        </div>
+      </section>
+
+      <section id="tables">
+        <p class="kicker">12</p>
+        <h2>The long comparison</h2>
+        <p>The tables keep the work of the original document: every tier from a modern “earth star” under the feet through the seven centers to the five labels people stack above the head. The last column says how the alignment should be read. Filters only hide rows; they do not change them. On a phone, swipe a table sideways. The rank stays in place.</p>
+        <div class="filters" role="group" aria-label="Filter the comparison">
+          <button type="button" aria-pressed="true" data-filter="all">All tiers</button>
+          <button type="button" aria-pressed="false" data-filter="seven">The seven centers</button>
+          <button type="button" aria-pressed="false" data-filter="above">Above the crown</button>
+          <button type="button" aria-pressed="false" data-filter="modern">Modern additions</button>
+        </div>
+        <div class="table-wrap">
+          <table class="data" id="master">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Where people point</th>
+                <th>Sahaja Yoga</th>
+                <th>Classical Tantra</th>
+                <th>Modern aura or 12-chakra label</th>
+                <th>How to read the alignment</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-tier="modern">
+                <td>0</td>
+                <td>Below the feet</td>
+                <td>No separate chakra. The Earth element, the feet, and Mother Earth. Foot-soaking is the ordinary grounding.</td>
+                <td>The earth element at Muladhara, and lower realms (patala) in cosmology. Not a numbered chakra under the soles.</td>
+                <td>Earth Star. Sometimes given the seed syllable HUM and a black or brown color.</td>
+                <td>A modern picture of grounding. HUM is not the classical LAM of the root. Useful as a metaphor. Not scripture.</td>
+              </tr>
+              <tr data-tier="seven">
+                <td>1</td>
+                <td>Base of the spine, pelvic plexus; Kundalini in the sacrum</td>
+                <td>Mooladhara. Shri Ganesha. Innocence and wisdom. Coral red.</td>
+                <td>Muladhara. Yellow square, earth, four crimson petals, LAM, Brahma and Dakini. Kundalini coiled 3½ times.</td>
+                <td>Root. First aura layer often called etheric, painted red.</td>
+                <td>The strongest shared center in all three maps. Deity and color still differ.</td>
+              </tr>
+              <tr data-tier="seven">
+                <td>2</td>
+                <td>Lower abdomen; Sahaja says the aortic plexus</td>
+                <td>Swadhisthana. Brahmadeva and Saraswati. Pure knowledge, creativity. Yellow. Sahaja charts say fire.</td>
+                <td>Svadhisthana. White crescent, water, six vermilion petals, VAM, Vishnu and Rakini.</td>
+                <td>Sacral. Second layer often called the emotional body, painted orange.</td>
+                <td>Same name. The element is fire in one tradition and water in the other. Do not “correct” either into the other.</td>
+              </tr>
+              <tr data-tier="seven">
+                <td>3</td>
+                <td>Navel, solar plexus, and the Void around it</td>
+                <td>Nabhi: Lakshmi and Vishnu, with household and royal aspects on the sides. Satisfaction. Green. Void: the Guru principle, one’s own mastery. Sahaja charts say water.</td>
+                <td>Manipura. Red downward triangle, fire, ten dark petals, RAM, Rudra and Lakini. The Void is not a classical spinal lotus.</td>
+                <td>Solar plexus. Third layer often called the mental body, painted yellow.</td>
+                <td>Nabhi and Manipura are related, not identical. Sahaja’s Void is an addition, and it is where “be your own master” is taught.</td>
+              </tr>
+              <tr data-tier="seven">
+                <td>4</td>
+                <td>Center of the chest, cardiac plexus</td>
+                <td>Anahata. Jagadamba in the center, Shiva-Parvati on the left, Rama-Sita on the right. Spirit, love, security. Pink.</td>
+                <td>Anahata. Smoke-colored six-pointed air yantra, twelve deep-red petals, YAM, Ishana and Kakini.</td>
+                <td>Heart. Fourth layer often called the astral body, painted green or pink.</td>
+                <td>Shared center. Sahaja’s left and right hearts are a lineage psychology of relationship. The classical yantra is a different drawing.</td>
+              </tr>
+              <tr data-tier="seven">
+                <td>5</td>
+                <td>Base of the throat, cervical plexus</td>
+                <td>Vishuddhi. Radha-Krishna in the center, Vishnumaya left, Yashoda right. Collectivity, witness, sweet speech. Light blue. Hamsa, just above, is discretion.</td>
+                <td>Vishuddha. White circle, ether, sixteen smoky-purple petals, HAM, Sadashiva and Shakini.</td>
+                <td>Throat. Fifth layer often called the etheric template, painted blue.</td>
+                <td>Shared center. Hamsa is Sahaja teaching, not a classical eighth lotus and not modern chakra 8.</td>
+              </tr>
+              <tr data-tier="seven">
+                <td>6</td>
+                <td>Brow outside; optic chiasm inside</td>
+                <td>Agnya. Mahavira at the superego, Jesus and Mary at the center, Buddha at the ego. Forgiveness. White. The narrow gate to thoughtless awareness.</td>
+                <td>Ajna. Two pale petals, mind rather than the five elements, OM, Hakini and Paramashiva.</td>
+                <td>Third eye. Sixth layer often called the celestial body, painted indigo. Sometimes loaded with “psychic skills.”</td>
+                <td>Shared gate of attention. The sign is quieter thought. Psychic powers are a later advertisement on top of this center.</td>
+              </tr>
+              <tr data-tier="seven">
+                <td>7</td>
+                <td>Top of the head, fontanelle, limbic area in Sahaja teaching</td>
+                <td>Sahasrara. Integration of all qualities. Collective consciousness. A rainbow of all the colors. Cool awareness above the head is the reported sign of realization.</td>
+                <td>Sahasrara. Thousand petals. Lunar region, ama-kala, nirvana-kala, nada, bindu, and the approach to unmani.</td>
+                <td>Crown. Seventh layer often called ketheric or causal, painted violet or white.</td>
+                <td>The shared summit of the seven. What the poem places inside the lotus, later charts explode into extra numbered centers.</td>
+              </tr>
+              <tr data-tier="above modern">
+                <td>8</td>
+                <td>Just above the crown</td>
+                <td>Seats of Adi Shakti and Sadashiva, in Sahaja diagrams of the ascent.</td>
+                <td>The lunar ama-kala and the guru-region described with Sahasrara, not as a separate public “eighth chakra.”</td>
+                <td>Soul Star. Sometimes “activates spiritual skills.” Golden-white on some posters.</td>
+                <td>A symbolic juxtaposition. The Sahaja seats are devotional. The “skills” list is modern.</td>
+              </tr>
+              <tr data-tier="above modern">
+                <td>9</td>
+                <td>A further reach above the head</td>
+                <td>Atma-Paramatma. The drop and the ocean. Sometimes drawn as rows of pearls or lights.</td>
+                <td>Nirvana-kala: limited identity dissolving. Nada yoga listens for the inner unstruck sound.</td>
+                <td>Soul blueprint. “Skills learned in all lifetimes.” Often emerald on posters.</td>
+                <td>Union is the older meaning. A catalogue of past-life skills is a contemporary soul-story.</td>
+              </tr>
+              <tr data-tier="above modern">
+                <td>10</td>
+                <td>Still within diagram-space above the crown</td>
+                <td>Ardha Chandra Bindu, the crescent, and Amruta Dayini, the giver of nectar. Ida and Pingala said to meet in equilibrium.</td>
+                <td>The crescent above nada. Inner union of the side channels is an old yogic theme.</td>
+                <td>Stellar gateway. Masculine-feminine union. Often turquoise on posters.</td>
+                <td>Inner union of the two sides. Not a gate for travel.</td>
+              </tr>
+              <tr data-tier="above modern">
+                <td>11</td>
+                <td>The point</td>
+                <td>Bindu. On the Sahaja chart: awareness with no length and no breadth. Nectar-awareness pouring as cool vibrations.</td>
+                <td>Para-bindu, the dimensionless point of Shiva and Shakti.</td>
+                <td>On some posters: “beyond time and space,” teleportation, bi-location, telekinesis.</td>
+                <td>The classical and Sahaja sentences are about subtlety of awareness. The teleportation sentence is the poster. They should not be read as one claim.</td>
+              </tr>
+              <tr data-tier="above modern">
+                <td>12</td>
+                <td>The circle of completion</td>
+                <td>Valaya and Pradakshina. Poorna Stithi, the complete state: living as an instrument, without spiritual rank.</td>
+                <td>Unmani, beyond mind; related to turiya and to the union the Upanishads speak of in other words.</td>
+                <td>Universal or monadic center. Sometimes rose-pink. “Connection to the Kosmos.”</td>
+                <td>Completion and non-dual life. A rank one claims over other people is the thing this state, in every one of these languages, has already outgrown.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Deities, as persons of a quality</h3>
+        <p>In both Tantra and Sahaja Yoga, a deity is a face of consciousness seated in a center, not first of all a statue at a distance. A reader can learn the quality even while still deciding what to make of the personification. Sahaja’s left, center, and right are part of the teaching; skipping them flattens the map.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Center</th>
+                <th>Classical presiding pair</th>
+                <th>Sahaja Yoga</th>
+                <th>Quality a newcomer can remember</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Mooladhara</td><td>Brahma and Dakini</td><td>Shri Ganesha. Kundalini resides in the sacrum as the mothering power.</td><td>Innocence that has dignity</td></tr>
+              <tr><td>Swadhisthana</td><td>Vishnu and Rakini</td><td>Shri Brahmadeva and Shri Saraswati</td><td>Clear knowledge, living creativity</td></tr>
+              <tr><td>Nabhi</td><td>Rudra and Lakini</td><td>Gruha Lakshmi, Lakshmi-Vishnu, Raja Lakshmi</td><td>Enough, and right conduct</td></tr>
+              <tr><td>Void</td><td>Not a classical spinal lotus. Some later devotion seats the Guru here.</td><td>Adi Guru Dattatreya and the ten primordial masters</td><td>Be your own master</td></tr>
+              <tr><td>Heart</td><td>Ishana and Kakini</td><td>Shiva-Parvati, Jagadamba, Rama-Sita</td><td>The Spirit, love, and responsibility</td></tr>
+              <tr><td>Vishuddhi</td><td>Sadashiva and Shakini</td><td>Vishnumaya, Radha-Krishna, Yashoda. Hamsa just above, for discretion.</td><td>Witness, collectivity, clean speech</td></tr>
+              <tr><td>Agnya</td><td>Paramashiva and Hakini</td><td>Mahavira, Jesus and Mary, Buddha</td><td>Forgiveness that ends the argument in the head</td></tr>
+              <tr><td>Sahasrara</td><td>Shiva and Shakti in union, within the thousand petals</td><td>Integration of all these qualities; Kalki and the Adi Shakti are named</td><td>One silence in which the others can live</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>What the two practices feel like, side by side</h3>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Classical Hatha and Tantra</h3>
+            <p>Seed syllables, muscular locks, breath retention, and gazing practices are used to purify the nadis and to address the three knots. They are a trained discipline with real risks when copied from a page. This guide names them so the map is complete. It does not teach them.</p>
+          </article>
+          <article class="card">
+            <h3>Sahaja Yoga</h3>
+            <p>Attention, forgiveness, short silence, foot-soaking, and the hand as a way of feeling balance. The Kundalini is asked, not driven. Elemental imagery remains — earth at the feet, coolness where there is heat, the heart’s air of “I am the Spirit” — without the forceful methods. Learn the finer corrections in a free collective rather than stacking home experiments.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="mature">
+        <p class="kicker">13</p>
+        <h2>From a first opening to a lived life</h2>
+        <p>Self-realization, as Sahaja Yoga uses the word, can mean the first breakthrough: Kundalini has opened the fontanelle, and silence has been tasted. Mature realization is that taste becoming the way a person stands, speaks, and works. The original notes made this distinction well. It is kept here because posters tend to offer the summit as a product.</p>
+        <div class="table-wrap">
+          <table class="data" style="min-width: 720px">
+            <thead>
+              <tr><th>Stage</th><th>What is changing</th><th>What you can actually notice</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Preparation</td><td>Truthfulness, moderation, non-harm, and the ability to sit</td><td>Slightly cleaner conduct. Less need to display the search.</td></tr>
+              <tr><td>First self-realization</td><td>The awakening Sahaja Yoga describes at the crown</td><td>Periods of mental quiet. Often a reported coolness. Sometimes almost nothing, and then a gradual ease.</td></tr>
+              <tr><td>Nirvichara</td><td>Thoughtless awareness becomes available more often</td><td>Thoughts still arise. You return sooner. You are less identical with them.</td></tr>
+              <tr><td>Witness and collectivity</td><td>Attention widens past personal reaction</td><td>Compassion. Discrimination without contempt. Relationships that are less of a courtroom.</td></tr>
+              <tr><td>Nirvikalpa</td><td>Doubtless awareness: a stability that arguments neither give nor remove</td><td>Equanimity under pressure. No spiritual résumé. The same person in meditation and in the kitchen.</td></tr>
+              <tr><td>Sahaja samadhi</td><td>The divine remembered inside ordinary waking life</td><td>Humility, love, truthfulness, fearlessness, non-attachment, and action that helps. The tradition’s own test.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Other traditions use other summit-words: moksha, kaivalya, Brahma-jnana, turiya, turiya-atita, unmani, the union of Shiva and Shakti. They overlap. They are not interchangeable tickets. Learn the word inside the tradition that gave it to you, and be slow to grade yourself or anyone else against it.</p>
+      </section>
+
+      <section id="sources">
+        <p class="kicker">14</p>
+        <h2>Sources, and a few words</h2>
+        <p>This page is an original explanation evolved from the comparative notes, checked against public Sahaja Yoga teaching on the subtle system and against the classical sources those notes already named. The posters in the source file — the Sahaja ascent charts and the twelve-chakra “crystal age” image — are not reproduced. Their publishers keep them. Ideas that those pictures only shout are here put back into sentences.</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Read these, one at a time</h3>
+            <p>Purnananda, <em>Sat-Chakra-Nirupana</em>, in Arthur Avalon (John Woodroffe), <em>The Serpent Power</em>. A translator’s reading of a sixteenth-century poem, not a transparent window, and still the standard English doorway.</p>
+            <p><em>Yoga-Kundalini</em>, <em>Dhyanabindu</em>, and <em>Nadabindu</em> Upanishads, for Kundalini, bindu, nada, and liberation. The Taittiriya Upanishad, for the five sheaths. Patanjali, Yoga Sutra III.37, for the warning about powers. The <em>Hatha Yoga Pradipika</em> and <em>Shiva Samhita</em> for nadis and the disciplined path. Read them as lineages, with a teacher if you practice them.</p>
+            <p>Sahaja Yoga’s own free introductions, linked above, for the three channels, the deities, the hands, and the conduct of a collective. Prefer them to unsourced charts that promise skills.</p>
+          </article>
+          <article class="card">
+            <h3>How to use this page</h3>
+            <p>If you are new, sections 1 through 11 are the guide. The tables are there so the original comparison is not lost.</p>
+            <p>If you already have the document, the tables are that document’s skeleton, with the element conflict, the left-center-right deities, the koshas, the hand chart, and the powers warning written where a newcomer would otherwise merge everything.</p>
+            <p>If you want to sit today, go to the first sitting, and then to a free collective. Take one primary source at a time. Comparing three maps is how understanding starts. Practicing three systems on the same morning is how attention gets torn.</p>
+          </article>
+        </div>
+        <h3>Words worth keeping</h3>
+        <dl class="glossary">
+          <div><dt>Chakra</dt><dd>A wheel of attention. In these traditions, a center of a human quality, pointed at along the spine and in the head.</dd></div>
+          <div><dt>Nadi</dt><dd>A channel of the subtle body. The three that these maps use are Ida, Pingala, and Sushumna.</dd></div>
+          <div><dt>Kundalini</dt><dd>The coiled maternal power in the sacrum, taught as rising through the center to the crown.</dd></div>
+          <div><dt>Sahaja</dt><dd>“Born with you,” spontaneous. The name of Shri Mataji’s meditation, and a word older traditions also use for a natural state.</dd></div>
+          <div><dt>Self-realization</dt><dd>In Sahaja Yoga, the awakening of Kundalini and the first establishment of awareness at the crown.</dd></div>
+          <div><dt>Chaitanya</dt><dd>The cool vibratory awareness practitioners report on the hands and above the head.</dd></div>
+          <div><dt>Catch</dt><dd>A blockage felt, in the teaching, as heat or heaviness on the finger or center that corresponds to it.</dd></div>
+          <div><dt>Nirvichara</dt><dd>Thoughtless awareness: alert, present, without mental chatter.</dd></div>
+          <div><dt>Nirvikalpa</dt><dd>Doubtless awareness. A stability of knowing that debate did not produce and cannot confiscate.</dd></div>
+          <div><dt>Bandhan</dt><dd>The closing circle of the left hand, taught as a protection around the aura of attention.</dd></div>
+          <div><dt>Bija</dt><dd>A seed syllable. LAM, VAM, RAM, YAM, HAM, and OM belong to the classical lotuses.</dd></div>
+          <div><dt>Granthi</dt><dd>A knot on the central channel. Commonly three: at the root, the heart, and the brow.</dd></div>
+          <div><dt>Kosha</dt><dd>A sheath of the self in Vedanta. Five of them. Not an aura layer.</dd></div>
+          <div><dt>Siddhi</dt><dd>An attainment or power. Named in classical yoga, and called an obstacle to samadhi if pursued.</dd></div>
+          <div><dt>Bindu</dt><dd>The point. In these texts, consciousness gathered beyond ordinary dimension.</dd></div>
+          <div><dt>Poorna Stithi</dt><dd>The complete state, in the Sahaja diagram’s language for Valaya. A life integrated, not a rank announced.</dd></div>
+        </dl>
+        <p>December 2026. Comparative, devotional, and deliberately unmixed with claims of physical powers. Experiences described here are religious and contemplative. They are not presented as biomedical facts.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="colophon">
+    <div class="top-inner">
+      <p>An original teaching page evolved from the comparative chakra, aura, and Sahaja Yoga notes. It is not a medical document, and it is not an official publication of Sahaja Yoga. The practice is offered by that tradition without charge; this page is only a way in.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeBtn");
+      var saved = null;
+      try { saved = localStorage.getItem("subtle-theme"); } catch (e) { saved = null; }
+      if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
+      function sync() {
+        var dark = root.getAttribute("data-theme") === "dark" ||
+          (!root.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        btn.setAttribute("aria-pressed", dark ? "true" : "false");
+        btn.textContent = dark ? "Light theme" : "Dark theme";
+      }
+      sync();
+      btn.addEventListener("click", function () {
+        var dark = btn.getAttribute("aria-pressed") === "true";
+        root.setAttribute("data-theme", dark ? "light" : "dark");
+        try { localStorage.setItem("subtle-theme", root.getAttribute("data-theme")); } catch (e) {}
+        sync();
+      });
+
+      var links = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
+      var sections = links.map(function (a) { return document.querySelector(a.getAttribute("href")); }).filter(Boolean);
+      if ("IntersectionObserver" in window && sections.length) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            links.forEach(function (a) {
+              a.removeAttribute("aria-current");
+              if (a.getAttribute("href") === "#" + entry.target.id) a.setAttribute("aria-current", "true");
+            });
+          });
+        }, { rootMargin: "-20% 0px -70% 0px", threshold: 0.01 });
+        sections.forEach(function (s) { io.observe(s); });
+      }
+
+      document.querySelectorAll(".filters button").forEach(function (button) {
+        button.addEventListener("click", function () {
+          var filter = button.getAttribute("data-filter");
+          document.querySelectorAll(".filters button").forEach(function (b) {
+            b.setAttribute("aria-pressed", b === button ? "true" : "false");
+          });
+          document.querySelectorAll("#master tbody tr").forEach(function (row) {
+            var tier = row.getAttribute("data-tier") || "";
+            var show = filter === "all" || tier.split(/\s+/).indexOf(filter) !== -1;
+            row.hidden = !show;
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
