@@ -254,13 +254,97 @@
     .glossary { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem 1.2rem; }
     .glossary dt { font-family: var(--sans); font-weight: 600; }
     .glossary dd { margin: 0.15rem 0 0.2rem; color: var(--muted); }
+    .flow, .ladder, .rail { list-style: none; margin: 0.8rem 0 1.2rem; padding: 0; }
+    .flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); gap: 0.55rem; }
+    .flow li, .ladder a, .rail li {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      min-width: 0;
+    }
+    .flow li { padding: 0.75rem 0.8rem 0.85rem; font-family: var(--sans); font-size: 0.95rem; line-height: 1.35; }
+    .flow a { color: inherit; text-decoration: none; display: block; margin: -0.75rem -0.8rem -0.85rem; padding: 0.75rem 0.8rem 0.85rem; }
+    .n {
+      display: block;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--saffron);
+      font-weight: 600;
+      margin-bottom: 0.28rem;
+    }
+    .flow .then, .rail p, .finger span, .palm-note { color: var(--muted); }
+    .flow .then { display: block; margin-top: 0.35rem; }
+    .ladder { display: grid; gap: 0.35rem; }
+    .ladder a {
+      display: grid;
+      grid-template-columns: 0.9rem minmax(0, 1fr) auto;
+      gap: 0.7rem;
+      align-items: center;
+      text-decoration: none;
+      color: inherit;
+      padding: 0.48rem 0.75rem;
+      font-family: var(--sans);
+    }
+    .ladder i { width: 0.9rem; height: 0.9rem; border-radius: 50%; display: block; }
+    .ladder b { font-weight: 600; }
+    .ladder span { color: var(--muted); font-size: 0.92rem; }
+    .palms { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 0.8rem 0 1rem; }
+    .palm { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 0.85rem 0.9rem 0.4rem; min-width: 0; }
+    .palm h3 { margin: 0 0 0.15rem; font-size: 1.15rem; }
+    .finger, .pad {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.6rem;
+      align-items: baseline;
+      font-family: var(--sans);
+      font-size: 0.95rem;
+      padding: 0.38rem 0.15rem;
+      border-top: 1px solid var(--line);
+    }
+    .finger b, .pad b { font-weight: 600; }
+    .pad { background: var(--center-soft); margin: 0.15rem -0.35rem; padding: 0.5rem 0.5rem; border-radius: 10px; border-top: 0; }
+    .rail li { position: relative; margin: 0 0 0.7rem; padding: 0.75rem 0.9rem 0.2rem 3.1rem; }
+    .rail li::before {
+      content: attr(data-step);
+      position: absolute;
+      left: 0.75rem;
+      top: 0.85rem;
+      width: 1.7rem;
+      height: 1.7rem;
+      border-radius: 50%;
+      background: var(--center-soft);
+      color: var(--center);
+      font-family: var(--sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: grid;
+      place-items: center;
+    }
+    .rail strong { font-family: var(--sans); }
+    .fork-root {
+      width: fit-content;
+      max-width: 100%;
+      margin: 0.4rem auto 0.7rem;
+      text-align: center;
+      font-family: var(--sans);
+      font-weight: 600;
+      background: var(--center-soft);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 0.55rem 1rem;
+    }
+    .fork-note { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); margin-top: 0.15rem; }
     footer.colophon { border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; color: var(--muted); font-size: 0.95rem; }
     footer.colophon .top-inner { display: block; }
     @media (max-width: 980px) {
       .five { grid-template-columns: 1fr; }
       .shell { grid-template-columns: minmax(0, 1fr); }
       .toc { position: static; max-height: none; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 0.8rem 0.9rem; }
-      .grid-3, .channels, .grid-2, .glossary { grid-template-columns: 1fr; }
+      .grid-3, .channels, .grid-2, .glossary, .palms, .fork-arms { grid-template-columns: 1fr; }
+      .ladder a { grid-template-columns: 0.9rem minmax(0, 1fr); }
+      .ladder span { grid-column: 2; }
       .top nav { display: none; }
       #themeBtn { margin-left: auto; }
     }
@@ -307,6 +391,7 @@
   <div class="shell">
     <nav class="toc" aria-label="On this page">
       <ol>
+        <li><a href="#path">The path</a></li>
         <li><a href="#question">The note</a></li>
         <li><a href="#kinds">Four kinds of sentence</a></li>
         <li><a href="#picture">The picture</a></li>
@@ -325,6 +410,20 @@
     </nav>
 
     <main id="main">
+      <section id="path">
+        <p class="kicker">Start here</p>
+        <h2>A path, before the chapters</h2>
+        <p>Read the page in this order. Each box is the only idea that box is trying to give you. The tables at the end are for a second visit.</p>
+        <ol class="flow">
+          <li><a href="#question"><span class="n">1 · The aim</span>Become the Spirit. The knowledge is free. Powers are not the syllabus.</a></li>
+          <li><a href="#kinds"><span class="n">2 · Three maps</span>Scripture, Sahaja Yoga, and modern charts use the same words and draw different pictures.</a></li>
+          <li><a href="#channels"><span class="n">3 · Balance</span>Past and future settle, and attention can rest in the present.</a></li>
+          <li><a href="#seven"><span class="n">4 · Seven qualities</span>Innocence, knowledge, satisfaction, love, collectivity, forgiveness, integration.</a></li>
+          <li><a href="#hands"><span class="n">5 · The hands</span>After realization, heat or coolness on a finger is a clue, not a diagnosis.</a></li>
+          <li><a href="#sitting"><span class="n">6 · Sit</span>Ten quiet minutes. Forgive. Rest above the head. Judge the month by conduct.</a></li>
+        </ol>
+      </section>
+
       <section id="question">
         <p class="kicker">01</p>
         <h2>The note that came with the document</h2>
@@ -333,6 +432,11 @@
           <footer>Sent with the comparative notes on chakras, the aura, and Sahaja Yoga.</footer>
         </blockquote>
         <p>Those three sentences are serious, and they deserve a serious answer before any chart.</p>
+        <ol class="flow" aria-label="How the three sentences resolve">
+          <li><span class="n">Far from science</span>Science repeats a measurement. This path asks whether silence, kindness, and a cool awareness grow.<span class="then">A feeling is not a laboratory result. A laboratory result is not a spiritual life.</span></li>
+          <li><span class="n">Higher centers</span>Above the heart, this teaching names collectivity, forgiveness, and integration.<span class="then">Teleportation belongs to a modern poster. Classical yoga calls powers an obstacle.</span></li>
+          <li><span class="n">Free, and not easy</span>Self-realization is given without a fee. You are taught to feel your own system.<span class="then">What takes years is ego, old guilt, and an ordinary Tuesday.</span></li>
+        </ol>
         <p>Spiritual growth and laboratory science ask different questions. Science asks what can be measured again under stated conditions. This tradition asks whether attention can become silent, whether love and balance grow in ordinary conduct, and whether a cool, steady awareness is felt on the hands and above the head. A yes to one question is not a yes to the other. Meditation research on stress, attention, and mood lives in the first language. Chakras, auras, and Kundalini live in the second. They can be spoken about in the same life. They are not the same kind of claim.</p>
         <p>Teleportation and telekinesis are not the next lesson of the higher centers. In Sahaja Yoga the centers above the heart are collectivity, forgiveness, and integration. In classical yoga the famous “powers” are named, and then the practitioner is told that they obstruct liberation. A modern poster that assigns teleportation to “chakra 11” is a recent picture. It is not the <em>Sat-Chakra-Nirupana</em>, and it is not the aim Shri Mataji Nirmala Devi taught.</p>
         <p>Helping ourselves completely is the promise this tradition actually makes. Sahaja means “born with you” and “spontaneous.” The knowledge is given without a fee. After the awakening, a person is taught to feel his or her own system and to correct attention without buying a priestly intermediary. That part matches the note exactly. The part that is not easy is also real, and it is moral rather than muscular: ego, old guilt, false certainty, doubt, and the long work of remaining human and kind on an ordinary Tuesday.</p>
@@ -342,6 +446,15 @@
         <p class="kicker">02</p>
         <h2>Four kinds of sentence</h2>
         <p>The original notes already refused to melt every chart into one ancient system. This page keeps that discipline, because a new reader is otherwise handed a rainbow, a deity, and a power in the same breath and told they are all “the chakra.”</p>
+        <div class="fork" aria-label="How to hold the three maps">
+          <p class="fork-root">Same neighborhoods of the body</p>
+          <div class="grid-3">
+            <article class="card"><h3>Classical text</h3><p>Lotuses, seed syllables, elements, and the three knots. A poem, not a rainbow.</p></article>
+            <article class="card"><h3>Sahaja Yoga</h3><p>Three channels, cool vibrations, and deities on the left, center, and right.</p></article>
+            <article class="card"><h3>Modern chart</h3><p>Aura colors, an Earth Star, and centers 8–12. A recent picture.</p></article>
+          </div>
+          <p class="fork-note">They can sit beside each other. They do not become one ladder.</p>
+        </div>
         <div class="badges" aria-label="Labels used on this page">
           <span class="badge b-text">Classical text</span>
           <span class="badge b-sahaja">Sahaja Yoga teaching</span>
@@ -451,6 +564,16 @@
         <p class="kicker">05</p>
         <h2>The seven centers, in the order a life actually needs them</h2>
         <p>Each center below is introduced as Sahaja Yoga teaches it, with the classical note beside it. Spellings differ: Mooladhara and Muladhara, Agnya and Ajna, Vishuddhi and Vishuddha. Same neighborhoods. Where the element or the color disagrees, the disagreement is the lesson.</p>
+        <p>Learn the seven qualities in the order of the body, crown at the top. Tap a row for the fuller account.</p>
+        <ol class="ladder">
+          <li><a href="#sahasrara"><i style="background:#e6d27a"></i><b>7 · Sahasrara</b><span>Integration</span></a></li>
+          <li><a href="#agnya"><i style="background:#8e8aa3"></i><b>6 · Agnya</b><span>Forgiveness</span></a></li>
+          <li><a href="#vishuddhi"><i style="background:#6a9ec4"></i><b>5 · Vishuddhi</b><span>Collectivity</span></a></li>
+          <li><a href="#heart"><i style="background:#c46b8a"></i><b>4 · Heart</b><span>The Spirit</span></a></li>
+          <li><a href="#nabhi"><i style="background:#2f7d4a"></i><b>3 · Nabhi and the Void</b><span>Enough, and your own master</span></a></li>
+          <li><a href="#swadhisthana"><i style="background:#d4a017"></i><b>2 · Swadhisthana</b><span>Pure knowledge</span></a></li>
+          <li><a href="#mooladhara"><i style="background:#c4524a"></i><b>1 · Mooladhara</b><span>Innocence</span></a></li>
+        </ol>
         <div class="callout warn">
           <h3>The colors do not agree, and that is all right</h3>
           <p>Western charts paint a rainbow: red at the root, then orange, yellow, green, blue, indigo, violet at the crown. Sahaja Yoga paints the qualities of presiding deities: coral, yellow, green, pink, light blue, white, and at the crown every color together. Classical Tantra paints the geometry of the elements — a yellow square, a white crescent, a red triangle — which matches neither rainbow. A book that announces one correct color has chosen one map.</p>
@@ -533,6 +656,37 @@
         <p class="kicker">06</p>
         <h2>Why the hands matter</h2>
         <p>Sahaja Yoga teaches that after self-realization the centers can be felt on the hands. Cool, steady awareness on the palms and above the fontanelle is read as balance. Heat, prickling, heaviness, or a dead numbness on one finger is read as a “catch”: that center is tired or blocked, and Kundalini’s rising is hindered there. The same teachers also say: do not stare at the catch. Keep attention on the Kundalini and on the quality. Chasing sensation is how a simple practice becomes anxiety.</p>
+        <div class="palms" aria-label="Centers on the palms, facing up">
+          <div class="palm">
+            <h3>Left hand</h3>
+            <p class="palm-note">Emotion and the past. A catch here is read as the left side.</p>
+            <div class="finger"><b>Little finger</b><span>Heart</span></div>
+            <div class="finger"><b>Ring finger</b><span>Agnya</span></div>
+            <div class="finger"><b>Middle finger</b><span>Nabhi, outer edge the Void</span></div>
+            <div class="finger"><b>Index finger</b><span>Vishuddhi</span></div>
+            <div class="finger"><b>Thumb</b><span>Swadhisthana</span></div>
+            <div class="pad"><b>Center of the palm</b><span>Sahasrara</span></div>
+            <div class="finger"><b>Heel of the palm</b><span>Mooladhara</span></div>
+          </div>
+          <div class="palm">
+            <h3>Right hand</h3>
+            <p class="palm-note">Action and the future. A catch here is read as the right side.</p>
+            <div class="finger"><b>Little finger</b><span>Heart</span></div>
+            <div class="finger"><b>Ring finger</b><span>Agnya</span></div>
+            <div class="finger"><b>Middle finger</b><span>Nabhi, outer edge the Void</span></div>
+            <div class="finger"><b>Index finger</b><span>Vishuddhi</span></div>
+            <div class="finger"><b>Thumb</b><span>Swadhisthana</span></div>
+            <div class="pad"><b>Center of the palm</b><span>Sahasrara</span></div>
+            <div class="finger"><b>Heel of the palm</b><span>Mooladhara</span></div>
+          </div>
+        </div>
+        <ol class="flow" aria-label="What to do when a finger speaks">
+          <li><span class="n">1 · Notice</span>Heat, heaviness, prickling, or a dead patch. Cool and steady means balance.</li>
+          <li><span class="n">2 · Which hand</span>Left, the past. Right, action. Both together, the center.</li>
+          <li><span class="n">3 · Which place</span>Match the finger or the palm to the center beside it.</li>
+          <li><span class="n">4 · The quality</span>Ask for innocence, satisfaction, forgiveness, or whichever quality that center holds.</li>
+          <li><span class="n">5 · Leave it</span>Put attention above the head. Do not study the sensation for an hour.</li>
+        </ol>
         <div class="table-wrap">
           <table class="hands">
             <caption class="pron" style="caption-side: bottom; padding: 0.7rem">The hand chart as published in Sahaja Yoga beginner material. Both palms, facing up. Which hand is speaking tells the side.</caption>
@@ -559,7 +713,15 @@
         <p class="kicker">07</p>
         <h2>What self-realization means here</h2>
         <p>Asked about the highest goal, Shri Mataji told questioners to begin with becoming the Spirit — the reflection of the divine in the heart — and to feel that on the central nervous system. She treated still higher talk, offered too early, as a way of confusing people. The first gift is self-realization. God-realization, in the way this page uses the words later, is that gift grown into a life.</p>
-        <p>The event, as Sahaja Yoga describes it, is simple to narrate and easy to misunderstand. Kundalini rises from the sacrum through the central channel, nourishes the centers, passes Agnya, and pierces the fontanelle. Thought becomes quiet. Many people report a cool breeze on the palms or in the hands held above the head. Some feel little at the first sitting and more over weeks. The tradition’s own gloss says both happen. Absence of a dramatic feeling is not failure. Heat, pressure, visions, and voices are not the certificate. The integration test written into the original notes is the right one: conduct, clarity, compassion, steadiness, and freedom from spiritual pride.</p>
+        <p>The event, as Sahaja Yoga describes it, is simple to narrate and easy to misunderstand. Kundalini rises from the sacrum through the central channel, nourishes the centers, passes Agnya, and pierces the fontanelle. Thought becomes quiet.</p>
+        <ol class="rail" aria-label="The rise Sahaja Yoga describes">
+          <li data-step="1"><strong>Sacrum.</strong><p>Kundalini, the maternal power, is asked to rise. She is not driven.</p></li>
+          <li data-step="2"><strong>The centers.</strong><p>She is said to nourish each quality on the way up.</p></li>
+          <li data-step="3"><strong>Agnya.</strong><p>Forgiveness lets ego and superego soften. This is the narrow gate.</p></li>
+          <li data-step="4"><strong>Fontanelle.</strong><p>Attention opens a little above the head. Many people then feel a cool breeze on the palms.</p></li>
+          <li data-step="5"><strong>The test.</strong><p>Conduct, clarity, compassion, steadiness, and freedom from spiritual pride. Heat, pressure, visions, and voices are not the certificate.</p></li>
+        </ol>
+        <p>Some feel little at the first sitting and more over weeks. The tradition’s own gloss says both happen. Absence of a dramatic feeling is not failure.</p>
         <p>Afterward, the tradition says, the person can give the same awakening to others, the image they use being one candle lighting another, and can begin to feel the subtle system. That is the “power” this path actually talks about. It is a spiritual claim about sensitivity and about passing on an inner awakening. It is a different claim from moving a physical object across a room.</p>
         <p>A meeting, if it is this tradition, is free. You sit. Someone who meditates, or a recording from the tradition’s own free teaching, takes you through the awakening. Nobody should ask you to pay for self-realization, to keep the knowledge secret, or to cut yourself off from your family. Payment, secrecy, and isolation are, in Shri Mataji’s own public teaching, signs that what is being sold is not this. Country organizations list collectives; three public doorways are <a href="https://shrimataji.org/sahaja-yoga/">Shri Mataji’s Sahaja Yoga introduction</a>, the <a href="https://sahajayoga.org.in/human-subtle-system-sahaja-yoga">Indian Sahaja Yoga page on the subtle system</a>, and <a href="https://www.freemeditation.com.au/resources/subtle-system/">Free Meditation’s subtle-system primer</a>.</p>
       </section>
@@ -568,6 +730,15 @@
         <p class="kicker">08</p>
         <h2>Above the crown: two drawings, one poster</h2>
         <p>Once the fontanelle opens, attention in these teachings is said to enter a silence that the spine cannot contain. Three different cultures then start drawing. They are worth knowing. They are not one ladder with twelve rungs.</p>
+        <div class="fork" aria-label="Three ways of drawing what is above the crown">
+          <p class="fork-root">One summit, Sahasrara. Then three drawings.</p>
+          <div class="grid-3">
+            <article class="card"><h3>The poem</h3><p>Bindu, nectar, and unmani. Subtlety of awareness.</p></article>
+            <article class="card"><h3>Sahaja diagrams</h3><p>The drop in the ocean, then Valaya, the complete state.</p></article>
+            <article class="card"><h3>The poster</h3><p>Centers 8–12, and teleportation on 11. A modern claim.</p></article>
+          </div>
+          <p class="fork-note">Follow one drawing at a time. Do not add the poster’s powers onto the poem’s bindu.</p>
+        </div>
         <div class="grid-3">
           <article class="card">
             <h3>Classical Tantra</h3>
@@ -617,7 +788,14 @@
         </div>
         <div class="day">
           <h3>An ordinary day, as this path describes it</h3>
-          <p>Someone sits for twelve minutes in the morning and forgives one real resentment. At work the right side starts: comparison, speed, a cutting sentence. The right palm feels hot. In the teaching, that is a right-channel catch. The person does not analyze it for an hour. The left hand rests open for a moment, the sentence is rewritten, attention goes briefly above the head. In the evening there is heaviness and replay. That is read as the left side. A warm foot soak and an earlier night are the ordinary remedy. Over months, the test is whether the people who live with this person find more patience in the house. No object moves across the table. The help is real anyway.</p>
+          <ol class="flow">
+            <li><span class="n">Morning</span>Twelve quiet minutes. One real forgiveness.</li>
+            <li><span class="n">Work</span>The right side races. The right palm feels hot.</li>
+            <li><span class="n">The pause</span>Left hand open. Rewrite the sharp sentence. Attention above the head.</li>
+            <li><span class="n">Evening</span>Heaviness and replay. That is read as the left side.</li>
+            <li><span class="n">Ground</span>A warm foot soak and an earlier night.</li>
+            <li><span class="n">The month</span>More patience in the house. Nothing has to move across the table.</li>
+          </ol>
         </div>
       </section>
 
@@ -625,6 +803,15 @@
         <p class="kicker">11</p>
         <h2>A first sitting</h2>
         <p>This is an orientation in the public Sahaja Yoga style. A webpage is not the initiation. If you can, sit once with a free collective, or follow the tradition’s own recorded guidance, and learn the closing gesture by eye. Ten to fifteen minutes is enough. The same length in the evening is enough. Longer is not holier.</p>
+        <ol class="flow" aria-label="The shape of a sitting">
+          <li><span class="n">1</span>Sit, hands open</li>
+          <li><span class="n">2</span>Ordinary breath</li>
+          <li><span class="n">3</span>Heart: “I am the Spirit”</li>
+          <li><span class="n">4</span>Forehead: forgive</li>
+          <li><span class="n">5</span>Above the head</li>
+          <li><span class="n">6</span>Raise, then bandhan</li>
+          <li><span class="n">7</span>Feet, if you wish</li>
+        </ol>
         <ol class="steps">
           <li>Sit on a chair or the floor. The spine is comfortably upright, not braced. Both hands rest open, palms up, on the thighs. Let the eyes close.</li>
           <li>Breathe as you breathe when you are safe. Do not hold the breath, and do not speed it.</li>
@@ -815,6 +1002,14 @@
         <p class="kicker">13</p>
         <h2>From a first opening to a lived life</h2>
         <p>Self-realization, as Sahaja Yoga uses the word, can mean the first breakthrough: Kundalini has opened the fontanelle, and silence has been tasted. Mature realization is that taste becoming the way a person stands, speaks, and works. The original notes made this distinction well. It is kept here because posters tend to offer the summit as a product.</p>
+        <ol class="rail" aria-label="How realization matures">
+          <li data-step="1"><strong>Preparation.</strong><p>Truthfulness, moderation, and the ability to sit still.</p></li>
+          <li data-step="2"><strong>First opening.</strong><p>A taste of silence. Often a coolness. Sometimes almost nothing, then a gradual ease.</p></li>
+          <li data-step="3"><strong>Nirvichara.</strong><p>Thoughts still come. You return sooner, and you are less identical with them.</p></li>
+          <li data-step="4"><strong>Witness.</strong><p>Compassion, and discrimination without contempt.</p></li>
+          <li data-step="5"><strong>Nirvikalpa.</strong><p>Equanimity. The same person in meditation and in the kitchen.</p></li>
+          <li data-step="6"><strong>Sahaja samadhi.</strong><p>Humility, love, truth, and action that helps. The tradition’s own test.</p></li>
+        </ol>
         <div class="table-wrap">
           <table class="data" style="min-width: 720px">
             <thead>
