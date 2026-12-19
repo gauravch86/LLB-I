@@ -139,6 +139,29 @@
         ]
       },
       {
+        id: "c-amendments",
+        seq: 2.5,
+        readAs: "Amendment rail — 1st (1951) to 107th (2026), K-1002 marked",
+        unit: 2,
+        yield: "high",
+        tags: ["amendment", "42nd", "44th", "24th", "86th", "103rd", "timeline"],
+        title: "Constitutional amendments — timeline from 1951",
+        summary: "Every amendment from the 1st in 1951 to the 107th in 2026, in order. Hover a row for the longer note. The 42nd sits between the Emergency amendments and the 43rd and 44th.",
+        amendmentRail: true,
+        explainer: `<p>The Constitution came into force on <strong>26 January 1950</strong>. Parliament amends it under Article 368. The rail below lists every amendment in sequence, with the year and one sharp line. Hover a row to see what it changed, and what came immediately before or after it.</p>
+        <p><strong>Where the 42nd sits.</strong> Before it, the 24th and 25th (1971) widened Parliament’s power to amend Fundamental Rights, and <em>Kesavananda Bharati</em> (1973) answered that an amendment cannot destroy the basic structure. The 38th and 39th (1975) were Emergency amendments. The <strong>42nd (1976)</strong> then changed the Preamble, added Fundamental Duties, and tried to weaken judicial review. After it, the <strong>43rd (1977)</strong> removed several of those court curbs, and the <strong>44th (1978)</strong> took property out of Part III, inserted Article 300A, and said Articles 20 and 21 cannot be suspended in an Emergency. <em>Minerva Mills</em> (1980) struck the 42nd clauses that put all Directives above rights and that barred review of amendments.</p>
+        <p>Use <strong>K-1002 only</strong> when you are revising this paper. Use <strong>All</strong> when you want the full sequence, including State, tax and seat amendments.</p>`,
+        cases: [
+          { name: "Kesavananda Bharati v State of Kerala", citation: "(1973) 4 SCC 225", point: "After the 24th and 25th: Parliament may amend, but not the basic structure." },
+          { name: "Minerva Mills v Union of India", citation: "(1980) 3 SCC 625", point: "Struck the 42nd Amendment clauses that barred review of amendments and gave all Directives primacy." },
+          { name: "Indira Nehru Gandhi v Raj Narain", citation: "1975 Supp SCC 1", point: "Struck the 39th Amendment clauses that shut out judicial review of the Prime Minister’s election." }
+        ],
+        pyqs: [
+          { year: "theme", section: "B", marks: "10", q: "Discuss the 42nd Amendment and the changes made by the 44th.", outline: ["42nd: Preamble, Duties, 31C, courts.", "43rd as the first repair.", "44th: property, 300A, armed rebellion, Articles 20 and 21.", "Minerva Mills."] }
+        ],
+        check: ["Place the 42nd between the 39th and the 43rd.", "Say what the 44th did to property.", "Name the amendment that inserted Article 21A."]
+      },
+      {
         id: "c-fr-general",
         seq: 3,
         readAs: "Unit 3 — FR map (Art. 12 / 13 / 358 live on drill cards)",
