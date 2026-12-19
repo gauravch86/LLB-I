@@ -317,6 +317,13 @@
       <h2 class="section-title">Concept</h2>
       <div class="explainer">${topic.explainer}</div>
       ${
+        topic.hall
+          ? `<h2 class="section-title">Write this in the hall</h2>
+      <p class="note">Plain answer you can write. Read the concept above first, then write from this block. It is exam prose, not a software analogy.</p>
+      <div class="worked-body hall-answer">${topic.hall}</div>`
+          : ""
+      }
+      ${
         topic.analogy
           ? `<aside class="analogy"><h3>${topic.analogy.title || "Engineer analogy"}</h3><p>${topic.analogy.body}</p></aside>`
           : ""
