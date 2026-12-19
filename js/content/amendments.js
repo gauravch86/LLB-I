@@ -143,14 +143,16 @@
     const kCount = rows.filter((r) => r.scope === "k1002").length;
     return `<section class="amd-wrap" id="amendment-rail">
       <h2 class="section-title">Amendment timeline, 1950 to 2026</h2>
-      <p class="note">The Constitution came into force on 26 January 1950. There was no amendment that day. The 1st Amendment came in 1951. Each row is one amendment, in order. Hover a row, or tap it, for the longer note. Gold rows are the ones K-1002 actually uses. The others are on the rail so you can see what sits before and after the 42nd.</p>
+      <p class="note">The Constitution came into force on 26 January 1950. There was no amendment that day. The 1st Amendment came in 1951. Each row is one amendment, in order. On a wide screen, hover a row and the note opens beside the rail. On a phone, tap a row and the note opens under that row. Gold rows are the ones K-1002 actually uses. The others are on the rail so you can see what sits before and after the 42nd.</p>
       <p class="amd-spine"><strong>Remember this order:</strong> 1950 Constitution → 1951 1st (15(4) and Ninth Schedule) → 1971 24th and 25th (amendment power and Article 31C) → 1973 Kesavananda (basic structure) → 1975 38th and 39th (Emergency) → <strong>1976 42nd</strong> (Preamble, Duties, weaker courts) → 1977 43rd (courts partly restored) → 1978 44th (property out of Part III, Articles 20 and 21 locked) → 1980 Minerva Mills → 2002 86th (Article 21A) → 2005 93rd (Article 15(5)) → 2019 103rd (EWS).</p>
       <div class="amd-filters" role="group" aria-label="Filter amendments">
         <button type="button" class="chip on" data-amd-filter="all">All ${rows.length}</button>
         <button type="button" class="chip" data-amd-filter="k1002">K-1002 only · ${kCount}</button>
       </div>
-      <aside class="amd-detail" id="amd-detail" aria-live="polite">Hover a row, or tap it, to read what that amendment changed and what came before and after it.</aside>
-      <ol class="amd-rail">${rows.map(rowHtml).join("")}</ol>
+      <div class="amd-layout">
+        <ol class="amd-rail">${rows.map(rowHtml).join("")}</ol>
+        <aside class="amd-detail" id="amd-detail" aria-live="polite">Hover a row to read what that amendment changed, and what came before and after it.</aside>
+      </div>
     </section>`;
   }
 
@@ -167,6 +169,7 @@
       row.classList.add("open");
     }
     wrap.addEventListener("mouseover", (e) => {
+      if (!window.matchMedia("(min-width: 980px)").matches) return;
       const row = e.target.closest(".amd-row");
       if (row) show(row);
     });
