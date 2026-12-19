@@ -546,6 +546,14 @@ button.log-title:hover { color: var(--gold-2); }
 }
 .case strong { font-size: 0.95rem; }
 .case span { color: var(--muted); font-size: 0.9rem; }
+.case.case-full { grid-template-columns: minmax(140px, 220px) 1fr; align-items: start; }
+.case-more p { margin: 0 0 6px; color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
+.case-more p:last-child { margin-bottom: 0; }
+.case-more strong { color: var(--ink); font-size: 0.82rem; }
+.case-roles { margin-top: 0; }
+@media (max-width: 900px) {
+  .case.case-full { grid-template-columns: 1fr; }
+}
 
 .pyq {
   border: 1px solid var(--line);
