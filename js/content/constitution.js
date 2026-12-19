@@ -24,7 +24,7 @@
         yield: "high",
         tags: ["federal", "quasi-federal", "parliamentary", "k.c. wheare"],
         title: "Nature of the Indian Constitution — federal structure and form of government",
-        summary: "India is a Union of States with federal hardware and a unitary turbo. Government is parliamentary, Westminster-derived, with a republican President.",
+        summary: "India is a Union of States: federal in form, with a strong Centre. The government is parliamentary. The Council of Ministers is responsible to the Lok Sabha.",
         explainer: `<p>Narender Kumar’s early chapters are history, then <strong>salient features</strong>, then the Union. CCS K-1002 asks two of those features with extra weight: federal structure and form of government. Art. 1: “India, that is Bharat, shall be a Union of States.” The drafting choice of <em>Union</em> (not ‘federation’) is itself an exam sentence: the States are not a bargain that can secede; the Union is indestructible (compare US compact myths).</p>
         <p><strong>Federal hardware (list 6):</strong> dual polity (Union + States); written Constitution; supremacy of the Constitution; rigid amendment (Art. 368 with basic structure overlay); division of powers (Sch. VII — Union/State/Concurrent); independent judiciary with power of judicial review; bicameralism at Centre (Rajya Sabha as House of States, imperfectly).</p>
         <p><strong>Unitary turbo (list 6):</strong> strong Centre; single Constitution; single citizenship; unified judiciary; All-India Services; residuary with Union (Art. 248 / List I-97); emergency provisions (Arts. 352, 356, 360) that can turn the system into a de facto unitary State; Parliament can legislate on State list in listed situations (Arts. 249, 250, 252, 253); Art. 3 — Parliament can reorganise States without their consent as a veto; appointment of Governors.</p>
@@ -205,7 +205,7 @@
         yield: "high",
         tags: ["article 14", "15", "16", "17", "18", "reservation", "royappa"],
         title: "Right to Equality — Articles 14–18",
-        summary: "14 is the equality API plus anti-arbitrariness middleware. 15–16 host the reservation battlefield. 17–18 abolish untouchability and titles.",
+        summary: "Article 14 is equality before the law and equal protection of the laws, and it forbids arbitrariness. Articles 15 and 16 deal with reservation. Articles 17 and 18 abolish untouchability and titles.",
         explainer: `<p><strong>Art. 14:</strong> two limbs — equality before the law (English Dicey — no special privileges) and equal protection of the laws (US — equal treatment of equals). Classification doctrine: intelligible differentia + rational nexus to the object (<em>Anwar Ali Sarkar</em> / <em>Hanif Quareshi</em> style). New doctrine: equality is the antithesis of arbitrariness (<em>E.P. Royappa</em>, <em>Maneka</em>, <em>Ajay Hasia</em>). Both live; 20-markers should show the evolution, not pick one like a sports team.</p>
         <p><strong>Art. 15:</strong> no discrimination on religion, race, caste, sex, place of birth. Clauses (3)–(6) are the exception engines: special provision for women/children; SEBCs/SCs/STs; 15(6) EWS (103rd Amendment, upheld in <em>Janhit Abhiyan</em> 2022 with dissent — know that it exists). 15(2) is horizontal (shops, wells, restaurants).</p>
         <p><strong>Art. 16:</strong> equality of opportunity in public employment. 16(4) enabling provision for backward classes not adequately represented — not an exception that destroys equality but a facet of it (<em>Indra Sawhney</em> — 50% ceiling as general rule, creamy layer for OBCs, no reservation in promotions as original holding, later 77th/85th Amendments and <em>M. Nagaraj</em> / <em>Jarnail Singh</em> for SC/ST promotions). Carry-forward, roster, quantifiable data — only if the question is a full reservation essay.</p>
@@ -261,7 +261,7 @@
         yield: "high",
         tags: ["19(1)(a)", "press", "19(2)", "speech"],
         title: "Freedom of speech and expression — Art. 19(1)(a)",
-        summary: "Speech is the default; 19(2) is a closed firewall list. Press is inside 19(1)(a) — there is no separate press article.",
+        summary: "Citizens have freedom of speech and expression. Article 19(2) lists the only grounds on which the State may restrict it. The press is included in Article 19(1)(a).",
         explainer: `<p>Narender Kumar treats Arts. <strong>19–22 as one “Right to Freedom” chapter</strong>. CCS K-1002 singles out <strong>19(1)(a)</strong> (and press) as a named long-question; 20 and 21 get their own topics next. Speech is the default; 19(2) is a closed firewall list. Press is inside 19(1)(a) — there is no separate press article.</p>
         <p>Art. 19(1)(a) is a <strong>citizen</strong> right. It includes: speech, publication, press, circulation (<em>Sakal Papers</em>, <em>Indian Express</em>), right to information as a listener/reader (later RTI culture / <em>S.P. Gupta</em> seeds), commercial speech in part (<em>Tata Press</em>), artistic expression, criticism of government. It does not include a right to be carried on someone else’s private platform as a constitutional given — keep social-media hypotheticals short unless asked.</p>
         <p><strong>19(2) grounds (closed list):</strong> sovereignty &amp; integrity of India; security of the State; friendly relations with foreign States; public order; decency or morality; contempt of court; defamation; incitement to an offence. Reasonable restrictions, not a blank cheque. Test: proximity to the ground, reasonableness (substantive + procedural), least the old ‘tendency’ dragnet after <em>Ram Manohar Lohia</em> (public order ≠ law and order ≠ security — three concentric circles).</p>
@@ -362,7 +362,7 @@
         yield: "high",
         tags: ["article 21", "maneka", "privacy", "environment", "gopalan"],
         title: "Article 21 — life and personal liberty",
-        summary: "The growing package manager of Indian public law. Post-Maneka, procedure must be just, fair and reasonable, and ‘life’ is more than animal existence.",
+        summary: "Article 21 protects life and personal liberty. After Maneka Gandhi, the procedure must be just, fair and reasonable, and life means more than mere animal existence.",
         explainer: `<p><strong>Text:</strong> No person shall be deprived of his life or personal liberty except according to procedure established by law.</p>
         <p><strong>Gopalan (1950):</strong> silos — 21 is not due process; 19 and 21 don’t overlap; any legally enacted procedure enough. <strong>Maneka Gandhi (1978):</strong> procedure must be fair, just, reasonable; Arts. 14, 19, 21 are a golden triangle; passport impoundment without hearing failed. This is the single most important constitutional holding in K-1002.</p>
         <p><strong>Francis Coralie Mullin:</strong> life includes dignity, bare necessaries, not animal existence. Then the package installs:</p>
@@ -582,7 +582,7 @@
         yield: "high",
         tags: ["article 32", "writs", "pil", "hmpc q"],
         title: "Article 32 — right to constitutional remedies",
-        summary: "The SC is the guarantor port. Five writs (HMPCQ) plus PIL’s liberal standing — and the ‘floodgates’ critique CCS loves.",
+        summary: "Article 32 is the right to move the Supreme Court to enforce Fundamental Rights. The five writs are habeas corpus, mandamus, prohibition, certiorari and quo warranto.",
         explainer: `<p>Art. 32 is itself an FR: the right to move the Supreme Court for enforcement of Part III. Ambedkar: “heart and soul.” The Court <em>shall</em> have power to issue directions, orders, writs including habeas corpus, mandamus, prohibition, certiorari, quo warranto. Art. 226 is the High Court cousin (wider — even for non-FR legal rights). 32 is not for every grievance; it is for FRs. Alternative remedy is a weaker bar here than in 226.</p>
         <p><strong>Writs:</strong></p>
         <ul>
@@ -625,7 +625,7 @@
         yield: "high",
         tags: ["dpsp", "minerva mills", "champakam", "harmony"],
         title: "Directive Principles — importance and relationship with FRs",
-        summary: "Part IV is the policy compiler: non-justiciable but fundamental in governance (Art. 37). After decades of duel, Minerva Mills requires merge-commits with Part III.",
+        summary: "Directive Principles are not enforceable in court, but Article 37 says they are fundamental in governance. Minerva Mills requires harmony between Fundamental Rights and Directives.",
         explainer: `<p>Arts. 36–51. Social-economic programme: adequate means of livelihood, equal pay, health, environment (48A), monument protection, international law (51), uniform civil code (44), village panchayats (40), alcohol (47), cow (48) — name clusters, don’t recite all.</p>
         <p><strong>Art. 37:</strong> not enforceable in court, but fundamental in the governance of the country; a duty to apply in making laws. Importance: they constitutionalise social revolution (Austin); they license welfare statutes; they interpret FRs (21’s environment reads 48A; 39(a)(b)(c) and 31C story).</p>
         <p><strong>Relationship with FRs — the saga:</strong></p>
@@ -989,7 +989,7 @@
         yield: "high",
         tags: ["article 21", "puttaswamy", "privacy", "dignity", "livelihood"],
         title: "Article 21 — privacy (Puttaswamy), dignity, livelihood",
-        summary: "After Maneka, 21 is a package manager. Three installs every CCS 20-marker should name: dignity, livelihood, privacy (Puttaswamy 2017).",
+        summary: "After Maneka Gandhi, Article 21 includes dignity, livelihood and privacy. Puttaswamy (2017) held that privacy is a Fundamental Right.",
         explainer: `<p><strong>Dignity:</strong> <em>Francis Coralie Mullin</em> — life is not mere animal existence; it includes dignity and the bare necessaries (and, in that case, a detenu’s right to meet family/lawyer). Dignity is the moral kernel that lets 21 absorb later rights without looking random.</p>
         <p><strong>Livelihood:</strong> <em>Olga Tellis v Bombay Municipal Corporation</em> — pavement dwellers; the right to life includes the right to livelihood, because no person can live without the means of living. It is not an absolute right to a particular pavement; procedure to evict must still be just and fair. Pair with <em>Board of Trustees, Port of Bombay v Dilipkumar</em> / employment cases only if the question is service-flavoured.</p>
         <p><strong>Privacy — K.S. Puttaswamy (2017) nine-judge:</strong> privacy is a fundamental right, intrinsic to 21 (and 14/19). Overrules the <em>M.P. Sharma</em> / <em>Kharak Singh</em> majority lines that denied a constitutional privacy right. Informational privacy, bodily autonomy, and the privacy of choice are in the holding’s gravitational field. Tests later used for the Aadhaar follow-on: legality, legitimate aim, proportionality. For Sem-1: name the bench size, the overruled cases, and that ADM Jabalpur was branded wrongly decided. Do not write a full Aadhaar dissertation unless asked.</p>
@@ -1126,13 +1126,22 @@
         yield: "high",
         tags: ["300a", "property", "44th amendment", "19(1)(f)", "31"],
         title: "Article 300A — right to property (bridge card)",
-        summary: "44th Amendment deleted 19(1)(f) and 31; inserted 300A. Property is a constitutional legal right, not a Fundamental Right. 2022 shorts still poke it.",
-        explainer: `<p><strong>Old law (must narrate in four lines):</strong> Art. <strong>19(1)(f)</strong> was the FR to acquire, hold and dispose of property, with 19(5) restrictions. Art. <strong>31</strong> was the compensation/acquisition chapter — the political battlefield of zamindari, bank nationalisation, and <em>Kesavananda</em>. Property as an FR let people move the Supreme Court under 32 against acquisition statutes.</p>
-        <p><strong>44th Amendment, 1978:</strong> 19(1)(f) and 31 were omitted. <strong>Art. 300A</strong> was inserted in Part XII: “No person shall be deprived of his property save by authority of law.” That is a <em>constitutional</em> right (you can still go to a High Court under 226, and the provision binds the State), but it is <strong>not a Fundamental Right</strong>. Consequences: (1) no Art. 32 as of right for a pure 300A claim; (2) Parliament’s amendment story is different from Part III; (3) “authority of law” still kills executive confiscation without a statute (<em>Bishambhar Dayal Chandra Mohan</em> flavour — executive instructions are not enough); (4) the law must not be a fraud on power / manifestly arbitrary (later 14/21 overlay in acquisition cases — <em>K.T. Plantation</em>, <em>Vidya Devi</em>: even after 300A, the State cannot grab without legal authority and, in many settings, without compensation that is not a farce).</p>
-        <p><strong>What 300A is not:</strong> it is not a revival of 31(2)’s old compensation formula. It is not an FR. It is not a licence for the District Magistrate to tweet your land away. For Sem-1: this card exists because 2022-style shorts asked property after the 44th, and because a 19(1)(a) student sometimes invents 19(1)(f) as if it still lived. Official CCS FR list for K-1002 does <em>not</em> include 300A — treat it as insurance, not as a 20-marker home.</p>`,
+        summary: "The 44th Amendment removed property from the list of Fundamental Rights. Article 300A still says the State cannot take your property except by authority of law.",
+        explainer: `<p><strong>The sentence to learn:</strong> Article 300A — “No person shall be deprived of his property save by authority of law.”</p>
+        <p><strong>What the law was before 1978.</strong> Article 19(1)(f) was a Fundamental Right: a citizen could acquire, hold and dispose of property. Article 31 dealt with the State taking property, and with compensation. Because these were Fundamental Rights, a person could go straight to the Supreme Court under Article 32. Land reform, zamindari abolition and bank nationalisation were fought on Article 31. That fight is why Parliament later moved property out of Part III.</p>
+        <p><strong>What the 44th Amendment, 1978, did.</strong> It deleted Articles 19(1)(f) and 31. It put Article 300A in Part XII. Property did not disappear. It stopped being a Fundamental Right. It became a constitutional legal right.</p>
+        <p><strong>What “authority of law” means.</strong> The State cannot take your land, house or goods just because an officer orders it. There must be a law. An executive instruction is not enough. In <em>Vidya Devi v State of Himachal Pradesh</em> (2020) the State had used a widow’s land for a road for years, without acquiring it under law and without paying her. The Supreme Court held that this violated Article 300A. The State cannot grab first and argue later.</p>
+        <p><strong>Why it matters that 300A is not a Fundamental Right.</strong></p>
+        <ul>
+          <li>You cannot treat a pure property claim as an Article 32 case, as of right. You can still go to the High Court under Article 226.</li>
+          <li>Article 300A is not in Part III. Do not write it in a list of Fundamental Rights.</li>
+          <li>Article 19(1)(f) is gone. Do not write it as a living Fundamental Right.</li>
+        </ul>
+        <p><strong>Compensation.</strong> Article 300A itself does not repeat the old Article 31 compensation formula. That does not mean the State may take property and pay nothing. The taking must be under a valid law. A law that is arbitrary, or a taking with no legal process, can be challenged. <em>K.T. Plantation v State of Karnataka</em> (2011) treated 300A as a real constitutional right: deprivation needs authority of law, and the law must be a proper law, not a mere order.</p>
+        <p><strong>What 300A is not.</strong> It is not a Fundamental Right. It is not a revival of old Article 31. It is not permission for a District Magistrate to take land by a letter. For a 4-mark answer, write the text, the 44th Amendment, “not a Fundamental Right,” and 226 rather than 32. For a 10-mark answer, add Vidya Devi and K.T. Plantation.</p>`,
         analogy: {
-          title: "Demoted from SSO to ordinary ACL",
-          body: "19(1)(f)/31 were on the Part III SSO — Art. 32 as the password-reset. 300A is still a constitutional ACL (no deprivation without a statute) but it is no longer in the SSO directory. 226 still SSHes in; 32 does not open for this claim alone."
+          title: "A lock that still needs a key, but not the Fundamental Right key",
+          body: "Before 1978, property sat with the Fundamental Rights, so Article 32 opened the Supreme Court. After the 44th Amendment the lock is still there — no taking without a law — but it is no longer a Fundamental Right. The High Court under Article 226 can still hear the case."
         },
         diagram: {
           type: "flow",
