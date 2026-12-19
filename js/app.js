@@ -316,6 +316,7 @@
       ${shelf}
       <h2 class="section-title">Concept</h2>
       <div class="explainer">${topic.explainer}</div>
+      ${topic.amendmentRail && window.LLBAmendments ? window.LLBAmendments.render() : ""}
       ${
         topic.hall
           ? `<h2 class="section-title">Write this in the hall</h2>
@@ -543,6 +544,7 @@
     main.innerHTML = pageHtml(page, id);
     updateProgressChip();
     if (page === "overview") paintHeatChart();
+    if (window.LLBAmendments) window.LLBAmendments.bind(main);
     sidebar.classList.remove("open");
     main.focus({ preventScroll: true });
     queueScroll(id || EXTRA_DEFAULTS[page] || "", false);
@@ -561,7 +563,8 @@
           (t.tags || []).join(" "),
           (t.pyqs || []).map((q) => q.q).join(" "),
           ((t.workedAnswers || (window.LLB.workedAnswers && window.LLB.workedAnswers[t.id]) || []).map((w) => (w.title || "") + " " + (w.answer || "")).join(" ")),
-          window.LLBTimeline ? window.LLBTimeline.searchBlob(t.id) : ""
+          window.LLBTimeline ? window.LLBTimeline.searchBlob(t.id) : "",
+          t.amendmentRail && window.LLBAmendments ? window.LLBAmendments.searchBlob() : ""
         ]
           .join(" ")
           .toLowerCase();
