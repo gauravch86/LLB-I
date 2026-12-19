@@ -266,16 +266,21 @@
     const sealed = !!prog[topic.id];
     const cases = (topic.cases || [])
       .map((c) => {
+        const note = (window.LLBCaseNotes && window.LLBCaseNotes[c.name]) || {};
         const parties = c.sides || (window.LLBCaseParties && window.LLBCaseParties[c.name]) || "";
-        const detail = parties || c.claim || c.won
+        const about = note.about || c.claim || "";
+        const won = note.won || c.won || "";
+        const holding = note.holding || "";
+        const detail = parties || about || won || holding
           ? `<div class="case-more">
               ${parties ? `<p><strong>Parties.</strong> ${parties}</p>` : ""}
-              ${c.claim ? `<p><strong>Claim.</strong> ${c.claim}</p>` : ""}
-              ${c.won ? `<p><strong>Who won.</strong> ${c.won}</p>` : ""}
+              ${about ? `<p><strong>About the case.</strong> ${about}</p>` : ""}
+              ${won ? `<p><strong>Who won.</strong> ${won}</p>` : ""}
+              ${holding ? `<p><strong>Why we cite it.</strong> ${holding}</p>` : ""}
               ${c.point ? `<p><strong>Remember.</strong> ${c.point}</p>` : ""}
             </div>`
           : `<span>${c.point}</span>`;
-        return `<div class="case${parties || c.claim || c.won ? " case-full" : ""}"><div><strong>${c.name}</strong><div class="search-query">${c.citation || ""}</div></div>${detail}</div>`;
+        return `<div class="case${parties || about || won ? " case-full" : ""}"><div><strong>${c.name}</strong><div class="search-query">${c.citation || ""}</div></div>${detail}</div>`;
       })
       .join("");
     const pyqs = (topic.pyqs || [])
