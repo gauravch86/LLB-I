@@ -432,10 +432,38 @@
         },
         mnemonic: { name: "HADLEY TWO LIMBS", hook: "Natural / in contemplation. Remote out. s.74 reasonable compensation ≤ named sum.", recite: "Fateh Chand + Saw Pipes for liquidated damages. Mitigation is mandatory hygiene." },
         cases: [
-          { name: "Hadley v Baxendale", citation: "(1854) 9 Exch 341", point: "Remoteness two limbs." },
-          { name: "Fateh Chand v Balkishan Dass", citation: "AIR 1963 SC 1405", point: "s.74 reasonable compensation." },
-          { name: "ONGC v Saw Pipes", citation: "(2003) 5 SCC 705", point: "Stipulated damages in commercial/public contracts." },
-          { name: "Murlidhar Chiranjilal v Harishchandra", citation: "AIR 1962 SC 366", point: "Mitigation / market-price measure." }
+          {
+            name: "Hadley v Baxendale",
+            citation: "(1854) 9 Exch 341",
+            sides: "Plaintiffs: Hadley and another, mill owners. Defendant: Baxendale, for the carriers.",
+            claim: "The mill’s crankshaft broke. The carriers delayed sending it for repair, and the mill stayed idle. The mill owners claimed the profits lost while the mill could not work.",
+            won: "The carriers won on that claim. The court refused the lost profits. The carriers had not been told that the mill would stop if the shaft was late. Only ordinary loss from the delay could be recovered, not that special loss.",
+            point: "Two limbs of remoteness. Special loss is recoverable only if the special facts were known when the contract was made."
+          },
+          {
+            name: "Fateh Chand v Balkishan Dass",
+            citation: "AIR 1963 SC 1405",
+            sides: "In the suit, Balkishan Dass, the seller, was the plaintiff, and Fateh Chand, the buyer, was the defendant. In the Supreme Court, Fateh Chand was the appellant, which is why his name comes first.",
+            claim: "The buyer paid Rs 1,000 as earnest money and Rs 24,000 more, then failed to complete the sale. The seller claimed the right to keep the whole Rs 25,000.",
+            won: "Divided. The seller could keep only the Rs 1,000 earnest money. He could not keep the Rs 24,000, because he did not prove the loss. He was also given mesne profits for being kept out of possession. Section 74 gives reasonable compensation, not an automatic forfeiture of a named sum.",
+            point: "A named forfeiture is not kept in full unless it is reasonable compensation for proved loss."
+          },
+          {
+            name: "ONGC v Saw Pipes",
+            citation: "(2003) 5 SCC 705",
+            sides: "Saw Pipes was the supplier. ONGC was the buyer. In the Supreme Court, ONGC was the appellant.",
+            claim: "Saw Pipes delivered casing pipes late. ONGC deducted the liquidated damages written in the contract. Saw Pipes claimed that money back, saying ONGC had not proved actual loss. An arbitral award ordered ONGC to refund the deduction.",
+            won: "ONGC won. The Supreme Court set aside the award. Where the named sum is a genuine pre-estimate of loss, and the loss is difficult to prove, the injured party may recover that sum without proving the exact loss.",
+            point: "A genuine pre-estimate in a commercial contract can be recovered even if the exact loss is hard to prove."
+          },
+          {
+            name: "Murlidhar Chiranjilal v Harishchandra",
+            citation: "AIR 1962 SC 366",
+            sides: "Buyers: Harishchandra Dwarkadas, who sued. Sellers: Murlidhar Chiranjilal. In the Supreme Court the sellers were the appellants.",
+            claim: "The sellers failed to deliver canvas at Kanpur. The buyers claimed damages using the higher market price at Calcutta.",
+            won: "The sellers won. The buyers got no damages. Delivery was to be at Kanpur. The buyers had to prove the Kanpur price on the date of breach, and they had to take reasonable steps to buy substitute goods there. They proved only the Calcutta price.",
+            point: "The measure is the market price at the place and date of breach, and the plaintiff must mitigate the loss."
+          }
         ],
         pyqs: [
           { year: "2022", section: "B", marks: "10", q: "Remoteness of damage.", outline: ["s.73; Hadley; illustration; mitigation."] },
@@ -859,9 +887,30 @@
           recite: "Shaft + idle mill. Mitigation is mandatory. Tort remoteness is a different paper."
         },
         cases: [
-          { name: "Hadley v Baxendale", citation: "(1854) 9 Exch 341", point: "Two limbs; special facts must be known." },
-          { name: "Murlidhar Chiranjilal v Harishchandra Dwarkadas", citation: "AIR 1962 SC 366", point: "Market-price / mitigation." },
-          { name: "Pannalal Jankidas v Mohanlal", citation: "AIR 1951 SC 144", point: "s.73 Indian application flavour." }
+          {
+            name: "Hadley v Baxendale",
+            citation: "(1854) 9 Exch 341",
+            sides: "Plaintiffs: Hadley and another, mill owners. Defendant: Baxendale, for the carriers.",
+            claim: "The carriers delayed the broken crankshaft. The mill stayed idle. The mill owners claimed the profits lost during that stoppage.",
+            won: "The carriers won on the claim for lost profits. Those profits were too remote, because the carriers had not been told that the mill would stop without the shaft.",
+            point: "Two limbs. Special facts must be known at the time of the contract."
+          },
+          {
+            name: "Murlidhar Chiranjilal v Harishchandra Dwarkadas",
+            citation: "AIR 1962 SC 366",
+            sides: "Buyers: Harishchandra Dwarkadas, who sued. Sellers: Murlidhar Chiranjilal, who appealed to the Supreme Court.",
+            claim: "The sellers did not deliver canvas at Kanpur. The buyers claimed the difference between the contract price and the higher Calcutta price.",
+            won: "The sellers won. The buyers recovered nothing, because they did not prove the Kanpur market price on the date of breach.",
+            point: "Market price at the place of breach, and a duty to mitigate."
+          },
+          {
+            name: "Pannalal Jankidas v Mohanlal",
+            citation: "AIR 1951 SC 144",
+            sides: "Plaintiffs: Pannalal Jankidas, the commission agents. Defendants: Mohanlal and another, the principals, who also made a counterclaim.",
+            claim: "The agents bought cloth for the principals and failed to insure it, though they had been told to insure. The goods were destroyed in the Bombay harbour explosion. The agents sued for the unpaid half of the value. The principals claimed that half as damages, because insured goods would have been paid in full.",
+            won: "The principals won on the counterclaim. The Supreme Court held that the loss of the extra half was a direct result of the agents’ failure to insure, not a remote loss.",
+            point: "Loss caused by the breach of duty to insure was direct, not remote."
+          }
         ],
         pyqs: [
           { year: "2022", section: "B", marks: "10", q: "Remoteness of damage.", outline: ["Hadley facts; two limbs; s.73; mitigation; not Wagon Mound."] }
