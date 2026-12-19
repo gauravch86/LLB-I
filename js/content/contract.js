@@ -53,6 +53,28 @@
         check: ["s.2(h) and s.10.", "What K-1005 excludes.", "One Indian departure from English law."]
       },
       {
+        id: "k-timeline",
+        seq: 1.5,
+        readAs: "Contract Act timeline — 1872 to 2019, and sections 1 to 75",
+        unit: 1,
+        yield: "high",
+        tags: ["timeline", "1872", "sections", "contract act"],
+        title: "Contract Act timeline — evolution and sections 1 to 75",
+        summary: "A sharp rail from the Contract Act, 1872, to the later statutes, then every section from 1 to 75 with one line and the case to cite.",
+        contractRail: true,
+        explainer: `<p>The Indian Contract Act was enacted in 1872 and came into force on 1 September 1872. Contract-I is sections 1 to 75: formation, capacity, consent, object, void agreements, contingent contracts, performance, quasi-contracts, and damages. Sale of goods and partnership later left the Act.</p>
+        <p>Use the first rail for the history. Use the second rail when a question names a section. The case under each section is the one to cite, not a second essay.</p>`,
+        cases: [
+          { name: "Mohori Bibee v Dharmodas Ghose", citation: "(1903) 30 IA 114", point: "A minor’s agreement is void." },
+          { name: "Satyabrata Ghose v Mugneeram Bangur", citation: "AIR 1954 SC 44", point: "Indian statement of frustration under section 56." },
+          { name: "Hadley v Baxendale", citation: "(1854) 9 Exch 341", point: "The two limbs behind section 73." }
+        ],
+        pyqs: [
+          { year: "theme", section: "B", marks: "10", q: "Trace the development of Indian contract law since 1872.", outline: ["1872 Act; 1930 sale of goods; 1932 partnership; 1963 Specific Relief; consumer statutes; one case."] }
+        ],
+        check: ["Date the Act came into force.", "Which sections left the Act in 1930 and 1932.", "Section 73 and section 74, with one case each."]
+      },
+      {
         id: "k-offer",
         seq: 2,
         readAs: "Formation home (ITT and ss.4–6 are drills)",

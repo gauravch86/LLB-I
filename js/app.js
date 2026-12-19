@@ -181,7 +181,7 @@
       { id: "k1004", label: "Crimes · BNS", small: "K-1004" },
       { id: "k1005", label: "Contract-I", small: "K-1005" },
       { id: "logbook", label: "Logbook", small: "What’s new" },
-      { id: "strategy", label: "Exam strategy", small: "Dec 2026" },
+      { id: "strategy", label: "Exam strategy", small: "Jan 2027" },
       { id: "resources", label: "Resources", small: "Books + YT" }
     ];
     const { page } = parseHash();
@@ -219,7 +219,7 @@
               : [
                   ["dash", "Dashboard"],
                   ["papers", "Five papers"],
-                  ["countdown", "Dec 2026"],
+                  ["countdown", "Jan 2027"],
                   ["heatmap", "PYQ heatmap"],
                   ["coverage", "Syllabus map"]
                 ];
@@ -305,7 +305,7 @@
       .join("");
     const workedBlock = worked
       ? `<h2 class="section-title">Worked answers (adapt in the hall)</h2>
-      <p class="note">Full original model answers for public CCS themes (≈2020–2025). This is the study source — not a prompt to “pick an example.” Adapt the prose; do not paste Unique/Nitin or textbook language. Confirm the year’s wording with college.</p>
+      <p class="note">Full answers you can learn and write. Start with the definition, then the section or article, then the ingredients, then two or three cases with the holding, then a short conclusion. If the paper asks a 10-mark question, keep the same order and cut the illustrations. Confirm the year’s wording with college.</p>
       ${worked}`
       : "";
     const shelf = paper.shelf
@@ -324,6 +324,7 @@
       <h2 class="section-title">Concept</h2>
       <div class="explainer">${topic.explainer}</div>
       ${topic.amendmentRail && window.LLBAmendments ? window.LLBAmendments.render() : ""}
+      ${topic.contractRail && window.LLBContractTimeline ? window.LLBContractTimeline.render() : ""}
       ${
         topic.hall
           ? `<h2 class="section-title">Write this in the hall</h2>
@@ -364,7 +365,7 @@
 
   function overviewHtml() {
     const { n, t } = sealedCount();
-    const exam = new Date("2026-12-01T09:00:00+05:30");
+    const exam = new Date("2027-01-05T09:00:00+05:30");
     const days = Math.max(0, Math.ceil((exam - Date.now()) / 86400000));
     const cards = Object.values(papers)
       .map((p) => {
@@ -384,9 +385,9 @@
     return `<section class="hero" id="topic-dash" data-jump="dash">
       <p class="kicker">Gaurav · Engineer → advocate track</p>
       <h2>Five papers, one operating system</h2>
-      <p class="lede">CCS University Meerut LL.B. 3-year Semester 1. HLM College, Ghaziabad. Target window: December 2026. Tone: systems, decision trees, comparison tables — not textbook sludge. Track new content in <button type="button" class="text-link" data-nav="logbook">Logbook</button>.</p>
+      <p class="lede">CCS University Meerut LL.B. 3-year Semester 1. HLM College, Ghaziabad. Datesheet: 5 January 2027 Jurisprudence, 7 January Constitution, 9 January Torts, 11 January BNS, 13 January Contract. Each chapter card now carries a full 20-mark answer. Track new content in <button type="button" class="text-link" data-nav="logbook">Logbook</button>.</p>
       <div class="stat-row">
-        <div class="stat"><b>${days}</b>days to Dec 2026 window</div>
+        <div class="stat"><b>${days}</b>days to 5 Jan 2027</div>
         <div class="stat"><b>${n}/${t}</b>topics sealed</div>
         <div class="stat"><b>500</b>theory marks</div>
         <div class="stat"><b>BNS</b>primary for Crimes</div>
@@ -422,8 +423,18 @@
       </aside>
     </section>
     <section class="panel" id="topic-countdown" data-jump="countdown">
-      <h2 class="display">December 2026 window</h2>
-      <p>Treat this as a hard deadline, not a vibe. ${days} days remain from today. Five theory papers × 100 marks. Seal topics only when you can write a timed outline without scrolling this site.</p>
+      <h2 class="display">January 2027 datesheet</h2>
+      <p>${days} days remain until the first paper. Write one full answer a day from the chapter card, then seal the topic only when you can write it without looking.</p>
+      <table class="compare">
+        <thead><tr><th>Date</th><th>Paper</th></tr></thead>
+        <tbody>
+          <tr><td>5 January 2027</td><td>K-1001 Jurisprudence</td></tr>
+          <tr><td>7 January 2027</td><td>K-1002 Constitution</td></tr>
+          <tr><td>9 January 2027</td><td>K-1003 Torts and Consumer Protection</td></tr>
+          <tr><td>11 January 2027</td><td>K-1004 Crimes — BNS</td></tr>
+          <tr><td>13 January 2027</td><td>K-1005 Contract-I</td></tr>
+        </tbody>
+      </table>
       <div class="stat-row">
         <div class="stat"><b>${days}</b>days remaining</div>
         <div class="stat"><b>5 × 100</b>theory marks</div>
@@ -576,7 +587,8 @@
           (t.pyqs || []).map((q) => q.q).join(" "),
           ((t.workedAnswers || (window.LLB.workedAnswers && window.LLB.workedAnswers[t.id]) || []).map((w) => (w.title || "") + " " + (w.answer || "")).join(" ")),
           window.LLBTimeline ? window.LLBTimeline.searchBlob(t.id) : "",
-          t.amendmentRail && window.LLBAmendments ? window.LLBAmendments.searchBlob() : ""
+          t.amendmentRail && window.LLBAmendments ? window.LLBAmendments.searchBlob() : "",
+          t.contractRail && window.LLBContractTimeline ? window.LLBContractTimeline.searchBlob() : ""
         ]
           .join(" ")
           .toLowerCase();

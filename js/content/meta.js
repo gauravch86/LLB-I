@@ -75,10 +75,10 @@
   global.LLB.pages = {
     strategy() {
       return `<article class="topic" id="topic-method" data-jump="method">
-        <p class="kicker">Dec 2026 · 5 × 100</p>
-        <h1>Exam strategy for an engineer who thinks in systems</h1>
-        <p class="lede">CCS long answers reward named sections, named cases, and a visible structure — not originality of philosophy. Treat each 20-marker as a spec document: definition, essentials, authorities, distinction, criticism, conclusion.</p>
-        <h2 class="section-title">Weekly OS (repeat until December)</h2>
+        <p class="kicker">January 2027 · 5 × 100</p>
+        <h1>Exam strategy for the January datesheet</h1>
+        <p class="lede">The papers are 5 January Jurisprudence, 7 January Constitution, 9 January Torts, 11 January BNS, and 13 January Contract. A long answer needs a definition, the section or article, the ingredients, named cases, and a conclusion. Each chapter card has a full 20-mark answer written for that purpose.</p>
+        <h2 class="section-title">Order of revision until 5 January</h2>
         ${window.LLBDiagrams.render({ type: "flow", steps: ["Juris schools", "FR 12–32", "Torts + CPA", "BNS core", "Contract 2–75", "Timed PYQ"] })}
         <table class="compare">
           <thead><tr><th>Week slice</th><th>Hours</th><th>Output artefact</th></tr></thead>
@@ -93,7 +93,7 @@
         </table>
       </article>
       <article class="topic" id="topic-answers" data-jump="answers">
-        <p class="kicker">Dec 2026 · writing</p>
+        <p class="kicker">January 2027 · writing</p>
         <h1>Answer formula (print this)</h1>
         <ol>
           <li><strong>Hook (2 lines):</strong> define the concept + name the statute/article/school.</li>
@@ -108,7 +108,7 @@
         </aside>
       </article>
       <article class="topic" id="topic-heatmap" data-jump="heatmap">
-        <p class="kicker">Dec 2026 · recall spine</p>
+        <p class="kicker">January 2027 · recall spine</p>
         <h1>Paper-wise spine (write these cold)</h1>
         <ul>
           <li><strong>K-1001:</strong> Pound social engineering; Kelsen Grundnorm (unpack card); Austin command + Hart critique; Indian thought ↔ Western schools (Veda ≠ Grundnorm); definition/nature/utility.</li>
