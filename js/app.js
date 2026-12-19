@@ -266,15 +266,16 @@
     const sealed = !!prog[topic.id];
     const cases = (topic.cases || [])
       .map((c) => {
-        const detail = c.claim || c.won
+        const parties = c.sides || (window.LLBCaseParties && window.LLBCaseParties[c.name]) || "";
+        const detail = parties || c.claim || c.won
           ? `<div class="case-more">
-              ${c.sides ? `<p><strong>Parties.</strong> ${c.sides}</p>` : ""}
+              ${parties ? `<p><strong>Parties.</strong> ${parties}</p>` : ""}
               ${c.claim ? `<p><strong>Claim.</strong> ${c.claim}</p>` : ""}
               ${c.won ? `<p><strong>Who won.</strong> ${c.won}</p>` : ""}
               ${c.point ? `<p><strong>Remember.</strong> ${c.point}</p>` : ""}
             </div>`
           : `<span>${c.point}</span>`;
-        return `<div class="case${c.claim || c.won ? " case-full" : ""}"><div><strong>${c.name}</strong><div class="search-query">${c.citation || ""}</div></div>${detail}</div>`;
+        return `<div class="case${parties || c.claim || c.won ? " case-full" : ""}"><div><strong>${c.name}</strong><div class="search-query">${c.citation || ""}</div></div>${detail}</div>`;
       })
       .join("");
     const pyqs = (topic.pyqs || [])
@@ -346,11 +347,6 @@
           : ""
       }
       <h2 class="section-title">Landmark cases / statutes</h2>
-      ${
-        cases
-          ? `<p class="note case-roles"><strong>Plaintiff</strong> is the person who files the case. <strong>Defendant</strong> is the person against whom the case is filed. If the case goes on appeal, the <strong>appellant</strong> is the person who challenges the earlier decision, and the <strong>respondent</strong> is the other side. The first name in the case title is often the appellant, so it is not always the original plaintiff.</p>`
-          : ""
-      }
       <div class="cases">${cases}</div>
       ${workedBlock}
       <h2 class="section-title">CCS-style questions (skeleton only)</h2>
