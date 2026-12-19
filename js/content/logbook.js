@@ -3,6 +3,7 @@
   g.LLB = g.LLB || {};
   /* Newest first. paper: K-1001…K-1005 or "site". topicId must match a real card id (empty for site-only). */
   g.LLB.logbook = [
+    { date: "2026-12-20", type: "updated", paper: "site", topicId: "", title: "Case cards now say what happened and who won", note: "Every landmark case card now has four lines: the parties, what the case was about, who won, and why the case is cited. The same format is used on every chapter." },
     { date: "2026-12-20", type: "updated", paper: "site", topicId: "", title: "Case cards now name the parties", note: "The plaintiff and defendant note is no longer repeated on every chapter. It sits once on the Resources page. Each landmark case card now says who sued, who was sued, and, on appeal, who was the appellant." },
     { date: "2026-12-20", type: "added", paper: "K-1005", topicId: "k-timeline", title: "Contract Act timeline — evolution and sections 1 to 75", note: "A sharp rail from the Contract Act, 1872, through the later statutes, then every section from 1 to 75 with one line and the case to cite. Deep link: #/k1005/k-timeline." },
     { date: "2026-12-20", type: "updated", paper: "site", topicId: "", title: "Full 20-mark answers for every chapter", note: "Every Constitution, Torts, Crimes and Contract chapter now has a full 20-mark answer, with the cases to cite. Jurisprudence already had full answers. The datesheet on the dashboard is 5 January Jurisprudence, 7 January Constitution, 9 January Torts, 11 January BNS, and 13 January Contract." },
