@@ -190,8 +190,9 @@
     if (label) label.textContent = allOpen ? "Collapse all" : "Expand all";
   }
 
-  function beatsHtml(beats, idPrefix) {
+  function beatsHtml(beats, idPrefix, labels) {
     const prefix = domId(idPrefix);
+    const L = labels || {};
     return `<ol class="timeline">
       ${(beats || [])
         .map((b, i) => {
@@ -203,12 +204,12 @@
             <span class="tl-node${schoolKey ? ` tl-node-${esc(schoolKey)}` : ""}" aria-hidden="true"></span>
             <article class="tl-card${schoolKey ? ` tl-card-${esc(schoolKey)}` : ""}">
               <dl class="tl-fields">
-                ${field("Era / Year", `<span class="tl-year">${esc(b.year)}</span>`)}
-                ${field("Who", who)}
+                ${field(L.year || "Era / Year", `<span class="tl-year">${esc(b.year)}</span>`)}
+                ${field(L.who || "Who", who)}
                 ${field("Where", b.country ? `<span class="tl-where">${esc(b.country)}</span>` : "")}
-                ${field("Landmark", b.work ? esc(b.work) : "")}
-                ${field("What they said", esc(b.doctrine))}
-                ${field("What they pushed back against", esc(b.shift))}
+                ${field(L.landmark || "Landmark", b.work ? esc(b.work) : "")}
+                ${field(L.said || "What they said", esc(b.doctrine))}
+                ${field(L.shift || "What they pushed back against", esc(b.shift))}
               </dl>
               ${moreHtml(b, `${prefix}-${i}`)}
             </article>
@@ -421,7 +422,7 @@
     const beats = allBeats(timeline);
     const rail = `<div class="tl-rail-pane"${view === "matrix" ? " hidden" : ""}>
       ${railToolsHtml(beats)}
-      ${beatsHtml(beats, timeline.id)}
+      ${beatsHtml(beats, timeline.id, timeline.labels)}
       ${kernelsHtml(timeline.kernels)}
     </div>`;
     const matrix = featured

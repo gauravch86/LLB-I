@@ -49,8 +49,8 @@
         </ul>
         <p>Table this every time. Examiners live on 34 vs 149 even after the numbers moved.</p>`,
         analogy: {
-          title: "34 = pair programming; 149 = riot channel",
-          body: "3(5) is two developers pushing one criminal commit with a shared intention (the plan can form in the hallway). 190 is a Slack channel of ≥5 with a common object in the topic line — you are liable for what the channel was always going to do, even if you didn’t type the fatal message, so long as you stayed in the channel."
+          title: "Two persons with one plan, or five persons with one object",
+          body: "Section 3(5) needs at least two persons and a shared intention. The plan may be formed on the spot. Each is liable as if he had done the act alone, even if he did not strike the fatal blow. Section 190 needs an unlawful assembly of five or more. Every member is liable for an offence committed in prosecution of the common object, even if he did not himself do that act."
         },
         diagram: {
           type: "compare",
@@ -69,7 +69,7 @@
         },
         cases: [
           { name: "Barendra Kumar Ghosh v King Emperor", citation: "AIR 1925 PC 1", point: "‘They also serve who only stand and wait’ — 34 participation." },
-          { name: "Mehboob Shah v Emperor", citation: "AIR 1945 PC 148", point: "Common ≠ similar intention." },
+          { name: "Mehboob Shah v Emperor", citation: "AIR 1945 PC 118", point: "Common ≠ similar intention." },
           { name: "Abhayanand Mishra v State of Bihar", citation: "AIR 1961 SC 1698", point: "Attempt vs preparation (forgery/university)." },
           { name: "State of Maharashtra v M.H. George", citation: "AIR 1965 SC 722", point: "Mens rea / statutory offences discussion." }
         ],
@@ -90,6 +90,28 @@
           }
         ],
         check: ["Four stages with liability.", "3(5) vs 190 table from memory.", "Mehboob Shah one-liner."]
+      },
+      {
+        id: "cr-timeline",
+        seq: 1.1,
+        readAs: "Crimes timeline — Macaulay’s draft to the Sanhita, and the sections to cite",
+        unit: 1,
+        yield: "high",
+        tags: ["timeline", "macaulay", "ipc", "bns", "sections", "kedar nath", "joseph shine"],
+        title: "Crimes timeline — from Macaulay’s draft to the Bharatiya Nyaya Sanhita",
+        summary: "A plain rail from the Draft Penal Code of 1837 to 1 July 2024, then the BNS sections to cite, each with the old IPC number and the case.",
+        crimesRail: true,
+        explainer: `<p>The Indian Penal Code is called Macaulay’s Code because its foundation is the Draft Penal Code of 1837, prepared by the First Law Commission under Thomas Babington Macaulay. The Code was enacted on 6 October 1860 and came into force on 1 January 1862. Macaulay died in 1859, before enactment.</p>
+        <p>Use the first rail for the history, and the names. Use the second rail when a question names an offence. Write the BNS number first, and put the IPC number in brackets. Section 124A and section 497 are history. They are not present offences under the Sanhita.</p>`,
+        cases: [
+          { name: "Kedar Nath Singh v State of Bihar", citation: "AIR 1962 SC 955", point: "Section 124A was upheld, but only for speech that incites violence or tends to public disorder. History for a BNS paper." },
+          { name: "Joseph Shine v Union of India", citation: "(2019) 3 SCC 39", point: "Section 497 was struck down. Adultery is no longer that crime." },
+          { name: "Virsa Singh v State of Punjab", citation: "AIR 1958 SC 465", point: "If the intended injury was sufficient in the ordinary course of nature to cause death, the offence is murder." }
+        ],
+        pyqs: [
+          { year: "theme", section: "B", marks: "10", q: "Trace the change from the Indian Penal Code to the Bharatiya Nyaya Sanhita.", outline: ["Macaulay’s draft 1837; Code 1860 and 1862; 124A in 1870 and Kedar Nath in 1962; Joseph Shine in 2018; BNS in force 1 July 2024; two number changes."] }
+        ],
+        check: ["Why the Code is called Macaulay’s Code.", "Who inserted section 124A, and in which year.", "The date the Sanhita came into force."]
       },
       {
         id: "cr-inchoate",
@@ -183,16 +205,16 @@
         yield: "high",
         tags: ["100", "101", "103", "105", "106", "murder", "culpable homicide"],
         title: "Offences against the human body — culpable homicide, murder, rash/negligent death",
-        summary: "All murder ⊂ culpable homicide. CH is the circle; murder is the bullseye. Highest-weight essay on the paper. BNS 100/101/103/105/106.",
-        explainer: `<p><strong>Culpable homicide — BNS 100 (IPC 299):</strong> causing death by doing an act with (a) intention of causing death, or (b) intention of causing such bodily injury as is likely to cause death, or (c) knowledge that the act is likely to cause death. This is the genus.</p>
+        summary: "Every murder is culpable homicide. Murder is the graver form. Highest-weight essay on the paper. BNS 100, 101, 103, 105 and 106.",
+        explainer: `<p><strong>Culpable homicide — BNS 100 (IPC 299):</strong> causing death by doing an act with (a) intention of causing death, or (b) intention of causing such bodily injury as is likely to cause death, or (c) knowledge that the act is likely to cause death. This is the wider offence. Murder sits inside it.</p>
         <p><strong>Murder — BNS 101 (IPC 300):</strong> culpable homicide is murder if: (1) intention to cause death; (2) intention to cause bodily injury that the offender knows is likely to cause death of that person; (3) intention to cause bodily injury sufficient in the ordinary course of nature to cause death; (4) knowledge that the act is so imminently dangerous that it must in all probability cause death, and committed without excuse. Then the <strong>exceptions</strong> (grave and sudden provocation; private defence exceeded in good faith; public servant exceeded; sudden fight without premeditation; consent of the deceased above 18 in limited settings) pull the case down to CH not amounting to murder — punished under BNS 105 (IPC 304).</p>
         <p><strong>Punishment for murder — BNS 103 (IPC 302):</strong> death or life + fine. <strong>s.103(2)</strong> addresses murder by a group of five or more on specified identity grounds (the ‘lynching’ clause in public commentary) — verify the exact text; it is a BNS-era hook older Unique IPC books lack.</p>
         <p><strong>The Govinda / Inder Singh style distinction:</strong> probability vs sufficiency; knowledge vs intention; ‘likely’ (CH) vs ‘sufficient in ordinary course’ (murder clause 3). <em>Reg. v Govinda</em> (1876 Bom) is the teaching case; SC restatements in <em>Virsa Singh</em> (clause 3: intended injury, objectively sufficient), <em>State of A.P. v R. Punnayya</em>, <em>Anda v State of Rajasthan</em>.</p>
         <p><strong>Causing death by negligence — BNS 106 (IPC 304A):</strong> rash or negligent act not amounting to CH. Hit-and-run / escape clauses in 106(2) (enhanced, and a later political/legal controversy about notification — for exams, know that 106 is not 101, and that escaping after rash driving is an aggravator in the BNS text). <em>Jacob Mathew</em> (criminal medical negligence — gross, not mere error).</p>
         <p>Structure every 20-marker as: definitions → four murder clauses → five exceptions → table → two cases → 106 as a leftover bucket. The full model answer is in <strong>Worked answers</strong> below. Murder exceptions unpacked: <button type="button" class="text-link" data-nav="k1004" data-topic="cr-murder-exceptions">the five exceptions card</button>.</p>`,
         analogy: {
-          title: "Circle vs bullseye",
-          body: "Culpable homicide is the homicide circle. Murder is the centre bullseye with aggravated mens rea. Exceptions are gravity assists that throw you back to the ring (s.105). 106 is a different product: no CH mens rea, only rashness/negligence."
+          title: "The wider offence and the graver offence",
+          body: "Culpable homicide is the wider offence. Murder is culpable homicide with the higher intention or knowledge in section 101. If an exception applies, the offence falls to culpable homicide not amounting to murder, punished under section 105. Section 106 is different: death by a rash or negligent act, without the intention or knowledge required for culpable homicide."
         },
         diagram: {
           type: "compare",
@@ -204,8 +226,8 @@
           ]
         },
         mnemonic: {
-          name: "GENUS / SPECIES / NEGLIGENCE",
-          hook: "100 circle, 101 bullseye, 105 demotion, 106 other product.",
+          name: "WIDER / GRAVER / NEGLIGENCE",
+          hook: "100 is culpable homicide. 101 is murder. 105 is culpable homicide not amounting to murder. 106 is death by negligence.",
           recite: "Virsa Singh for clause 3. Always list exceptions. Write BNS numbers first."
         },
         cases: [
@@ -573,8 +595,8 @@
         <p><strong>Exception 2 — private defence exceeded in good faith</strong> without an intention to do more harm than necessary. <strong>Exception 3 — public servant</strong> exceeding powers in good faith, believing himself bound/justified. <strong>Exception 4 — sudden fight</strong> in the heat of passion upon a sudden quarrel, without premeditation, not taking undue advantage or acting cruelly. <strong>Exception 5 — consent</strong> of a person above 18 (euthanasia/duel flavour — narrow and dangerous).</p>
         <p>Govinda / Inder Singh Deo style facts still teach the CH/murder line; exceptions are the second engine. Dec 2023/24 20-markers on CH vs murder should spend a dedicated paragraph here, not only on ‘intention vs knowledge.’</p>`,
         analogy: {
-          title: "Murder is the bullseye; exceptions are documented downgrade paths",
-          body: "101 is the kill-bit. Exceptions are RFCs that downgrade the ticket from murder to CH-not-murder if provocation/sudden-fight/PD-excess/public-servant/consent actually match. Cooling-off is a timeout that closes the provocation RFC."
+          title: "Murder, unless an exception applies",
+          body: "If the facts meet section 101, the offence is murder, unless one of the five exceptions applies. Those exceptions are grave and sudden provocation, exceeding private defence in good faith, a public servant exceeding power in good faith, a sudden fight, and consent. If an exception applies, the offence is culpable homicide not amounting to murder. If the accused had time to cool, provocation does not apply."
         },
         diagram: {
           type: "tree",
@@ -725,7 +747,7 @@
         <p><strong>vs 3(5) / IPC 34:</strong> 34 needs shared intention and some participation (≥2). 149/190 needs five, object (which may form on the spot), and membership. Rioting (BNS 191) is force/violence by an unlawful assembly. Affray is two+ fighting in public to the disturbance of peace — no five, no object list.</p>`,
         analogy: {
           title: "Five in a raid channel with a pinned objective",
-          body: "189 is the channel: ≥5 users, pinned common object from the five-item menu. 190 is: if anyone in-channel commits an offence in prosecution of that object (or a likely one), every current member is billed. 3(5) is pair-programming the same commit — different product."
+          body: "Section 189 needs five or more persons and one of the stated common objects. Under section 190, if a member commits an offence in prosecution of that object, or an offence the members knew to be likely, every member is liable. Section 3(5) is different: it needs a shared intention, and two persons can be enough."
         },
         diagram: {
           type: "compare",
@@ -770,8 +792,8 @@
         <p><strong>How to write 2026:</strong> (1) old 124A + Kedarnath in one paragraph (history); (2) quote 152’s protected interests; (3) table differences (object: Government vs sovereignty/unity/integrity; ‘disaffection’ vs secession/rebellion/subversion); (4) Art. 19(1)(a)/19(2) still frames the constitutional fight; (5) do not treat every protest as 152.</p>
         <p>Dec 2023 asked sedition with cases — translate. A 2026 paper titled BNS wants 152 in the heading.</p>`,
         analogy: {
-          title: "CVE renamed, payload changed",
-          body: "124A was a ‘hate the government’ CVE, patched by Kedarnath to require a violence/disorder tendency. 152 is a different CVE: sovereignty/unity/integrity and secessionist payloads. Copy-pasting the old patch notes onto the new CVE is a fail."
+          title: "The old section and the new section are not the same offence",
+          body: "Section 124A punished exciting disaffection towards the Government. Kedar Nath Singh limited it to speech that incites violence or tends to public disorder. Section 152 protects the sovereignty, unity and integrity of India. Do not copy a 124A answer onto a BNS paper."
         },
         diagram: {
           type: "compare",
@@ -784,12 +806,12 @@
         },
         mnemonic: {
           name: "124A DEAD · 152 LIVE",
-          hook: "Kedarnath is the history paragraph. Secession/rebellion/subversion is the new payload.",
+          hook: "Kedar Nath Singh is the history paragraph. Section 152 is about sovereignty, unity and integrity.",
           recite: "Never write ‘sedition s.124A’ as current BNS law."
         },
         cases: [
           { name: "Kedar Nath Singh v State of Bihar", citation: "AIR 1962 SC 955", point: "Constitutional saving of 124A — historical for 2026." },
-          { name: "Balwant Singh v State of Punjab", citation: "(1995) 3 SCC 214", point: "Casual slogans ≠ sedition without more — still useful as 19(1)(a) hygiene." }
+          { name: "Balwant Singh v State of Punjab", citation: "(1995) 3 SCC 214", point: "Casual slogans, with no public disorder, were not sedition." }
         ],
         pyqs: [
           {
