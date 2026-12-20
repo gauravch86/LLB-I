@@ -659,66 +659,112 @@
 
     "ipc-bns": {
       id: "ipc-bns",
-      title: "Evolution — from IPC 1860 to BNS 2023 (code, not philosophy)",
-      hook: "Same criminal OS, new function signatures. Do not paste 124A or 497 essays into a BNS paper.",
-      note: "BNS in force 1 July 2024. This is evolution of a code’s labels and a few payloads — not a new theory of crime.",
+      title: "From the Indian Penal Code, 1860, to the Bharatiya Nyaya Sanhita, 2023",
+      hook: "The Bharatiya Nyaya Sanhita keeps most of the old criminal law, under new section numbers. On a BNS paper, write the new number first, and do not treat section 124A or section 497 as if they were still in force.",
+      note: "The Sanhita came into force on 1 July 2024. Open Learn more on any step for the people and the background.",
+      labels: {
+        year: "Year",
+        who: "Who or what",
+        landmark: "Law or case",
+        said: "What happened",
+        shift: "Why it matters in the exam"
+      },
       beats: [
         {
-          year: "1860",
-          name: "IPC — Macaulay’s code ships",
-          work: "Enacted 1860; in force 1862",
-          doctrine: "General part + special part. Mens rea default, constructive liability (34/149), CH/murder genus-species, property ladder. Colonial transplant, not a Volksgeist product.",
-          shift: "Replaces scattered Presidency regulations with one statute India still thinks in."
+          year: "1834–1837",
+          name: "Thomas Babington Macaulay drafts the Penal Code",
+          work: "First Indian Law Commission. Draft Penal Code submitted in 1837.",
+          doctrine: "Macaulay was the first Law Member under the Charter Act of 1833. He chaired the Commission. The other members were J. M. Macleod, G. W. Anderson and F. Millett. They prepared one written penal code for British India.",
+          shift: "This draft is why textbooks call the later Code Macaulay’s Code. The draft itself was not yet the law.",
+          learnMore: "<p>Before this draft, criminal law in British India was scattered. The Presidency towns used English criminal law. Other areas used a mixture of Muslim criminal law, Hindu rules, and Company regulations.</p><p>Macaulay wanted one code, with a general part and a special part, and with illustrations that showed each rule in a concrete case. The prefatory letter is dated 14 October 1837.</p><p class=\"tl-exam-line\"><strong>One line for the exam.</strong> The Indian Penal Code is called Macaulay’s Code because its foundation is the Draft Penal Code of 1837, prepared by the First Law Commission under Macaulay.</p>"
         },
         {
-          year: "1870 / 1962",
-          name: "Sedition module — 124A + Kedarnath gloss",
-          work: "s.124A inserted 1870; Kedarnath Singh, AIR 1962 SC 955",
-          doctrine: "Exciting disaffection toward the Government. Kedarnath saves the section with a violence/public-order reading.",
-          shift: "A speech crime bolted onto the code. Politically radioactive for a century-plus."
+          year: "1860 / 1862",
+          name: "Indian Penal Code enacted",
+          work: "Act 45 of 1860. Passed on 6 October 1860. In force on 1 January 1862.",
+          doctrine: "Barnes Peacock, later the first Chief Justice of the Calcutta High Court, led the final revision. The Code gave India one set of definitions, punishments, exceptions, and offences.",
+          shift: "Macaulay died in December 1859. He did not live to see the Code enacted. Write both dates: enacted in 1860, in force in 1862.",
+          learnMore: "<p>The draft waited more than twenty years. It was criticised, revised, and finally passed as the Indian Penal Code, 1860. The official name is the Indian Penal Code. “Macaulay’s Code” is the textbook name.</p><p>The Code still matters in 2026 because old judgments, and papers that still print IPC numbers, use these sections. Learn the BNS number, and keep the IPC number in brackets.</p><p class=\"tl-exam-line\"><strong>One line for the exam.</strong> IPC enacted 6 October 1860, in force 1 January 1862. Macaulay died in 1859.</p>"
+        },
+        {
+          year: "1870 / 1898",
+          name: "James Fitzjames Stephen inserts the law of sedition",
+          work: "Section 124A inserted by Act 27 of 1870. Widened by Act 4 of 1898.",
+          doctrine: "The Code of 1860 had no sedition section. Macaulay’s draft had one, as section 113, but it was left out. Stephen, then Law Member, brought it in as section 124A: exciting disaffection towards the Government established by law.",
+          shift: "Do not say that the Code, as enacted in 1860, already contained section 124A. In 1898 the words hatred and contempt were added.",
+          learnMore: "<p>James Fitzjames Stephen was the Law Member who introduced the 1870 amendment. He said the omission of a sedition section from the 1860 Code was a mistake. Barnes Peacock later wrote that the omission appeared to have been an oversight.</p><p>The 1870 explanation is important. Disapproval of government measures was not sedition, if the speaker still accepted the lawful authority of the Government. In 1898 the section was replaced, and hatred or contempt of the Government was added.</p><p>Famous prosecutions followed, including those of Bal Gangadhar Tilak in 1897 and 1908, and of Mahatma Gandhi in 1922.</p><p class=\"tl-exam-line\"><strong>One line for the exam.</strong> Section 124A was inserted in 1870 by James Fitzjames Stephen. It was not in the Code as enacted in 1860.</p>"
+        },
+        {
+          year: "1962",
+          name: "Kedar Nath Singh v State of Bihar",
+          work: "AIR 1962 SC 955. Decided on 20 January 1962.",
+          doctrine: "Kedar Nath Singh was a Forward Communist Party worker from Bihar. In 1953 he made a speech attacking the Congress government. He was convicted of sedition. The Supreme Court upheld section 124A, but only for speech that incites violence or tends to create public disorder.",
+          shift: "His appeal was dismissed, so the conviction stood. The lasting rule is the limit: strong criticism of government, without incitement to violence or disorder, was not sedition.",
+          learnMore: "<p>Parties: appellant, Kedar Nath Singh. Respondent, State of Bihar. The Constitution Bench was led by Chief Justice B. P. Sinha.</p><p>The Court held that section 124A was a reasonable restriction on free speech under Article 19(2), because it was aimed at public order. The section could not be used against mere criticism, however strong.</p><p>On a BNS paper, write this case as history. Section 124A is not in the Sanhita. The nearest provision is section 152, and its words are different.</p><p class=\"tl-exam-line\"><strong>One line for the exam.</strong> Kedar Nath Singh, 1962: section 124A was upheld, but sedition required incitement to violence or a tendency to public disorder.</p>"
         },
         {
           year: "2018",
-          name: "Adultery — Joseph Shine",
-          work: "(2019) 3 SCC 39 (judgment 27 Sep 2018)",
-          doctrine: "IPC 497 struck as unconstitutional. Husband-as-proprietor architecture dies. BNS later omits the offence entirely.",
-          shift: "Moral turpitude ≠ a surviving crime. Old PYQs still say ‘adultery’ — answer the death, don’t revive the section."
+          name: "Joseph Shine v Union of India",
+          work: "(2019) 3 SCC 39. Decided on 27 September 2018.",
+          doctrine: "Joseph Shine is a businessman from Kerala, then living in Italy. He filed a public interest petition. A five-judge bench struck down section 497, the adultery section, and the related complaint rule in the Code of Criminal Procedure.",
+          shift: "Adultery stopped being that crime. It can still be a ground for divorce. The Bharatiya Nyaya Sanhita does not bring section 497 back.",
+          learnMore: "<p>Parties: petitioner, Joseph Shine. Respondent, Union of India. The bench was Chief Justice Dipak Misra, and Justices A. M. Khanwilkar, R. F. Nariman, D. Y. Chandrachud and Indu Malhotra.</p><p>Section 497 punished only the man who had intercourse with another man’s wife, and only if the husband had not consented. The wife could not be punished, and a wife could not prosecute her own husband under that section. The Court held that this treated the wife as the husband’s property, and that it violated Articles 14, 15 and 21.</p><p>If an old question says adultery, write the death of section 497. Do not answer as if the section were still a crime.</p><p class=\"tl-exam-line\"><strong>One line for the exam.</strong> Joseph Shine, 27 September 2018: section 497 was struck down. Adultery is no longer that offence.</p>"
         },
         {
           year: "2023 / 2024",
-          name: "BNS 2023 ships",
-          work: "Act 45 of 2023; in force 1 July 2024",
-          doctrine: "Renumbering plus payload deltas: 124A → s.152 (sovereignty/unity/integrity, not ‘disaffection’); organised crime new (s.111 / petty s.112); community service as a punishment; snatching s.304; 497 gone.",
-          shift: "Same criminal grammar, new addresses. Mixing BNS 149 (arms for war) with IPC 149 (common object) is a classic trap — common object is BNS 190."
+          name: "Bharatiya Nyaya Sanhita enacted and brought into force",
+          work: "Act 45 of 2023. Assent on 25 December 2023. In force on 1 July 2024.",
+          doctrine: "Amit Shah, Minister of Home Affairs, introduced the Bills in the Lok Sabha on 11 August 2023. Parliament passed the revised Bill in December 2023. President Droupadi Murmu gave assent on 25 December 2023. The Sanhita replaced the Indian Penal Code on 1 July 2024.",
+          shift: "Most offences keep the old idea under a new number. Section 124A is not carried forward as sedition. The nearest provision is section 152. Adultery is omitted. Community service is a new punishment. Snatching is a named offence in section 304.",
+          learnMore: "<p>Three laws came into force together on 1 July 2024. The Bharatiya Nyaya Sanhita replaces the Indian Penal Code. The Bharatiya Nagarik Suraksha Sanhita replaces the Code of Criminal Procedure. The Bharatiya Sakshya Adhiniyam replaces the Indian Evidence Act. This paper is the Sanhita, the law of offences.</p><p>Write the new numbers. Common intention is section 3(5), the old section 34. Common object is section 190, the old section 149. Section 149 of the Sanhita is a different offence, about collecting arms to wage war. Mixing those two numbers is a common mistake.</p><p class=\"tl-exam-line\"><strong>One line for the exam.</strong> BNS, Act 45 of 2023, in force 1 July 2024. Write BNS numbers first, and put the IPC number in brackets.</p>"
         }
       ]
     },
 
     "ch-murder-code": {
       id: "ch-murder-code",
-      title: "Evolution — culpable homicide / murder as a code map",
-      hook: "Common-law malice → Macaulay’s genus/species → BNS 100/101. This is numbering evolution, not a new philosophy of killing.",
+      title: "Culpable homicide and murder — from the old Code to the Sanhita",
+      hook: "Every murder is culpable homicide. Murder is the graver form. The Sanhita keeps this scheme. Only the section numbers change.",
+      note: "Learn the map: BNS 100 is old 299, BNS 101 is old 300, BNS 103 is old 302, BNS 105 is old 304, and BNS 106 is old 304A.",
+      labels: {
+        year: "Year",
+        who: "Who or what",
+        landmark: "Law or case",
+        said: "What happened",
+        shift: "Why it matters in the exam"
+      },
       beats: [
         {
-          year: "c. 17th–18th c.",
-          name: "Common-law homicide",
-          work: "Coke / Hale — murder as killing with malice aforethought",
-          doctrine: "Malice (express or implied) marks murder off from manslaughter. Indian exams do not need the full English taxonomy — they need the contrast.",
-          shift: "A judicial category, not a numbered code. Macaulay will refactor it into two sections."
+          year: "English common law",
+          name: "Edward Coke and Matthew Hale",
+          work: "Murder as unlawful killing with malice aforethought. The lesser killing was manslaughter.",
+          doctrine: "English judges used malice, express or implied, to separate murder from manslaughter. Indian courts do not need the whole English scheme. They need the contrast.",
+          shift: "This was a judge-made distinction, not a numbered Indian section. The Indian Code later put the distinction into two sections.",
+          learnMore: "<p>Edward Coke and Matthew Hale were English writers on criminal law. Their phrase, malice aforethought, meant the guilty mind that made a killing murder.</p><p>In an Indian answer, use this only as background. Then write the Code.</p>"
         },
         {
           year: "1837 / 1860",
-          name: "Macaulay draft → IPC 299/300",
-          work: "Draft Penal Code 1837; IPC 1860 (in force 1862)",
-          doctrine: "Culpable homicide is the genus (299). Murder is the species (300) with four clauses + exceptions. 304 is the demotion bucket; 304A is a different product (rash/negligent death).",
-          shift: "Replaces ‘malice’ with a structured mens rea ladder Indian courts still recite (Govinda 1876; Virsa Singh 1958)."
+          name: "Macaulay’s draft, then sections 299 and 300",
+          work: "Draft Penal Code, 1837. Indian Penal Code, 1860, in force in 1862.",
+          doctrine: "Section 299 defined culpable homicide. Section 300 said when culpable homicide is murder. Section 304 punished culpable homicide that is not murder. Section 304A was a separate offence: death by a rash or negligent act.",
+          shift: "The Code replaced the single word malice with a graded set of intentions and knowledge. Reg v Govinda in 1876 is the teaching case on the difference.",
+          learnMore: "<p>Culpable homicide is the wider offence. Murder is culpable homicide with the higher intention or knowledge stated in section 300, unless an exception applies.</p><p>The five exceptions matter. Grave and sudden provocation, exceeding private defence in good faith, a public servant exceeding power in good faith, a sudden fight without premeditation, and consent, can pull murder down to culpable homicide not amounting to murder.</p><p class=\"tl-exam-line\"><strong>One line for the exam.</strong> IPC 299 is culpable homicide. IPC 300 is murder. Every murder is culpable homicide. Not every culpable homicide is murder.</p>"
         },
         {
-          year: "2023",
-          name: "BNS 100 / 101 / 103 / 105 / 106",
-          work: "Same architecture, new numbers (plus s.103(2) group-murder hook)",
-          doctrine: "100 = old 299; 101 = old 300; 103 ≈ 302; 105 ≈ 304; 106 ≈ 304A. Exceptions still pull murder down to CH not amounting to murder.",
-          shift: "Do not invent a new theory. Write the map. Verify 103(2) on India Code before the hall."
+          year: "1958",
+          name: "Virsa Singh v State of Punjab",
+          work: "AIR 1958 SC 465.",
+          doctrine: "Virsa Singh thrust a spear into the victim, who died. The Supreme Court held that if the accused intended the injury, and that injury was sufficient in the ordinary course of nature to cause death, the offence is murder.",
+          shift: "The prosecution need not prove that the accused intended death, if the third clause of the murder section is proved.",
+          learnMore: "<p>Parties: appellant, Virsa Singh. Respondent, State of Punjab. The State’s conviction for murder was upheld.</p><p>This is the case to cite on the third clause, now clause (c) of BNS section 101.</p>"
+        },
+        {
+          year: "2023 / 2024",
+          name: "The same scheme in the Bharatiya Nyaya Sanhita",
+          work: "Sections 100, 101, 103, 105 and 106. In force on 1 July 2024.",
+          doctrine: "Section 100 is old section 299. Section 101 is old section 300. Section 103 punishes murder, the old section 302. Section 105 punishes culpable homicide not amounting to murder, the old section 304. Section 106 is death by negligence, the old section 304A.",
+          shift: "Do not invent a new theory of killing. Write the map, then the case. Check the text of section 103(2) in the bare Act before the examination.",
+          learnMore: "<p>Section 103(2) deals with murder by a group on certain grounds. Older IPC books do not have it. Read the current section before you mention it.</p><p>Section 106 is not murder. A rash or negligent act that causes death is a different offence. Jacob Mathew v State of Punjab is the case on criminal medical negligence.</p>"
         }
       ]
     },

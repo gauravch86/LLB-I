@@ -331,6 +331,7 @@
       <div class="explainer">${topic.explainer}</div>
       ${topic.amendmentRail && window.LLBAmendments ? window.LLBAmendments.render() : ""}
       ${topic.contractRail && window.LLBContractTimeline ? window.LLBContractTimeline.render() : ""}
+      ${topic.crimesRail && window.LLBCrimesTimeline ? window.LLBCrimesTimeline.render() : ""}
       ${
         topic.hall
           ? `<h2 class="section-title">Write this in the hall</h2>
@@ -589,7 +590,8 @@
           ((t.workedAnswers || (window.LLB.workedAnswers && window.LLB.workedAnswers[t.id]) || []).map((w) => (w.title || "") + " " + (w.answer || "")).join(" ")),
           window.LLBTimeline ? window.LLBTimeline.searchBlob(t.id) : "",
           t.amendmentRail && window.LLBAmendments ? window.LLBAmendments.searchBlob() : "",
-          t.contractRail && window.LLBContractTimeline ? window.LLBContractTimeline.searchBlob() : ""
+          t.contractRail && window.LLBContractTimeline ? window.LLBContractTimeline.searchBlob() : "",
+          t.crimesRail && window.LLBCrimesTimeline ? window.LLBCrimesTimeline.searchBlob() : ""
         ]
           .join(" ")
           .toLowerCase();

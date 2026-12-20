@@ -3,6 +3,7 @@
   g.LLB = g.LLB || {};
   /* Newest first. paper: K-1001…K-1005 or "site". topicId must match a real card id (empty for site-only). */
   g.LLB.logbook = [
+    { date: "2026-12-20", type: "added", paper: "K-1004", topicId: "cr-timeline", title: "Crimes timeline — Macaulay’s draft to the Sanhita", note: "The Crimes evolution steps now name the people and use plain language. A new card gives the rail from 1837 to 1 July 2024, and the BNS sections with the old IPC number and the case to cite. Deep link: #/k1004/cr-timeline." },
     { date: "2026-12-20", type: "updated", paper: "site", topicId: "", title: "Case cards now say what happened and who won", note: "Every landmark case card now has four lines: the parties, what the case was about, who won, and why the case is cited. The same format is used on every chapter." },
     { date: "2026-12-20", type: "updated", paper: "site", topicId: "", title: "Case cards now name the parties", note: "The plaintiff and defendant note is no longer repeated on every chapter. It sits once on the Resources page. Each landmark case card now says who sued, who was sued, and, on appeal, who was the appellant." },
     { date: "2026-12-20", type: "added", paper: "K-1005", topicId: "k-timeline", title: "Contract Act timeline — evolution and sections 1 to 75", note: "A sharp rail from the Contract Act, 1872, through the later statutes, then every section from 1 to 75 with one line and the case to cite. Deep link: #/k1005/k-timeline." },
