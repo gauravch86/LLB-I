@@ -162,6 +162,28 @@
         check: ["Place the 42nd between the 39th and the 43rd.", "Say what the 44th did to property.", "Name the amendment that inserted Article 21A."]
       },
       {
+        id: "c-articles",
+        seq: 2.6,
+        readAs: "Article rail — every K-1002 article, with the longer note on hover",
+        unit: 2,
+        yield: "high",
+        tags: ["articles", "14", "19", "21", "32", "dpsp", "51a", "300a", "rail"],
+        title: "K-1002 articles — one rail to memorise",
+        summary: "Every article this paper uses, in order. Each row has one short line. Hover a row and the longer note opens on the right.",
+        articleRail: true,
+        explainer: `<p>The official paper covers the nature of the Constitution, the Preamble, Fundamental Rights, Directive Principles, and Fundamental Duties. This rail puts the articles of those parts in one place, so you can revise the numbers without opening every chapter.</p>
+        <p>Read the short line first. Then hover the row and say the longer note back: what the article does, who can claim it, and the case or the trap. The chapter cards remain the place for a full 20-mark answer.</p>`,
+        cases: [
+          { name: "Kesavananda Bharati v State of Kerala", citation: "(1973) 4 SCC 225", point: "The Preamble is part of the Constitution. An amendment cannot destroy the basic structure." },
+          { name: "Maneka Gandhi v Union of India", citation: "(1978) 1 SCC 248", point: "Article 21 procedure must be just, fair and reasonable." },
+          { name: "Minerva Mills v Union of India", citation: "(1980) 3 SCC 625", point: "Fundamental Rights and Directive Principles must be kept in harmony." }
+        ],
+        pyqs: [
+          { year: "theme", section: "A", marks: "4", q: "Write a short note on any article in the K-1002 syllabus.", outline: ["Number and one-line rule.", "Who can claim it, if it is a Fundamental Right.", "One case or one limit."] }
+        ],
+        check: ["Article 14 in one sentence.", "The eight grounds in Article 19(2).", "Why Article 37 matters.", "Four Fundamental Duties."]
+      },
+      {
         id: "c-fr-general",
         seq: 3,
         readAs: "Unit 3 — FR map (Art. 12 / 13 / 358 live on drill cards)",

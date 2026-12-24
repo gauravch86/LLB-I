@@ -330,6 +330,7 @@
       <h2 class="section-title">Concept</h2>
       <div class="explainer">${topic.explainer}</div>
       ${topic.amendmentRail && window.LLBAmendments ? window.LLBAmendments.render() : ""}
+      ${topic.articleRail && window.LLBArticles ? window.LLBArticles.render() : ""}
       ${topic.contractRail && window.LLBContractTimeline ? window.LLBContractTimeline.render() : ""}
       ${topic.crimesRail && window.LLBCrimesTimeline ? window.LLBCrimesTimeline.render() : ""}
       ${
@@ -570,6 +571,7 @@
     updateProgressChip();
     if (page === "overview") paintHeatChart();
     if (window.LLBAmendments) window.LLBAmendments.bind(main);
+    if (window.LLBArticles) window.LLBArticles.bind(main);
     sidebar.classList.remove("open");
     main.focus({ preventScroll: true });
     queueScroll(id || EXTRA_DEFAULTS[page] || "", false);
@@ -590,6 +592,7 @@
           ((t.workedAnswers || (window.LLB.workedAnswers && window.LLB.workedAnswers[t.id]) || []).map((w) => (w.title || "") + " " + (w.answer || "")).join(" ")),
           window.LLBTimeline ? window.LLBTimeline.searchBlob(t.id) : "",
           t.amendmentRail && window.LLBAmendments ? window.LLBAmendments.searchBlob() : "",
+          t.articleRail && window.LLBArticles ? window.LLBArticles.searchBlob() : "",
           t.contractRail && window.LLBContractTimeline ? window.LLBContractTimeline.searchBlob() : "",
           t.crimesRail && window.LLBCrimesTimeline ? window.LLBCrimesTimeline.searchBlob() : ""
         ]
