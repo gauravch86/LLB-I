@@ -550,6 +550,34 @@ button.log-title:hover { color: var(--gold-2); }
 .case-more p { margin: 0 0 6px; color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
 .case-more p:last-child { margin-bottom: 0; }
 .case-more strong { color: var(--ink); font-size: 0.82rem; }
+.case-hook { margin: 0 0 8px; color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
+.case-expand { margin-top: 2px; }
+.case-expand summary {
+  cursor: pointer;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gold-2);
+  font-size: 0.82rem;
+}
+.case-expand summary::-webkit-details-marker { display: none; }
+.case-plus {
+  display: inline-grid;
+  place-items: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-family: var(--mono);
+  line-height: 1;
+}
+.case-expand[open] .case-plus { transform: rotate(45deg); }
+.case-expand .case-more { margin-top: 8px; }
+.case-expand-open { display: none; }
+.case-expand[open] .case-expand-closed { display: none; }
+.case-expand[open] .case-expand-open { display: inline; }
+.case-fold { min-width: 0; }
 .case-roles { margin-top: 0; }
 @media (max-width: 900px) {
   .case.case-full { grid-template-columns: 1fr; }

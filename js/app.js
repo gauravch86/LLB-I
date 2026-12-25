@@ -271,15 +271,20 @@
         const about = note.about || c.claim || "";
         const won = note.won || c.won || "";
         const holding = note.holding || "";
-        const detail = parties || about || won || holding
+        const claim = note.claim || c.claim || "";
+        const more = parties || about || won || holding || claim
           ? `<div class="case-more">
               ${parties ? `<p><strong>Parties.</strong> ${parties}</p>` : ""}
+              ${claim ? `<p><strong>The claim.</strong> ${claim}</p>` : ""}
               ${about ? `<p><strong>About the case.</strong> ${about}</p>` : ""}
               ${won ? `<p><strong>Who won.</strong> ${won}</p>` : ""}
               ${holding ? `<p><strong>Why we cite it.</strong> ${holding}</p>` : ""}
               ${c.point ? `<p><strong>Remember.</strong> ${c.point}</p>` : ""}
             </div>`
-          : `<span>${c.point}</span>`;
+          : "";
+        const detail = paper.id === "k1002" && more
+          ? `<div class="case-fold">${c.point ? `<p class="case-hook">${c.point}</p>` : ""}<details class="case-expand"><summary><span class="case-plus" aria-hidden="true">+</span><span class="case-expand-closed">Expand the case</span><span class="case-expand-open">Hide the case</span></summary>${more}</details></div>`
+          : more || `<span>${c.point}</span>`;
         return `<div class="case${parties || about || won ? " case-full" : ""}"><div><strong>${c.name}</strong><div class="search-query">${c.citation || ""}</div></div>${detail}</div>`;
       })
       .join("");
@@ -354,6 +359,7 @@
           : ""
       }
       <h2 class="section-title">Landmark cases / statutes</h2>
+      ${paper.id === "k1002" && cases ? `<p class="note">The short line is the point to remember. Press + to read the claim, what happened, who won, and why the case is cited. <button type="button" class="text-link" data-case-expand-all>Expand all cases</button></p>` : ""}
       <div class="cases">${cases}</div>
       ${workedBlock}
       <h2 class="section-title">CCS-style questions (skeleton only)</h2>
@@ -642,6 +648,14 @@
     if (e.target.id === "themeBtn") {
       const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
       setTheme(next);
+    }
+    const expandCases = e.target.closest("[data-case-expand-all]");
+    if (expandCases) {
+      const boxes = [...document.querySelectorAll(".case-expand")];
+      const open = boxes.some((box) => !box.open);
+      boxes.forEach((box) => { box.open = open; });
+      expandCases.textContent = open ? "Collapse all cases" : "Expand all cases";
+      return;
     }
     if (e.target.id === "topicsFab") sidebar.classList.toggle("open");
     if (e.target === searchOverlay) searchOverlay.hidden = true;
