@@ -47,7 +47,7 @@
         },
         mnemonic: {
           name: "FED + TURBO",
-          hook: "India = federal hardware + unitary overclock (especially Emergency).",
+          hook: "India is federal in structure, with a strong Centre, especially in an Emergency.",
           recite: "Union of States, not a compact. Quasi-federal (Wheare). Parliamentary executive responsible to Lok Sabha."
         },
         cases: [
@@ -307,7 +307,7 @@
         tags: ["19(1)(a)", "press", "19(2)", "speech"],
         title: "Freedom of speech and expression — Art. 19(1)(a)",
         summary: "Citizens have freedom of speech and expression. Article 19(2) lists the only grounds on which the State may restrict it. The press is included in Article 19(1)(a).",
-        explainer: `<p>Narender Kumar treats Arts. <strong>19–22 as one “Right to Freedom” chapter</strong>. CCS K-1002 singles out <strong>19(1)(a)</strong> (and press) as a named long-question; 20 and 21 get their own topics next. Speech is the default; 19(2) is a closed firewall list. Press is inside 19(1)(a) — there is no separate press article.</p>
+        explainer: `<p>Narender Kumar treats Arts. <strong>19–22 as one “Right to Freedom” chapter</strong>. CCS K-1002 singles out <strong>19(1)(a)</strong> (and press) as a named long-question; 20 and 21 get their own topics next. Speech is the rule. Article 19(2) is a closed list of the only grounds on which the State may restrict it. Press is inside 19(1)(a) — there is no separate press article.</p>
         <p>Art. 19(1)(a) is a <strong>citizen</strong> right. It includes: speech, publication, press, circulation (<em>Sakal Papers</em>, <em>Indian Express</em>), right to information as a listener/reader (later RTI culture / <em>S.P. Gupta</em> seeds), commercial speech in part (<em>Tata Press</em>), artistic expression, criticism of government. It does not include a right to be carried on someone else’s private platform as a constitutional given — keep social-media hypotheticals short unless asked.</p>
         <p><strong>19(2) grounds (closed list):</strong> sovereignty &amp; integrity of India; security of the State; friendly relations with foreign States; public order; decency or morality; contempt of court; defamation; incitement to an offence. Reasonable restrictions, not a blank cheque. Test: proximity to the ground, reasonableness (substantive + procedural), least the old ‘tendency’ dragnet after <em>Ram Manohar Lohia</em> (public order ≠ law and order ≠ security — three concentric circles).</p>
         <p><strong>Press cases to name:</strong> <em>Romesh Thappar</em> (circulation, public order vs security); <em>Sakal Papers</em> (price-page order hits circulation); <em>Bennett Coleman</em> (newsprint control); <em>Indian Express v Union of India</em> (taxation that cripples press); <em>Shreya Singhal</em> (s.66A IT Act struck — vagueness, overbreadth; chilling effect). Pre-censorship of cinema lives under 19(2) morality/public order with a specialised statute — mention only if asked.</p>
@@ -410,7 +410,7 @@
         summary: "Article 21 protects life and personal liberty. After Maneka Gandhi, the procedure must be just, fair and reasonable, and life means more than mere animal existence.",
         explainer: `<p><strong>Text:</strong> No person shall be deprived of his life or personal liberty except according to procedure established by law.</p>
         <p><strong>Gopalan (1950):</strong> silos — 21 is not due process; 19 and 21 don’t overlap; any legally enacted procedure enough. <strong>Maneka Gandhi (1978):</strong> procedure must be fair, just, reasonable; Arts. 14, 19, 21 are a golden triangle; passport impoundment without hearing failed. This is the single most important constitutional holding in K-1002.</p>
-        <p><strong>Francis Coralie Mullin:</strong> life includes dignity, bare necessaries, not animal existence. Then the package installs:</p>
+        <p><strong>Francis Coralie Mullin:</strong> life includes dignity and the bare necessaries of life. It is not mere animal existence. Later cases then read further rights into Article 21:</p>
         <ul>
           <li>Livelihood — <em>Olga Tellis</em> (pavement dwellers; procedure still mattered).</li>
           <li>Health — <em>Paschim Banga</em>, <em>Consumer Education</em> lines.</li>
@@ -958,7 +958,7 @@
         },
         mnemonic: {
           name: "50% + CREAMY + EWS 10%",
-          hook: "Sawhney is the kernel. Janhit = 103rd upheld.",
+          hook: "Indra Sawhney is the main reservation case. Janhit Abhiyan upheld the 103rd Amendment.",
           recite: "16(4) enables. Creamy layer for OBCs. Promotions are a later statutory/judicial saga. EWS is economic and exclusive of 15(4) classes."
         },
         cases: [
@@ -1035,10 +1035,10 @@
         tags: ["article 21", "puttaswamy", "privacy", "dignity", "livelihood"],
         title: "Article 21 — privacy (Puttaswamy), dignity, livelihood",
         summary: "After Maneka Gandhi, Article 21 includes dignity, livelihood and privacy. Puttaswamy (2017) held that privacy is a Fundamental Right.",
-        explainer: `<p><strong>Dignity:</strong> <em>Francis Coralie Mullin</em> — life is not mere animal existence; it includes dignity and the bare necessaries (and, in that case, a detenu’s right to meet family/lawyer). Dignity is the moral kernel that lets 21 absorb later rights without looking random.</p>
+        explainer: `<p><strong>Dignity:</strong> <em>Francis Coralie Mullin</em> — life is not mere animal existence; it includes dignity and the bare necessaries (and, in that case, a detenu’s right to meet family/lawyer). Dignity is the reason later cases could read livelihood, health and privacy into Article 21.</p>
         <p><strong>Livelihood:</strong> <em>Olga Tellis v Bombay Municipal Corporation</em> — pavement dwellers; the right to life includes the right to livelihood, because no person can live without the means of living. It is not an absolute right to a particular pavement; procedure to evict must still be just and fair. Pair with <em>Board of Trustees, Port of Bombay v Dilipkumar</em> / employment cases only if the question is service-flavoured.</p>
         <p><strong>Privacy — K.S. Puttaswamy (2017) nine-judge:</strong> privacy is a fundamental right, intrinsic to 21 (and 14/19). Overrules the <em>M.P. Sharma</em> / <em>Kharak Singh</em> majority lines that denied a constitutional privacy right. Informational privacy, bodily autonomy, and the privacy of choice are in the holding’s gravitational field. Tests later used for the Aadhaar follow-on: legality, legitimate aim, proportionality. For Sem-1: name the bench size, the overruled cases, and that ADM Jabalpur was branded wrongly decided. Do not write a full Aadhaar dissertation unless asked.</p>
-        <p><strong>Preventive detention interface:</strong> Art. 22 is the special code (grounds, advisory board, 3-month rule). 21 still demands that the procedure be fair — post-Maneka you do not treat 22 as a complete code that ousts 21 (<em>Francis Coralie</em> was a detention case). 44th Amendment: 21 cannot be suspended in Emergency. If a PYQ is detention-heavy, open 22, then 21 dignity, then 44th lock.</p>
+        <p><strong>Preventive detention:</strong> Art. 22 is the special code (grounds, advisory board, 3-month rule). 21 still demands that the procedure be fair — post-Maneka you do not treat 22 as a complete code that ousts 21 (<em>Francis Coralie</em> was a detention case). 44th Amendment: 21 cannot be suspended in Emergency. If a PYQ is detention-heavy, open 22, then 21 dignity, then 44th lock.</p>
         <p>Dec 2024 20-marker: expanding horizons of life and personal liberty — this card is the second half after Maneka.</p>`,
         analogy: {
           title: "Three packages on the 21 registry",
