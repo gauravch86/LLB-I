@@ -105,41 +105,91 @@
       .slice(0, 4);
   }
 
+  function sentences(text) {
+    return plain(text).split(/(?<=[.!?])\s+/).map((part) => part.trim()).filter((part) => part.length > 30);
+  }
+
+  function passages(text, words) {
+    const rare = words.filter((word) => word.length >= 6);
+    const ranked = sentences(text)
+      .map((sentence) => ({ sentence, hits: words.filter((word) => sentence.toLowerCase().includes(word)).length }))
+      .filter((item) => item.hits && (!rare.length || rare.some((word) => item.sentence.toLowerCase().includes(word))))
+      .sort((a, b) => b.hits - a.hits || b.sentence.length - a.sentence.length);
+    const picked = [];
+    ranked.forEach((item) => {
+      if (picked.length < 3 && !picked.includes(item.sentence)) picked.push(item.sentence);
+    });
+    return picked;
+  }
+
   function answerFromPortal(query) {
     const hits = searchPortal(query);
     if (!hits.length) return null;
+    const words = terms(query);
     const best = hits[0].entry;
-    const lead = best.text;
-    const others = hits.slice(1).map((hit) => hit.entry);
-    return { best, lead: clip(lead, 900), others, score: hits[0].score };
+    const found = passages(best.text, words);
+    const lead = found.length ? found.join(" ") : clip(best.text, 900);
+    const rare = words.filter((word) => word.length >= 6);
+    const others = hits.slice(1).map((hit) => hit.entry).filter((entry) => {
+      if (!rare.length) return true;
+      const hay = (entry.title + " " + entry.text).toLowerCase();
+      return rare.some((word) => hay.includes(word));
+    });
+    return { best, lead: clip(lead, 900).replace(/\s+\./g, "."), others, score: hits[0].score };
   }
 
-  async function wikiTitle(query) {
-    const open = await fetch("https://en.wikipedia.org/w/api.php?action=opensearch&limit=1&namespace=0&format=json&origin=*&search=" + encodeURIComponent(query));
-    if (!open.ok) throw new Error("Web search failed");
-    const data = await open.json();
-    return data && data[1] && data[1][0];
+  function keyTerms(query) {
+    const drop = new Set(["wrote", "write", "indian", "constitution", "india", "who", "whom", "whose", "label", "question", "called", "said"]);
+    const words = terms(query).filter((word) => !drop.has(word));
+    return words.length ? words : terms(query);
   }
 
-  async function searchWeb(query) {
-    const words = terms(query).filter((word) => !["wrote", "write", "indian", "constitution", "india", "who", "whom", "whose"].includes(word));
-    const attempts = [query, words.join(" "), words.slice(0, 2).join(" "), words.slice(-2).join(" ")].filter((item, i, all) => item && all.indexOf(item) === i);
-    let title = "";
-    for (const attempt of attempts) {
-      title = await wikiTitle(attempt);
-      if (title) break;
-    }
-    if (!title) return null;
+  function relevant(query, title, extract) {
+    const keys = keyTerms(query);
+    if (!keys.length) return false;
+    const hay = (title + " " + extract).toLowerCase();
+    const rare = keys.filter((word) => word.length >= 5);
+    const needed = rare.length ? rare : keys;
+    return needed.some((word) => hay.includes(word));
+  }
+
+  async function wikiSearch(query) {
+    const url = "https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=6&format=json&origin=*&srsearch=" + encodeURIComponent(query);
+    const res = await fetch(url);
+    if (!res.ok) throw new Error("Web search failed");
+    const data = await res.json();
+    return ((data.query && data.query.search) || []).map((hit) => hit.title);
+  }
+
+  async function wikiExtract(title) {
     const page = await fetch("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&redirects=1&format=json&origin=*&titles=" + encodeURIComponent(title));
     if (!page.ok) throw new Error("Web search failed");
     const body = await page.json();
     const first = body && body.query && body.query.pages && Object.values(body.query.pages)[0];
     if (!first || !first.extract) return null;
-    return {
-      title: first.title,
-      extract: clip(first.extract, 900),
-      url: "https://en.wikipedia.org/wiki/" + encodeURIComponent(first.title.replace(/ /g, "_"))
-    };
+    return { title: first.title, extract: first.extract };
+  }
+
+  async function searchWeb(query) {
+    const words = keyTerms(query);
+    const attempts = [query, words.join(" ") + " constitution", words.join(" ")].filter((item, i, all) => item && item.trim() && all.indexOf(item) === i);
+    for (const attempt of attempts) {
+      const titles = await wikiSearch(attempt);
+      for (const title of titles) {
+        const page = await wikiExtract(title);
+        if (!page || !relevant(query, page.title, page.extract)) continue;
+        if (/^(?:\w[\w\s.'-]* )?(?:refers to:|may refer to:|is a surname)/i.test(page.extract) || /notable people with the surname/i.test(page.extract)) continue;
+        const matched = passages(page.extract, words);
+        const extract = matched.length ? matched.join(" ") : page.extract;
+        if (!relevant(query, page.title, extract)) continue;
+        return {
+          title: page.title,
+          extract: clip(extract, 900),
+          url: "https://en.wikipedia.org/wiki/" + encodeURIComponent(page.title.replace(/ /g, "_"))
+        };
+      }
+    }
+    return null;
   }
 
   function linkFor(entry) {
@@ -226,7 +276,7 @@
       try {
         const web = await searchWeb(q);
         if (!web) {
-          add("<p>The portal and the web search did not return a clear page. Try a shorter question, or open the topic from the sidebar.</p>", "bot");
+          add("<p>The web search did not find a page that matches this question. I will not show an unrelated page. Try the name in full, for example K.C. Wheare, or open the topic from the sidebar.</p>", "bot");
           return;
         }
         add(`<p>${escapeHtml(web.extract)}</p>
