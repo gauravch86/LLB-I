@@ -1,4 +1,4 @@
-const CACHE = "llb1-phone-v1";
+const CACHE = "llb1-phone-v2";
 const ASSETS = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ const ASSETS = [
   "./js/assess.js",
   "./js/content/phone-cards.js",
   "./js/content/seal-answers.js",
+  "./js/chat.js",
   "./manifest.webmanifest"
 ];
 
