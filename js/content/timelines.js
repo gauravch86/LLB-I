@@ -558,28 +558,28 @@
     "press-speech": {
       id: "press-speech",
       title: "Evolution — speech & press (Indian milestones)",
-      hook: "Circulation → 1st Amendment firewall expansion → newsprint/price fights → Shreya Singhal overbreadth.",
+      hook: "Circulation, the First Amendment widening of Article 19(2), newsprint and price controls, then Shreya Singhal on vagueness.",
       beats: [
         {
           year: "1950",
           name: "Romesh Thappar",
           work: "AIR 1950 SC 124",
           doctrine: "Freedom of circulation is inside 19(1)(a). Public order ≠ security of the State. A ban on entry of a journal failed the then-thin 19(2).",
-          shift: "Press is speech on a publishing interface — no separate press article. Political sequel: 1st Amendment (1951) widens 19(2)."
+          shift: "The press is part of freedom of speech. There is no separate press article. The First Amendment, 1951, then widened Article 19(2)."
         },
         {
           year: "1962 / 1972",
           name: "Sakal Papers → Bennett Coleman",
           work: "AIR 1962 SC 305; (1972) 2 SCC 788",
           doctrine: "Price-page orders and newsprint controls can choke circulation and so choke 19(1)(a). Indirect strangulation still counts.",
-          shift: "Moves the fight from crude bans to economic/regulatory throttles. Indian Express (1985) later adds tax-that-cripples."
+          shift: "The fight moved from outright bans to economic controls on the press. Indian Express (1985) later dealt with a tax that crippled a newspaper."
         },
         {
           year: "2015",
           name: "Shreya Singhal",
           work: "(2015) 5 SCC 1",
           doctrine: "IT Act s.66A struck: vagueness, overbreadth, chilling effect. Discussion / advocacy / incitement — only the last is the crime gate.",
-          shift: "Internet-era 19(2) hygiene. You cannot invent a new firewall port called ‘annoyance.’"
+          shift: "A restriction on online speech must still fall within Article 19(2). Annoyance is not one of those grounds."
         }
       ]
     },

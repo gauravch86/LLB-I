@@ -47,7 +47,7 @@
         },
         mnemonic: {
           name: "FED + TURBO",
-          hook: "India = federal hardware + unitary overclock (especially Emergency).",
+          hook: "India is federal in structure, with a strong Centre, especially in an Emergency.",
           recite: "Union of States, not a compact. Quasi-federal (Wheare). Parliamentary executive responsible to Lok Sabha."
         },
         cases: [
@@ -307,7 +307,7 @@
         tags: ["19(1)(a)", "press", "19(2)", "speech"],
         title: "Freedom of speech and expression — Art. 19(1)(a)",
         summary: "Citizens have freedom of speech and expression. Article 19(2) lists the only grounds on which the State may restrict it. The press is included in Article 19(1)(a).",
-        explainer: `<p>Narender Kumar treats Arts. <strong>19–22 as one “Right to Freedom” chapter</strong>. CCS K-1002 singles out <strong>19(1)(a)</strong> (and press) as a named long-question; 20 and 21 get their own topics next. Speech is the default; 19(2) is a closed firewall list. Press is inside 19(1)(a) — there is no separate press article.</p>
+        explainer: `<p>Narender Kumar treats Arts. <strong>19–22 as one “Right to Freedom” chapter</strong>. CCS K-1002 singles out <strong>19(1)(a)</strong> (and press) as a named long-question; 20 and 21 get their own topics next. Speech is the rule. Article 19(2) is a closed list of the only grounds on which the State may restrict it. Press is inside 19(1)(a) — there is no separate press article.</p>
         <p>Art. 19(1)(a) is a <strong>citizen</strong> right. It includes: speech, publication, press, circulation (<em>Sakal Papers</em>, <em>Indian Express</em>), right to information as a listener/reader (later RTI culture / <em>S.P. Gupta</em> seeds), commercial speech in part (<em>Tata Press</em>), artistic expression, criticism of government. It does not include a right to be carried on someone else’s private platform as a constitutional given — keep social-media hypotheticals short unless asked.</p>
         <p><strong>19(2) grounds (closed list):</strong> sovereignty &amp; integrity of India; security of the State; friendly relations with foreign States; public order; decency or morality; contempt of court; defamation; incitement to an offence. Reasonable restrictions, not a blank cheque. Test: proximity to the ground, reasonableness (substantive + procedural), least the old ‘tendency’ dragnet after <em>Ram Manohar Lohia</em> (public order ≠ law and order ≠ security — three concentric circles).</p>
         <p><strong>Press cases to name:</strong> <em>Romesh Thappar</em> (circulation, public order vs security); <em>Sakal Papers</em> (price-page order hits circulation); <em>Bennett Coleman</em> (newsprint control); <em>Indian Express v Union of India</em> (taxation that cripples press); <em>Shreya Singhal</em> (s.66A IT Act struck — vagueness, overbreadth; chilling effect). Pre-censorship of cinema lives under 19(2) morality/public order with a specialised statute — mention only if asked.</p>
@@ -410,7 +410,7 @@
         summary: "Article 21 protects life and personal liberty. After Maneka Gandhi, the procedure must be just, fair and reasonable, and life means more than mere animal existence.",
         explainer: `<p><strong>Text:</strong> No person shall be deprived of his life or personal liberty except according to procedure established by law.</p>
         <p><strong>Gopalan (1950):</strong> silos — 21 is not due process; 19 and 21 don’t overlap; any legally enacted procedure enough. <strong>Maneka Gandhi (1978):</strong> procedure must be fair, just, reasonable; Arts. 14, 19, 21 are a golden triangle; passport impoundment without hearing failed. This is the single most important constitutional holding in K-1002.</p>
-        <p><strong>Francis Coralie Mullin:</strong> life includes dignity, bare necessaries, not animal existence. Then the package installs:</p>
+        <p><strong>Francis Coralie Mullin:</strong> life includes dignity and the bare necessaries of life. It is not mere animal existence. Later cases then read further rights into Article 21:</p>
         <ul>
           <li>Livelihood — <em>Olga Tellis</em> (pavement dwellers; procedure still mattered).</li>
           <li>Health — <em>Paschim Banga</em>, <em>Consumer Education</em> lines.</li>
@@ -631,11 +631,11 @@
         explainer: `<p>Art. 32 is itself an FR: the right to move the Supreme Court for enforcement of Part III. Ambedkar: “heart and soul.” The Court <em>shall</em> have power to issue directions, orders, writs including habeas corpus, mandamus, prohibition, certiorari, quo warranto. Art. 226 is the High Court cousin (wider — even for non-FR legal rights). 32 is not for every grievance; it is for FRs. Alternative remedy is a weaker bar here than in 226.</p>
         <p><strong>Writs:</strong></p>
         <ul>
-          <li><strong>Habeas corpus</strong> — produce the body; illegal detention.</li>
-          <li><strong>Mandamus</strong> — command a public authority to do a public duty.</li>
-          <li><strong>Prohibition</strong> — stop an inferior court/tribunal from exceeding jurisdiction (preventive).</li>
-          <li><strong>Certiorari</strong> — quash a decision already made (curative); jurisdictional error, error of law apparent, violation of NJ.</li>
-          <li><strong>Quo warranto</strong> — by what authority do you hold this public office?</li>
+          <li><strong>Habeas corpus</strong> — the court orders the person who is holding someone in custody to bring that detained person before the court and show the legal authority for the detention. If the detention is illegal, the court orders release. The Latin words mean “have the body”, and “the body” means the living person who has been detained, not a corpse and not a document.</li>
+          <li><strong>Mandamus</strong> — the court commands a public authority to perform a public duty which the law requires it to perform. The applicant must have a legal right to that performance.</li>
+          <li><strong>Prohibition</strong> — the court stops a lower court or tribunal from continuing a case which is outside its jurisdiction. It is preventive: it is issued while the case is still pending.</li>
+          <li><strong>Certiorari</strong> — the court quashes an order already made by a lower court or tribunal, where that body lacked or exceeded jurisdiction, or decided in breach of natural justice. It is curative: it is issued after the order.</li>
+          <li><strong>Quo warranto</strong> — the court asks a person by what legal authority he or she holds a public office created by the Constitution or by statute. If there is no lawful title, the person is removed.</li>
         </ul>
         <p><strong>PIL:</strong> <em>S.P. Gupta</em>, <em>Judges’ Transfer</em>, <em>Bandhua</em>, letter petitions. Standing: any public-spirited person for the voiceless. Directions as continuing mandamus. <strong>Floodgates / critique:</strong> Dec 2024 20-marker — PIL as populism, evidential slack, judicial governance, delayed adversarial rights of respondents, later SC efforts to regulate (<em>State of Uttaranchal v Balwant Singh Chaufal</em> guidelines). Write both the romance and the audit.</p>
         <p>Art. 32 cannot be suspended as to 20/21 (see 359 after 44th). <em>L. Chandra Kumar</em>: judicial review is basic feature — tribunals cannot oust HC/SC.</p>`,
@@ -958,7 +958,7 @@
         },
         mnemonic: {
           name: "50% + CREAMY + EWS 10%",
-          hook: "Sawhney is the kernel. Janhit = 103rd upheld.",
+          hook: "Indra Sawhney is the main reservation case. Janhit Abhiyan upheld the 103rd Amendment.",
           recite: "16(4) enables. Creamy layer for OBCs. Promotions are a later statutory/judicial saga. EWS is economic and exclusive of 15(4) classes."
         },
         cases: [
@@ -1035,10 +1035,10 @@
         tags: ["article 21", "puttaswamy", "privacy", "dignity", "livelihood"],
         title: "Article 21 — privacy (Puttaswamy), dignity, livelihood",
         summary: "After Maneka Gandhi, Article 21 includes dignity, livelihood and privacy. Puttaswamy (2017) held that privacy is a Fundamental Right.",
-        explainer: `<p><strong>Dignity:</strong> <em>Francis Coralie Mullin</em> — life is not mere animal existence; it includes dignity and the bare necessaries (and, in that case, a detenu’s right to meet family/lawyer). Dignity is the moral kernel that lets 21 absorb later rights without looking random.</p>
+        explainer: `<p><strong>Dignity:</strong> <em>Francis Coralie Mullin</em> — life is not mere animal existence; it includes dignity and the bare necessaries (and, in that case, a detenu’s right to meet family/lawyer). Dignity is the reason later cases could read livelihood, health and privacy into Article 21.</p>
         <p><strong>Livelihood:</strong> <em>Olga Tellis v Bombay Municipal Corporation</em> — pavement dwellers; the right to life includes the right to livelihood, because no person can live without the means of living. It is not an absolute right to a particular pavement; procedure to evict must still be just and fair. Pair with <em>Board of Trustees, Port of Bombay v Dilipkumar</em> / employment cases only if the question is service-flavoured.</p>
         <p><strong>Privacy — K.S. Puttaswamy (2017) nine-judge:</strong> privacy is a fundamental right, intrinsic to 21 (and 14/19). Overrules the <em>M.P. Sharma</em> / <em>Kharak Singh</em> majority lines that denied a constitutional privacy right. Informational privacy, bodily autonomy, and the privacy of choice are in the holding’s gravitational field. Tests later used for the Aadhaar follow-on: legality, legitimate aim, proportionality. For Sem-1: name the bench size, the overruled cases, and that ADM Jabalpur was branded wrongly decided. Do not write a full Aadhaar dissertation unless asked.</p>
-        <p><strong>Preventive detention interface:</strong> Art. 22 is the special code (grounds, advisory board, 3-month rule). 21 still demands that the procedure be fair — post-Maneka you do not treat 22 as a complete code that ousts 21 (<em>Francis Coralie</em> was a detention case). 44th Amendment: 21 cannot be suspended in Emergency. If a PYQ is detention-heavy, open 22, then 21 dignity, then 44th lock.</p>
+        <p><strong>Preventive detention:</strong> Art. 22 is the special code (grounds, advisory board, 3-month rule). 21 still demands that the procedure be fair — post-Maneka you do not treat 22 as a complete code that ousts 21 (<em>Francis Coralie</em> was a detention case). 44th Amendment: 21 cannot be suspended in Emergency. If a PYQ is detention-heavy, open 22, then 21 dignity, then 44th lock.</p>
         <p>Dec 2024 20-marker: expanding horizons of life and personal liberty — this card is the second half after Maneka.</p>`,
         analogy: {
           title: "Three packages on the 21 registry",
@@ -1079,7 +1079,7 @@
         tags: ["article 32", "writs", "habeas", "mandamus", "certiorari", "pil"],
         title: "Writs under Article 32 — HMPCQ",
         summary: "32 is itself an FR: the right to move the Supreme Court. Five writs: habeas, mandamus, prohibition, certiorari, quo warranto. PIL is standing-liberalisation, not a sixth writ.",
-        explainer: `<p><strong>Habeas corpus</strong> — produce the body; illegal detention. Emergency memory: ADM Jabalpur. <strong>Mandamus</strong> — command a public authority to perform a public duty (not to a private body as such; not to the President/Governor in some classic holdings; not to enforce a merely contractual duty). <strong>Prohibition</strong> — stop an inferior court/tribunal from exceeding jurisdiction (preventive). <strong>Certiorari</strong> — quash an already-made order of an inferior court/tribunal for want/excess of jurisdiction or error of law apparent (curative). <strong>Quo warranto</strong> — by what authority do you hold this public office? (usurper of an office created by law).</p>
+        explainer: `<p><strong>Habeas corpus:</strong> the Latin words mean “have the body”. The body is the living person who has been detained. The court orders the jailor, the police, or any other person holding that person to bring the detained person before the court and to show the legal authority for the custody. If there is no lawful authority, the court orders release. A relative or friend may apply, because the detained person often cannot come to court. Emergency memory: <em>ADM Jabalpur</em>. <strong>Mandamus:</strong> the court commands a public authority to perform a public duty which the law requires. It is not issued to a purely private body, and it is not issued to enforce a merely contractual duty. <strong>Prohibition:</strong> the court stops a lower court or tribunal from continuing a case outside its jurisdiction. It is preventive. <strong>Certiorari:</strong> the court quashes an order already made by a lower court or tribunal for want or excess of jurisdiction, error of law apparent on the record, or breach of natural justice. It is curative. <strong>Quo warranto:</strong> the court asks by what legal authority a person holds a public office created by law. If the person has no lawful title, the person is removed.</p>
         <p><strong>Prohibition vs certiorari</strong> is the stock table: before vs after the order; both need a judicial/quasi-judicial body. Mandamus can go to administrative authorities for public duties. Habeas is liberty. Quo warranto is title to office.</p>
         <p><strong>32 vs 226:</strong> 32 is an FR, only SC, only Part III (plus the Court’s later public-law expansion via PIL). 226 is wider (legal rights, not only FRs), High Courts, discretionary. You cannot abdicate 32 because 226 exists (<em>Romesh Thappar</em> flavour: 32 is a guaranteed remedy). <em>A.K. Gopalan</em> era compactness is gone; PIL letters, epistolary jurisdiction (<em>S.P. Gupta</em>, <em>Bandhua</em>) — Dec 2024 “floodgate” critique: write access for the voiceless <em>and</em> docket/separation-of-powers costs.</p>`,
         analogy: {

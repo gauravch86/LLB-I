@@ -1,0 +1,12 @@
+{
+  "name": "LL.B. Semester-1 Study Bench",
+  "short_name": "LLB Cards",
+  "start_url": "./#/phone",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "description": "Phone cards and topic tests for CCS University LL.B. Semester 1.",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
